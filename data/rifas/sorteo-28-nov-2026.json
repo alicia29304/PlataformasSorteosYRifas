@@ -890,6 +890,10 @@
       "estado": "PAGADO",
       "orden": "511b011e-4b61-4c27-a4e3-8a3941c8105f"
     },
+    "337": {
+      "estado": "PENDIENTE",
+      "orden": "93fcf0ec-a7f4-41a5-a67b-c029b25c7f73"
+    },
     "339": {
       "estado": "PENDIENTE",
       "orden": "a9f5a63b-0a77-4429-8000-16342cb40747"
@@ -1029,6 +1033,10 @@
     "393": {
       "estado": "PAGADO",
       "orden": "d94a817c-5222-41f7-b3e3-01293a28dd88"
+    },
+    "394": {
+      "estado": "PENDIENTE",
+      "orden": "93fcf0ec-a7f4-41a5-a67b-c029b25c7f73"
     },
     "395": {
       "estado": "PAGADO",
@@ -1909,6 +1917,10 @@
     "745": {
       "estado": "PAGADO",
       "orden": "a7e05f59-dbee-4978-82ce-7507f9a2eb25"
+    },
+    "747": {
+      "estado": "PENDIENTE",
+      "orden": "93fcf0ec-a7f4-41a5-a67b-c029b25c7f73"
     },
     "749": {
       "estado": "PAGADO",
@@ -5239,6 +5251,23 @@
       "registrado": 1795907569,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795907599,
+      "comprobanteHash": null
+    },
+    "93fcf0ec-a7f4-41a5-a67b-c029b25c7f73": {
+      "numeros": [
+        337,
+        394,
+        747
+      ],
+      "seudonimo": "Fabio H.",
+      "ciudad": "Villa",
+      "metodo": "Transferencia",
+      "privado": "enc1:BFVBkgpNHIRZuBwXnBwNjmyo5+j+t5+jqaB3bMX/0iItdV3Q3UQKJVPxBg+vOrxz1ikEnnbn3/nTovCvJwMda3x8z8zDSUfpNXcUZhxxOttkAXGtVNhhBj1ro01rNm8HWb+vI7kfJUuq6xdQYRQPUz99lAVFHrZvpx/86eYNApSXr5w6IafY7FZ8WQtewvhT33Qx8/bGR+viA44ER/Y4KWtBRp+gY7N2Jw==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795909130,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
