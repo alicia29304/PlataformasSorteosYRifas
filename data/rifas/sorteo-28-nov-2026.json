@@ -238,6 +238,10 @@
       "estado": "PENDIENTE",
       "orden": "0c23cf32-3be8-421c-9f8d-84b1c57adbe0"
     },
+    "99": {
+      "estado": "PENDIENTE",
+      "orden": "c59289db-577f-44cf-a2eb-8e675c45339b"
+    },
     "100": {
       "estado": "PENDIENTE",
       "orden": "a9f5a63b-0a77-4429-8000-16342cb40747"
@@ -1370,6 +1374,10 @@
       "estado": "PAGADO",
       "orden": "e1f89d2b-40bf-43e2-b33e-068ae85ad158"
     },
+    "600": {
+      "estado": "PENDIENTE",
+      "orden": "c59289db-577f-44cf-a2eb-8e675c45339b"
+    },
     "601": {
       "estado": "PAGADO",
       "orden": "d38a50f4-a0cc-4e47-b91c-4e9628ae4693"
@@ -1437,6 +1445,10 @@
     "630": {
       "estado": "PAGADO",
       "orden": "ef3a81ad-b163-4ed0-b0da-75eb2de08ecd"
+    },
+    "633": {
+      "estado": "PENDIENTE",
+      "orden": "c59289db-577f-44cf-a2eb-8e675c45339b"
     },
     "635": {
       "estado": "PAGADO",
@@ -4593,6 +4605,23 @@
       "registrado": 1795896328,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795896362,
+      "comprobanteHash": null
+    },
+    "c59289db-577f-44cf-a2eb-8e675c45339b": {
+      "numeros": [
+        99,
+        600,
+        633
+      ],
+      "seudonimo": "Fernanda R.",
+      "ciudad": "Monterrey",
+      "metodo": "Transferencia",
+      "privado": "enc1:BF1kLx4LlB85Fj8N365VDLxgtiou97aTljcCwif3Nd10WvTuoi7/do7VCkXtDWznOtxThdBgKV50D/g463m1b/xtU6wBj/by1nwDg1/i6dVkZMIvdLy3FdIhA0jx+SmcWO69CzJmAEfBS246lagy+5KY8GlJMK5rKa/2QAhQuGZGhA9ngGIiP9K2z0CEB68YeMrICPlXPy+TI5cLLx70CtvzLrAlEeAD1c0HmH9s",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795896578,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
