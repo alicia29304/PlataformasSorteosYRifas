@@ -1342,6 +1342,10 @@
       "estado": "PAGADO",
       "orden": "01abfe07-84f9-4f3d-ac4e-0dbafab8234f"
     },
+    "523": {
+      "estado": "PENDIENTE",
+      "orden": "1a094224-f74c-4e63-8108-c3a5af85f82e"
+    },
     "524": {
       "estado": "PAGADO",
       "orden": "044061f7-8648-43aa-9da5-13804f27e29e"
@@ -1818,6 +1822,10 @@
       "estado": "PAGADO",
       "orden": "cb5c53ca-20a6-4686-b17e-6bb78b21cff8"
     },
+    "699": {
+      "estado": "PENDIENTE",
+      "orden": "1a094224-f74c-4e63-8108-c3a5af85f82e"
+    },
     "702": {
       "estado": "PAGADO",
       "orden": "c237f336-f444-43a6-aed4-97aa59946a17"
@@ -2225,6 +2233,10 @@
     "857": {
       "estado": "PAGADO",
       "orden": "078c46ca-22fc-47fa-be8d-f0ad378877e8"
+    },
+    "859": {
+      "estado": "PENDIENTE",
+      "orden": "1a094224-f74c-4e63-8108-c3a5af85f82e"
     },
     "861": {
       "estado": "PENDIENTE",
@@ -5360,6 +5372,23 @@
       "registrado": 1795910132,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795910161,
+      "comprobanteHash": null
+    },
+    "1a094224-f74c-4e63-8108-c3a5af85f82e": {
+      "numeros": [
+        523,
+        699,
+        859
+      ],
+      "seudonimo": "Andres P.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BHQ3Q49nmgYncyWLfPyjarvCN3mSuXPuAkgs3ISBTc+iVtQDXbdrEdOrmDAm4Qcmj4ZxH4oEDORuwecv30QpfIRONahNhzBv4Kui+RpvkzkpVrgzugceJlc2IKQrJwGABvicOaWes1JK2ADyXhNxWOsMiwI+w1dRzu+CyvvtOWJKZgekxmgMcy3IRrUDpgvTdWJiIILFf+cYdR8LZdjtUnWKlgZBSTk63i14Jh2w",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795910347,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
