@@ -307,7 +307,7 @@
       "orden": "62891590-fc95-43fb-81ff-d1dcc30ad528"
     },
     "146": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "f5b596d1-de3a-4e3b-8fe0-dfd22740d088"
     },
     "147": {
@@ -675,7 +675,7 @@
       "orden": "ed157b70-0714-45bf-a740-6e0c4d73bbcc"
     },
     "319": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "f5b596d1-de3a-4e3b-8fe0-dfd22740d088"
     },
     "322": {
@@ -1163,7 +1163,7 @@
       "orden": "80f60ff1-fe6b-445f-b3b1-55f1d82a395b"
     },
     "563": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "f5b596d1-de3a-4e3b-8fe0-dfd22740d088"
     },
     "564": {
@@ -4204,11 +4204,11 @@
       "ciudad": "Casanare",
       "metodo": "Transferencia",
       "privado": "enc1:BLTbE+9+XkNkWRZhIxCujPzC4yn72vep2MH1h5fPE9XiWZtQSpriMSw3kKOOxigG8i472FZThVReV167O8sdoLay0EEjit2cKh+XwSGOaSjUTe6O7sD43HqRTceA7Ag2KOQIjot4QHjNuB7GvHpqnCk5yRrL9o+hnZx898yhAvyUrh+fdXRXxeADK9wr5S0IAg4Dl8NFioGlxYV++hjMcJIq4ljoFmxSLYA=",
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "registrado": 1795878822,
-      "aprobadoPor": null,
-      "aprobado": null,
+      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobado": 1795878852,
       "comprobanteHash": null
     }
   }
