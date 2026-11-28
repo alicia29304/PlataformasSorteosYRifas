@@ -1762,6 +1762,10 @@
       "estado": "PAGADO",
       "orden": "b1c8e23c-afd3-4171-95f8-1e4db0777397"
     },
+    "679": {
+      "estado": "PENDIENTE",
+      "orden": "944dedb5-85a0-4d6f-841c-eb2d79f6aacb"
+    },
     "680": {
       "estado": "PAGADO",
       "orden": "0f038676-f815-4d22-9e70-5c9ef5c8f1f9"
@@ -1993,6 +1997,10 @@
     "769": {
       "estado": "PAGADO",
       "orden": "4c2bc843-c6df-40e5-926e-12af012caa3e"
+    },
+    "770": {
+      "estado": "PENDIENTE",
+      "orden": "944dedb5-85a0-4d6f-841c-eb2d79f6aacb"
     },
     "772": {
       "estado": "PAGADO",
@@ -2461,6 +2469,10 @@
     "941": {
       "estado": "PAGADO",
       "orden": "aa92f709-4814-4724-b36a-cbcb8c738f0d"
+    },
+    "943": {
+      "estado": "PENDIENTE",
+      "orden": "944dedb5-85a0-4d6f-841c-eb2d79f6aacb"
     },
     "944": {
       "estado": "PAGADO",
@@ -5331,6 +5343,23 @@
       "registrado": 1795909764,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795909807,
+      "comprobanteHash": null
+    },
+    "944dedb5-85a0-4d6f-841c-eb2d79f6aacb": {
+      "numeros": [
+        679,
+        770,
+        943
+      ],
+      "seudonimo": "Indira B.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BDNeTkD9w+5UNBijt4xOwvEY/JsoJ1ISko7KuXjJtGdnTZu8EWbaSwwHTSE86dkb+WXjvnkT94Z4SH/KoHfwOBKGXqNuZKLxr7Vu2BX4m23sZ9NwSaTrGMIJhmVJunQVprvaJwqKBS3cRr+vDNeXbje1ObvLlbj/rW5g/S6EuOtALKfU2IYT/nwDStQzl/5rqWWTA+bznrJSHKM7QhquJkBHN7H37WPpTQZ17XkgMIg=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795910132,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
