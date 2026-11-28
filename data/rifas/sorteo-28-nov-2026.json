@@ -194,6 +194,10 @@
       "estado": "PENDIENTE",
       "orden": "f2d9fbe1-be6c-49c2-ab0c-0d51bfed40d4"
     },
+    "89": {
+      "estado": "PENDIENTE",
+      "orden": "2e526b26-4f5b-43f9-b014-c1a1ffc0ffaf"
+    },
     "92": {
       "estado": "PENDIENTE",
       "orden": "a6cda9a2-8391-41ef-8f27-780f077dc3b8"
@@ -1422,6 +1426,10 @@
       "estado": "PAGADO",
       "orden": "22e399b2-a713-4de0-ae42-0488f384024d"
     },
+    "707": {
+      "estado": "PENDIENTE",
+      "orden": "2e526b26-4f5b-43f9-b014-c1a1ffc0ffaf"
+    },
     "708": {
       "estado": "PENDIENTE",
       "orden": "82a4e1ab-9fa1-4991-b709-8c1c2c7b25d2"
@@ -1833,6 +1841,10 @@
     "895": {
       "estado": "PAGADO",
       "orden": "03ff9c6c-2fd3-434d-810a-f110ca292385"
+    },
+    "896": {
+      "estado": "PENDIENTE",
+      "orden": "2e526b26-4f5b-43f9-b014-c1a1ffc0ffaf"
     },
     "898": {
       "estado": "PAGADO",
@@ -4117,6 +4129,23 @@
       "registrado": 1795877188,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795877221,
+      "comprobanteHash": null
+    },
+    "2e526b26-4f5b-43f9-b014-c1a1ffc0ffaf": {
+      "numeros": [
+        89,
+        707,
+        896
+      ],
+      "seudonimo": "Dina R.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BKR950q1eBIYJVQ4EjVBZ/0Vv8DVV0Q+9Mb+tP0w8U5WbHqo/xocZ9+/T/22knOo/WsDW7xQsyOqNJo9QzF6OZ7+KGJBgF7uQF+13mnPUqd+NO9V7w2OL2lVZkZpxQgfDbavK7+QQVcXq0uyqz02C4rojRPYyHylVFFDbjnYPB+hhgU3arUEY0CUXqlyEmyO/wOewbhN3xEuZk6eIqt+kdkREHfy",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795877345,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
