@@ -186,6 +186,10 @@
       "estado": "PAGADO",
       "orden": "6ece70ce-4f2a-4717-9f54-5053e48f7c2d"
     },
+    "84": {
+      "estado": "PENDIENTE",
+      "orden": "25d100a5-c649-4a22-aa7b-4f78ae2a8fa3"
+    },
     "86": {
       "estado": "PAGADO",
       "orden": "ed157b70-0714-45bf-a740-6e0c4d73bbcc"
@@ -321,6 +325,10 @@
     "151": {
       "estado": "PENDIENTE",
       "orden": "787f9dac-8345-475f-ab04-32d12d05b01e"
+    },
+    "152": {
+      "estado": "PENDIENTE",
+      "orden": "25d100a5-c649-4a22-aa7b-4f78ae2a8fa3"
     },
     "154": {
       "estado": "PENDIENTE",
@@ -526,6 +534,10 @@
       "estado": "PENDIENTE",
       "orden": "078c46ca-22fc-47fa-be8d-f0ad378877e8"
     },
+    "249": {
+      "estado": "PENDIENTE",
+      "orden": "25d100a5-c649-4a22-aa7b-4f78ae2a8fa3"
+    },
     "251": {
       "estado": "PAGADO",
       "orden": "22e399b2-a713-4de0-ae42-0488f384024d"
@@ -614,6 +626,10 @@
       "estado": "PAGADO",
       "orden": "f346d57d-ca32-4491-a322-8d2a768eb1d8"
     },
+    "291": {
+      "estado": "PENDIENTE",
+      "orden": "25d100a5-c649-4a22-aa7b-4f78ae2a8fa3"
+    },
     "292": {
       "estado": "PENDIENTE",
       "orden": "c8f9e55c-00b8-4cd3-bae4-b324f889b37e"
@@ -665,6 +681,10 @@
     "311": {
       "estado": "PAGADO",
       "orden": "0ca535c3-15ab-4b67-9975-0129db965d16"
+    },
+    "314": {
+      "estado": "PENDIENTE",
+      "orden": "25d100a5-c649-4a22-aa7b-4f78ae2a8fa3"
     },
     "317": {
       "estado": "PENDIENTE",
@@ -1385,6 +1405,10 @@
     "668": {
       "estado": "PENDIENTE",
       "orden": "a06785ae-aa01-4cae-a243-078b5ea2b74f"
+    },
+    "669": {
+      "estado": "PENDIENTE",
+      "orden": "25d100a5-c649-4a22-aa7b-4f78ae2a8fa3"
     },
     "670": {
       "estado": "PAGADO",
@@ -4209,6 +4233,26 @@
       "registrado": 1795878822,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795878852,
+      "comprobanteHash": null
+    },
+    "25d100a5-c649-4a22-aa7b-4f78ae2a8fa3": {
+      "numeros": [
+        84,
+        152,
+        249,
+        291,
+        314,
+        669
+      ],
+      "seudonimo": "Marbelis S.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BMQ+BiY/gq69f9EbyHrIo4pX7stjjybBhI3B0Xbzzs5/Q1vQhVEGqwiRN7QgNUbaulYfyS/n1NOO0PU7rhJ1eYGgyTaPWltQnSyplNVFd43wpL8m2ncMfP6zoIgCUYkCyoqlHNtUjiD/c6AgXdOx4cUs1spyVUaE0LlisgPW8gCMTqGoGDR6qQDQHs0NK3lMefS38LDbXALjj7d6kxKltTSRKsoBTvf7Ud3XlA==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795882232,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
