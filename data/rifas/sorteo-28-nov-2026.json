@@ -234,6 +234,10 @@
       "estado": "PAGADO",
       "orden": "ca43a3de-2948-4c68-aa40-1d0d3ce57624"
     },
+    "96": {
+      "estado": "PENDIENTE",
+      "orden": "8575c3e0-e338-43d9-9c68-ab5cd29a4b6a"
+    },
     "97": {
       "estado": "PENDIENTE",
       "orden": "5dbdf28b-0043-4d9e-8130-a16b7ed6cc9a"
@@ -593,6 +597,10 @@
     "238": {
       "estado": "PAGADO",
       "orden": "abb9b53f-9c59-46d0-a163-1be506794255"
+    },
+    "239": {
+      "estado": "PENDIENTE",
+      "orden": "8575c3e0-e338-43d9-9c68-ab5cd29a4b6a"
     },
     "241": {
       "estado": "PAGADO",
@@ -1713,6 +1721,10 @@
     "695": {
       "estado": "PAGADO",
       "orden": "54735da5-9c24-433a-850c-c5fac203fb79"
+    },
+    "696": {
+      "estado": "PENDIENTE",
+      "orden": "8575c3e0-e338-43d9-9c68-ab5cd29a4b6a"
     },
     "697": {
       "estado": "PAGADO",
@@ -5040,6 +5052,23 @@
       "registrado": 1795902489,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795902522,
+      "comprobanteHash": null
+    },
+    "8575c3e0-e338-43d9-9c68-ab5cd29a4b6a": {
+      "numeros": [
+        96,
+        239,
+        696
+      ],
+      "seudonimo": "Wilo W.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BJHLk/jd8J97GqQYnHDGrUZPZG6HkUWP28VoBjQyFJNBfEECEIX/1Fi2yQCCaX1dI49bgGhWsM0xBA4PgGETcGhHIlmPSHy0RtC8OPUBAlrHhhCJACzzjA/DFEyMRJ7zarlGC557VP4WGIx+mK0TYZNc420TMQlaVx6T7HlBNGvnEY+V5hz57/AtD3P2cSqScsIKdzL6VYxeUqwSnvawVKmqzoCprYeh",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795903377,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
