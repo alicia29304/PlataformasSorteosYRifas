@@ -394,6 +394,10 @@
       "estado": "PAGADO",
       "orden": "ca29e70e-a042-41a8-8656-ad8786a3193f"
     },
+    "169": {
+      "estado": "PENDIENTE",
+      "orden": "c2484ceb-c139-4d75-91fc-924ed7658699"
+    },
     "171": {
       "estado": "PAGADO",
       "orden": "755fcab4-119b-4b33-93ea-e5b618b3630e"
@@ -777,6 +781,10 @@
     "331": {
       "estado": "PENDIENTE",
       "orden": "9a2c4191-3d77-4b65-ac40-45dbbf8f9bc2"
+    },
+    "332": {
+      "estado": "PENDIENTE",
+      "orden": "c2484ceb-c139-4d75-91fc-924ed7658699"
     },
     "333": {
       "estado": "PAGADO",
@@ -1549,6 +1557,10 @@
     "675": {
       "estado": "PAGADO",
       "orden": "c1369824-a994-417e-8dca-b4524842fb65"
+    },
+    "676": {
+      "estado": "PENDIENTE",
+      "orden": "c2484ceb-c139-4d75-91fc-924ed7658699"
     },
     "678": {
       "estado": "PAGADO",
@@ -4622,6 +4634,23 @@
       "registrado": 1795896578,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795896605,
+      "comprobanteHash": null
+    },
+    "c2484ceb-c139-4d75-91fc-924ed7658699": {
+      "numeros": [
+        169,
+        332,
+        676
+      ],
+      "seudonimo": "Ninfa G.",
+      "ciudad": "Cabuyaro",
+      "metodo": "Transferencia",
+      "privado": "enc1:BNPTB4WjosFZmRUUfk0NPqt8/i20T5l6E4+45aI6PIPaMQVhfUmswvRpyjkdisV4DLfq3zgd/OE6wmxahfK6HxdUUnoxZbOsARS1O/4/3JT3tAb87Hen1Nf2L9BsuM88tLo2bc0fql/svQfCpEsu7DXwn+3BWXb8yywuKDnzYdGV4RHuzEbfXf+UyO4j2c/ufnp6kxvnnJ7c8Th59bkmTuBmvBrMJlTj8c/Hdw==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795897398,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
