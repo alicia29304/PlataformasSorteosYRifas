@@ -1254,6 +1254,10 @@
       "estado": "PAGADO",
       "orden": "ca29e70e-a042-41a8-8656-ad8786a3193f"
     },
+    "514": {
+      "estado": "PENDIENTE",
+      "orden": "0f038676-f815-4d22-9e70-5c9ef5c8f1f9"
+    },
     "519": {
       "estado": "PAGADO",
       "orden": "d94a817c-5222-41f7-b3e3-01293a28dd88"
@@ -1669,6 +1673,10 @@
     "678": {
       "estado": "PAGADO",
       "orden": "b1c8e23c-afd3-4171-95f8-1e4db0777397"
+    },
+    "680": {
+      "estado": "PENDIENTE",
+      "orden": "0f038676-f815-4d22-9e70-5c9ef5c8f1f9"
     },
     "681": {
       "estado": "PAGADO",
@@ -2377,6 +2385,10 @@
     "966": {
       "estado": "PAGADO",
       "orden": "f346d57d-ca32-4491-a322-8d2a768eb1d8"
+    },
+    "970": {
+      "estado": "PENDIENTE",
+      "orden": "0f038676-f815-4d22-9e70-5c9ef5c8f1f9"
     },
     "971": {
       "estado": "PAGADO",
@@ -5011,6 +5023,23 @@
       "registrado": 1795900554,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795900581,
+      "comprobanteHash": null
+    },
+    "0f038676-f815-4d22-9e70-5c9ef5c8f1f9": {
+      "numeros": [
+        514,
+        680,
+        970
+      ],
+      "seudonimo": "Laura L.",
+      "ciudad": "Cabuyaro",
+      "metodo": "Efectivo",
+      "privado": "enc1:BPwtW6ETLxmPL8Vd0ll6PXCUz+cVrNguqNPRXvgLEMmgIn44kOrzVm93jE8eCoZ+Rns2EZUN3RC4CFEaj6JhkxPJMHfaSjFMKhzDIQonUWmm3xqwaIU+5VYBt/adjk8dNk7z9dss/aG9kjNi6hOX7ywR8BOA+cygaFP0lzZxCuGxCpOYUAefTRONk6DI+x/Fv+IJsCl+EAN18wVPV171le1fPXQ7mWsKvcWg",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795902489,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
