@@ -154,6 +154,10 @@
       "estado": "PENDIENTE",
       "orden": "9a2c4191-3d77-4b65-ac40-45dbbf8f9bc2"
     },
+    "62": {
+      "estado": "PENDIENTE",
+      "orden": "cbbda978-cd8e-47a6-b4ca-3e9864db447e"
+    },
     "63": {
       "estado": "PAGADO",
       "orden": "af22eee8-f30c-4a46-9fd9-ce93f862943a"
@@ -541,6 +545,10 @@
     "211": {
       "estado": "PAGADO",
       "orden": "755fcab4-119b-4b33-93ea-e5b618b3630e"
+    },
+    "212": {
+      "estado": "PENDIENTE",
+      "orden": "cbbda978-cd8e-47a6-b4ca-3e9864db447e"
     },
     "213": {
       "estado": "PENDIENTE",
@@ -1946,6 +1954,10 @@
       "estado": "PAGADO",
       "orden": "ba6a9b68-d566-4909-a348-fdea375c8c95"
     },
+    "791": {
+      "estado": "PENDIENTE",
+      "orden": "cbbda978-cd8e-47a6-b4ca-3e9864db447e"
+    },
     "792": {
       "estado": "PAGADO",
       "orden": "f346d57d-ca32-4491-a322-8d2a768eb1d8"
@@ -2341,6 +2353,10 @@
     "936": {
       "estado": "PENDIENTE",
       "orden": "c8f9e55c-00b8-4cd3-bae4-b324f889b37e"
+    },
+    "937": {
+      "estado": "PENDIENTE",
+      "orden": "cbbda978-cd8e-47a6-b4ca-3e9864db447e"
     },
     "938": {
       "estado": "PAGADO",
@@ -5069,6 +5085,24 @@
       "registrado": 1795903377,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795903413,
+      "comprobanteHash": null
+    },
+    "cbbda978-cd8e-47a6-b4ca-3e9864db447e": {
+      "numeros": [
+        62,
+        212,
+        791,
+        937
+      ],
+      "seudonimo": "Daniela R.",
+      "ciudad": "Monterrey",
+      "metodo": "Transferencia",
+      "privado": "enc1:BH4GV3d8OYaYMUySE4qVeuQvXmEyjw1a3kKMu0SojADoefKrjiXFXF+1qUhFNx0xKvRgHqoHWnQRxExCS7mU97bN+wrvpRdDb0QIJ7phvlQ/HAyP5ab2fsZK/v1ZNE85CbDmRZYjBGMCyeFPUuOIH7It/1tja1uZ50WemzM8bA7CTYViEKKYtVUbM4sZf6YLlqUtSRTi5YfB09UwFIfWN5t6QUPZpTCJtx3jATwvp/ts",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795905502,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
