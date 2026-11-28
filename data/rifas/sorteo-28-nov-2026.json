@@ -582,6 +582,10 @@
       "estado": "PENDIENTE",
       "orden": "9b299b6c-c7cd-4635-9af0-1ea46a783f06"
     },
+    "219": {
+      "estado": "PENDIENTE",
+      "orden": "a500ffd9-3b8a-40bd-9928-27df1b709e84"
+    },
     "222": {
       "estado": "PAGADO",
       "orden": "416f3c4b-f1ae-4e35-8bb6-2955b0a0b8f6"
@@ -1118,6 +1122,10 @@
       "estado": "PAGADO",
       "orden": "c237f336-f444-43a6-aed4-97aa59946a17"
     },
+    "429": {
+      "estado": "PENDIENTE",
+      "orden": "a500ffd9-3b8a-40bd-9928-27df1b709e84"
+    },
     "431": {
       "estado": "PAGADO",
       "orden": "5bbfbe56-2ef2-4730-b3cb-40f6d418a936"
@@ -1558,6 +1566,10 @@
       "estado": "PAGADO",
       "orden": "54735da5-9c24-433a-850c-c5fac203fb79"
     },
+    "612": {
+      "estado": "PENDIENTE",
+      "orden": "a500ffd9-3b8a-40bd-9928-27df1b709e84"
+    },
     "613": {
       "estado": "PENDIENTE",
       "orden": "8dfbefc6-d339-4313-96a1-7a7a7ac2a424"
@@ -1653,6 +1665,10 @@
     "643": {
       "estado": "PAGADO",
       "orden": "0c23cf32-3be8-421c-9f8d-84b1c57adbe0"
+    },
+    "644": {
+      "estado": "PENDIENTE",
+      "orden": "a500ffd9-3b8a-40bd-9928-27df1b709e84"
     },
     "645": {
       "estado": "PAGADO",
@@ -5268,6 +5284,24 @@
       "registrado": 1795909130,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795909163,
+      "comprobanteHash": null
+    },
+    "a500ffd9-3b8a-40bd-9928-27df1b709e84": {
+      "numeros": [
+        219,
+        429,
+        612,
+        644
+      ],
+      "seudonimo": "Sonnel M.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BAUTOMOIcrs+mUBClHaR6lTpzyGQyAMsn1A3yeS0C6gmZRseuX4pCcZ/WCUOVDPDcs7CAo//eUoUxJXfm0CwtbJFQkJF9tTpV0HYsTHyFuJCpXnqYsC/irqirPFGacRTAJZOC2PPT56kOWpx+vLamzuwzCMH0CpSXtjdgYIfDq0SKVkZU9znRfMSOrvy5JpnCvVUlusypQAaJn4gIq7J1c9t0Fv3n31VnXxJ0sI=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795909649,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
