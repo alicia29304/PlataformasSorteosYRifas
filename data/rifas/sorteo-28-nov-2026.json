@@ -142,6 +142,10 @@
       "estado": "PENDIENTE",
       "orden": "9a2c4191-3d77-4b65-ac40-45dbbf8f9bc2"
     },
+    "63": {
+      "estado": "PENDIENTE",
+      "orden": "af22eee8-f30c-4a46-9fd9-ce93f862943a"
+    },
     "64": {
       "estado": "PAGADO",
       "orden": "d4584401-233b-41f1-81c1-81ec13b1d4b0"
@@ -970,6 +974,10 @@
       "estado": "PAGADO",
       "orden": "5bbfbe56-2ef2-4730-b3cb-40f6d418a936"
     },
+    "432": {
+      "estado": "PENDIENTE",
+      "orden": "af22eee8-f30c-4a46-9fd9-ce93f862943a"
+    },
     "435": {
       "estado": "PENDIENTE",
       "orden": "7b0cc7f8-37e5-4656-b228-3b338005a885"
@@ -1685,6 +1693,10 @@
     "759": {
       "estado": "PAGADO",
       "orden": "4b17798d-ad6e-403e-ac74-7cbaf4cc0b2d"
+    },
+    "761": {
+      "estado": "PENDIENTE",
+      "orden": "af22eee8-f30c-4a46-9fd9-ce93f862943a"
     },
     "766": {
       "estado": "PAGADO",
@@ -4448,6 +4460,23 @@
       "registrado": 1795886367,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795886394,
+      "comprobanteHash": null
+    },
+    "af22eee8-f30c-4a46-9fd9-ce93f862943a": {
+      "numeros": [
+        63,
+        432,
+        761
+      ],
+      "seudonimo": "Yarbey Y.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BC1eAfDy4K3gspL4oqpWmnwG7VrLFL4cB/kl2su2TIIpSSxEnTf9FYM4CU+nbufeqm+cchwyqJ4xuMZKDvAURIx8JYyG94f0ayinkOYLNTJh/Y8XCqiW3WpWYClEPf0dKnp6lQx+C7Sb0ltkPtd2FjUJzspkdzrtK1pNyDcAxOEOegbyFlvEueY/iGdyI+Cs3u6TdaeW6/kCWf/ol994SesGA7UrMrZo+ao6bw==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795887926,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
