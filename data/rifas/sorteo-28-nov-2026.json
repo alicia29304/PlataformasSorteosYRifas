@@ -130,6 +130,10 @@
       "estado": "PAGADO",
       "orden": "b1c8e23c-afd3-4171-95f8-1e4db0777397"
     },
+    "40": {
+      "estado": "PENDIENTE",
+      "orden": "c0ab3cb8-b794-454f-844d-7bccae3ec615"
+    },
     "41": {
       "estado": "PAGADO",
       "orden": "82a4e1ab-9fa1-4991-b709-8c1c2c7b25d2"
@@ -993,6 +997,10 @@
     "342": {
       "estado": "PAGADO",
       "orden": "9a68d786-fa31-4d66-9f74-e6d5aca6e457"
+    },
+    "343": {
+      "estado": "PENDIENTE",
+      "orden": "c0ab3cb8-b794-454f-844d-7bccae3ec615"
     },
     "344": {
       "estado": "PAGADO",
@@ -2261,6 +2269,10 @@
     "793": {
       "estado": "PAGADO",
       "orden": "b1c8e23c-afd3-4171-95f8-1e4db0777397"
+    },
+    "794": {
+      "estado": "PENDIENTE",
+      "orden": "c0ab3cb8-b794-454f-844d-7bccae3ec615"
     },
     "799": {
       "estado": "PAGADO",
@@ -5925,6 +5937,23 @@
       "registrado": 1795919759,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795919788,
+      "comprobanteHash": null
+    },
+    "c0ab3cb8-b794-454f-844d-7bccae3ec615": {
+      "numeros": [
+        40,
+        343,
+        794
+      ],
+      "seudonimo": "Yaneth Y.",
+      "ciudad": "Caburyaro",
+      "metodo": "Transferencia",
+      "privado": "enc1:BEhJIRF/7D4CJBXlgvw1+SAKnVACC0ksbqOsRLSTTuh/G8F+Uq/Civ0hVPXvgis9Zspd0anh6XyTKLlVMFswhyvi8OGxehvwnKn/3eeVHHaaVQvRwFJNziyxvpvnhd5b4HH7FyOxf8wSWt8TL9WwLCPEYNHPpKh4MlkMAYPyekLu45arVc+naIenY0dz2URtuVuEcsY21G38sgerseySdDYM/gBX/Qq7CDFHIyYz",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795923044,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
