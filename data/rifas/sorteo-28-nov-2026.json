@@ -674,6 +674,10 @@
       "estado": "PAGADO",
       "orden": "410bc52d-1994-43d8-b6a5-f04f7079ffd3"
     },
+    "245": {
+      "estado": "PENDIENTE",
+      "orden": "75369cc8-817b-44c4-86d2-de9ab6cfb5bc"
+    },
     "246": {
       "estado": "PAGADO",
       "orden": "53e225cd-96d2-4ac6-98cc-194bcb675b2f"
@@ -2082,6 +2086,10 @@
       "estado": "PAGADO",
       "orden": "54735da5-9c24-433a-850c-c5fac203fb79"
     },
+    "783": {
+      "estado": "PENDIENTE",
+      "orden": "75369cc8-817b-44c4-86d2-de9ab6cfb5bc"
+    },
     "784": {
       "estado": "PAGADO",
       "orden": "078c46ca-22fc-47fa-be8d-f0ad378877e8"
@@ -2241,6 +2249,10 @@
     "845": {
       "estado": "PAGADO",
       "orden": "82a4e1ab-9fa1-4991-b709-8c1c2c7b25d2"
+    },
+    "846": {
+      "estado": "PENDIENTE",
+      "orden": "75369cc8-817b-44c4-86d2-de9ab6cfb5bc"
     },
     "847": {
       "estado": "PAGADO",
@@ -5482,6 +5494,23 @@
       "registrado": 1795910655,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795910693,
+      "comprobanteHash": null
+    },
+    "75369cc8-817b-44c4-86d2-de9ab6cfb5bc": {
+      "numeros": [
+        245,
+        783,
+        846
+      ],
+      "seudonimo": "Karen C.",
+      "ciudad": "Villa",
+      "metodo": "Transferencia",
+      "privado": "enc1:BNSdgZu1TJ3CHLFDKwwSndDz6Oeh0d1oZDnMd9fY1nNRXgDw+RDcn7jx5MtockwdEocvt4kCq19YhNh2UGmQMOjRPN+SD/oFIjzGcvSHP61xcMv+icdStXSuD2RWp5YrCrnNnTUy6YLfd8QQyRjSrhSokybe1xWNtxFXEVTjPcnQMMJQpN2z1lc5wCevR1AsyibgDF8hT0wuxMFf+DlfzS8V/C3XpFqVWC8K",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795910930,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
