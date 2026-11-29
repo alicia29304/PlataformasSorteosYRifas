@@ -62,4 +62,15 @@ if (PADRE) {
   window.addEventListener("eip6963:requestProvider", anunciar);
   anunciar();
   window.parent.postMessage({ fw: 1, tipo: "lista" }, PADRE);
+
+  // Avisa a la cartera en que pagina esta la web (rutas y #apartados) para que su barra
+  // muestre esa direccion y los favoritos guarden la pagina exacta, no solo la principal.
+  const ubicacion = () => window.parent.postMessage({ fw: 1, tipo: "ubicacion", url: location.href }, PADRE);
+  for (const m of ["pushState", "replaceState"]) {
+    const original = history[m];
+    history[m] = function (...args) { const r = original.apply(this, args); ubicacion(); return r; };
+  }
+  window.addEventListener("hashchange", ubicacion);
+  window.addEventListener("popstate", ubicacion);
+  ubicacion();
 }
