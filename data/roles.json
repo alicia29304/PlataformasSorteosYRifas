@@ -65,7 +65,11 @@
         "sorteo-28-nov-2026"
       ],
       "llave": {
-        "publica": "BIlHsN2+dejyh90xYxdCoAW9U3P3vLPBxbDSVJHuIRa5VHu2jif/1wXvr6PQmU31Dc/RQcNHlKKZxRjJ/Mrh+9E="
+        "publica": "BIlHsN2+dejyh90xYxdCoAW9U3P3vLPBxbDSVJHuIRa5VHu2jif/1wXvr6PQmU31Dc/RQcNHlKKZxRjJ/Mrh+9E=",
+        "entrega": {
+          "para": "BIlHsN2+dejyh90xYxdCoAW9U3P3vLPBxbDSVJHuIRa5VHu2jif/1wXvr6PQmU31Dc/RQcNHlKKZxRjJ/Mrh+9E=",
+          "cifrado": "enc1:BG54qt8XV+6NfZUxD1c+dqvF+GNi3dZVJhQZfcbUzaF3ft6PRFnePzPPRBMsO7dDTFbBFRm+CW23G/B31yl7DFLx+F9CrspFRGdZV6/txcbEL25HvFkHLjQqyeFGFP8RCOo3WKV/OxKNL73UlZNz3C4FpNBO9IbgYVqFxzi0duSzHb62ir7SWq27L+rQNQXiRpJ6jcGC7GxrsVnlpGxwV6yBUzLp8MO6Gsv/OLB6qM3uyHovK5ub1NV3W2Ub8+GHL4T2/BKTdkJIsRULw+EYUgr49y/ks1q8GYAcuXpl9wS5PlIHPO7pAf4H207f9LQcyiJFCtYQ8OqIBMx6wX+Oqxiqef+4oy2CBbyRFqbvGB/ftSDibVmBQekYpbQuWUlJnhnZrpaEeCpOKr0OhgejMy6o"
+        }
       }
     }
   }
