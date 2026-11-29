@@ -80,13 +80,26 @@
   {
     "slug": "sorteo-28-nov-2026",
     "titulo": "Sorteo 28 Nov 2026",
-    "estado": "ACTIVA",
+    "estado": "CERRADA",
     "precioCop": 3000,
     "min": 1,
     "max": 999,
     "finVentas": "2026-11-29T04:10:00.000Z",
     "fechaSorteo": "2026-11-29T04:30:00.000Z",
     "creada": 1795372412,
+    "archivada": false,
+    "numeroGanador": null
+  },
+  {
+    "slug": "sorteo-5-dic-2026",
+    "titulo": "Sorteo 5 Dic 2026",
+    "estado": "ACTIVA",
+    "precioCop": 3000,
+    "min": 1,
+    "max": 999,
+    "finVentas": "2026-12-06T04:10:00.000Z",
+    "fechaSorteo": "2026-12-06T04:30:00.000Z",
+    "creada": 1795927120,
     "archivada": false,
     "numeroGanador": null
   },
@@ -102,18 +115,5 @@
     "creada": 1794001383,
     "archivada": true,
     "numeroGanador": 250
-  },
-  {
-    "slug": "sorteo-5-dic-2026",
-    "titulo": "Sorteo 5 Dic 2026",
-    "estado": "ACTIVA",
-    "precioCop": 3000,
-    "min": 1,
-    "max": 999,
-    "finVentas": "2026-12-06T04:10:00.000Z",
-    "fechaSorteo": "2026-12-06T04:30:00.000Z",
-    "creada": 1795927120,
-    "archivada": false,
-    "numeroGanador": null
   }
 ]
