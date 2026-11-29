@@ -518,6 +518,10 @@
       "estado": "PENDIENTE",
       "orden": "a9f5a63b-0a77-4429-8000-16342cb40747"
     },
+    "184": {
+      "estado": "PENDIENTE",
+      "orden": "04426805-a6c8-41cc-9a71-b5789c8adfd7"
+    },
     "185": {
       "estado": "PAGADO",
       "orden": "0c23cf32-3be8-421c-9f8d-84b1c57adbe0"
@@ -877,6 +881,10 @@
     "311": {
       "estado": "PAGADO",
       "orden": "0ca535c3-15ab-4b67-9975-0129db965d16"
+    },
+    "312": {
+      "estado": "PENDIENTE",
+      "orden": "04426805-a6c8-41cc-9a71-b5789c8adfd7"
     },
     "313": {
       "estado": "PAGADO",
@@ -2621,6 +2629,10 @@
     "941": {
       "estado": "PAGADO",
       "orden": "aa92f709-4814-4724-b36a-cbcb8c738f0d"
+    },
+    "942": {
+      "estado": "PENDIENTE",
+      "orden": "04426805-a6c8-41cc-9a71-b5789c8adfd7"
     },
     "943": {
       "estado": "PAGADO",
@@ -5695,6 +5707,23 @@
       "registrado": 1795913439,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795913467,
+      "comprobanteHash": null
+    },
+    "04426805-a6c8-41cc-9a71-b5789c8adfd7": {
+      "numeros": [
+        184,
+        312,
+        942
+      ],
+      "seudonimo": "Tibisay T.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BOTVmEI+2zltOXBu3ALci7Pg4e5gcF4vhGq9/PJySQNkSRl79Tf+UofjTMx3QDVB2DLLh3XVEw8DQApzRh4LyD6X9LKCZDEgAqdYJJOSpBysiWDKTbdVj9ZhjYADnmymXrc0Fvho9bld4TYVlgaWGJZbv1U4OtKfhHBI9nH6oMcsIA1FkxaqWlxHaziWmfAZZpLCbEWoGGVJ6DpIh0nHlo9rX1HOkW3RBy2yUZyE",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795914501,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
