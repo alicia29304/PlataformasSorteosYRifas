@@ -694,6 +694,10 @@
       "estado": "PAGADO",
       "orden": "410bc52d-1994-43d8-b6a5-f04f7079ffd3"
     },
+    "244": {
+      "estado": "PENDIENTE",
+      "orden": "5379d4b0-1e54-4d55-87d9-afa949e1d91c"
+    },
     "245": {
       "estado": "PAGADO",
       "orden": "75369cc8-817b-44c4-86d2-de9ab6cfb5bc"
@@ -2086,6 +2090,10 @@
       "estado": "PAGADO",
       "orden": "67ef7591-a97a-4590-8b23-6424182f3e4d"
     },
+    "727": {
+      "estado": "PENDIENTE",
+      "orden": "5379d4b0-1e54-4d55-87d9-afa949e1d91c"
+    },
     "728": {
       "estado": "PAGADO",
       "orden": "f1f69016-8e03-4e8d-b028-d49f5e582c85"
@@ -2425,6 +2433,10 @@
     "857": {
       "estado": "PAGADO",
       "orden": "078c46ca-22fc-47fa-be8d-f0ad378877e8"
+    },
+    "858": {
+      "estado": "PENDIENTE",
+      "orden": "5379d4b0-1e54-4d55-87d9-afa949e1d91c"
     },
     "859": {
       "estado": "PAGADO",
@@ -5896,6 +5908,23 @@
       "registrado": 1795919289,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795919316,
+      "comprobanteHash": null
+    },
+    "5379d4b0-1e54-4d55-87d9-afa949e1d91c": {
+      "numeros": [
+        244,
+        727,
+        858
+      ],
+      "seudonimo": "Guillermo T.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BIr6zYAJDt2GkXJdeg5tdjxmi4SvREnirPoZ9pXon3xYDwpzRMod/YiErpQI9pG5ADSmxAXUhXUPKWrljMBqOoKx+Tc2xiazlr0BVKCU3cX3dKAW4Xn3z4pevEXOZV1tScIJ5v9ivRbJwTiIyblZYibLD6be6k9kuRZcglwpwGEpHfdeLoPfVR4fDIbuRkmRlLeIzkpz0emuba8CcEbWb0FL9D4gf2u97GT3w8FP",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795919759,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
