@@ -714,6 +714,10 @@
       "estado": "PAGADO",
       "orden": "82802be6-e11e-4655-9899-1200cc5bc982"
     },
+    "257": {
+      "estado": "PENDIENTE",
+      "orden": "d9a67432-f066-4080-83ef-655b31b61b75"
+    },
     "258": {
       "estado": "PAGADO",
       "orden": "f2d9fbe1-be6c-49c2-ab0c-0d51bfed40d4"
@@ -1381,6 +1385,10 @@
     "519": {
       "estado": "PAGADO",
       "orden": "d94a817c-5222-41f7-b3e3-01293a28dd88"
+    },
+    "520": {
+      "estado": "PENDIENTE",
+      "orden": "d9a67432-f066-4080-83ef-655b31b61b75"
     },
     "521": {
       "estado": "PAGADO",
@@ -2121,6 +2129,10 @@
     "793": {
       "estado": "PAGADO",
       "orden": "b1c8e23c-afd3-4171-95f8-1e4db0777397"
+    },
+    "799": {
+      "estado": "PENDIENTE",
+      "orden": "d9a67432-f066-4080-83ef-655b31b61b75"
     },
     "800": {
       "estado": "PAGADO",
@@ -5511,6 +5523,23 @@
       "registrado": 1795910930,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795910990,
+      "comprobanteHash": null
+    },
+    "d9a67432-f066-4080-83ef-655b31b61b75": {
+      "numeros": [
+        257,
+        520,
+        799
+      ],
+      "seudonimo": "Carlos M.",
+      "ciudad": "Yopal",
+      "metodo": "Transferencia",
+      "privado": "enc1:BDBYs7m+mVYnup0XfuwgiYPIiRi+cgRW2KbiX5UXWGoxPqK2wgMNCYj8YOtqeSK1hQSVSSxQ9dmniHeqplwkpPC9KNnA4vjFoTndmbUuYmmBMchVb+cGF03uo7HNII2yQ1kfd5xdll/lMDqixJkm575/B6Nx4LYL4YtX06wWuAfLLXyVB0Omwk4FsXdYQ6fgCF0pH80UHKHMv9LdKDdrwGFcPTicVEmJd7t4VA==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795911698,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
