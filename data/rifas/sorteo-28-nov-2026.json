@@ -1486,6 +1486,10 @@
       "estado": "PAGADO",
       "orden": "50abb533-83ba-474d-86bb-4ef2ad0b990a"
     },
+    "541": {
+      "estado": "PENDIENTE",
+      "orden": "2b24e9d5-8b84-43d9-acf5-4c999d32fc81"
+    },
     "542": {
       "estado": "PAGADO",
       "orden": "50abb533-83ba-474d-86bb-4ef2ad0b990a"
@@ -1681,6 +1685,10 @@
     "602": {
       "estado": "PAGADO",
       "orden": "0ae82133-4092-44d9-b7eb-30717fd43df9"
+    },
+    "603": {
+      "estado": "PENDIENTE",
+      "orden": "2b24e9d5-8b84-43d9-acf5-4c999d32fc81"
     },
     "604": {
       "estado": "PAGADO",
@@ -2417,6 +2425,10 @@
     "871": {
       "estado": "PAGADO",
       "orden": "9a2c4191-3d77-4b65-ac40-45dbbf8f9bc2"
+    },
+    "872": {
+      "estado": "PENDIENTE",
+      "orden": "2b24e9d5-8b84-43d9-acf5-4c999d32fc81"
     },
     "873": {
       "estado": "PAGADO",
@@ -5760,6 +5772,23 @@
       "registrado": 1795915168,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795915195,
+      "comprobanteHash": null
+    },
+    "2b24e9d5-8b84-43d9-acf5-4c999d32fc81": {
+      "numeros": [
+        541,
+        603,
+        872
+      ],
+      "seudonimo": "Afren R.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BODQJXMd3mhUwRZ30K5k2+ouaPXwYGKCG7dMJEspdZB8ONAg2o9WWAtmTAUKSwyZOtYePWbpcRdqLy5yktg6Modd58mVPG+GDUS7RqbtGGd4CdBVkBX2YW3zK0kTDu2eElMV6lGqDjfye+eokTrx9bkhrseIV3XZPPAYsushgtpdBKUThCQU8HPRX6FgVYn0kxkfW4h+vIWGIDXSWaZU1SKsSc33+/BXjcc=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795915318,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
