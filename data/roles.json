@@ -63,7 +63,10 @@
         "sorteo-14-nov-2026",
         "sorteo-21-nov-2026",
         "sorteo-28-nov-2026"
-      ]
+      ],
+      "llave": {
+        "publica": "BBiKi9HKPjTTRr1XK9QE1FU6P79kPrC2QneC8mG6HZmES4tESLOjmf9e9iWgUAdceWF7/EomnkbZ+M7PEf6qMMI="
+      }
     }
   }
 }
