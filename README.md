@@ -7,6 +7,11 @@ verifica antes de guardarlo. Proyecto independiente, derivado de
 
 **Web:** https://sorteos-web3.aliciagadiaz29304.workers.dev
 
+> **Datos de demostración.** Todas las rifas, compradores, pagos, comprobantes y ganadores que
+> aparecen en este repositorio y en la web son **simulados**, creados para probar el sistema.
+> No corresponden a personas, sorteos ni transacciones reales. Ver
+> [Descargo de responsabilidad](#️-descargo-de-responsabilidad).
+
 | Quién | Qué usa | Qué puede hacer |
 | --- | --- | --- |
 | Administrador | App de escritorio (Windows) | Rifas, vendedores, administradores, pagos, comprobantes, ganadores |
@@ -190,4 +195,34 @@ node execution/desplegar.mjs
 cd apps/escritorio && npx tauri build
 ```
 
-Licencia MIT.
+## ⚖️ Descargo de responsabilidad
+
+**Este proyecto es software libre, entregado «tal cual», sin garantías de ningún tipo.**
+
+**Datos simulados.** Las rifas, nombres, ciudades, números vendidos, pagos, comprobantes,
+ganadores y carteras que aparecen en este repositorio y en la web son de **demostración**. No
+corresponden a personas reales, no representan sorteos reales ni dinero recaudado, y no deben
+usarse como referencia de ninguna operación.
+
+En la mayoría de los países las **rifas y sorteos están regulados por la ley**. La persona u
+organización que instala y opera cada sorteo es la **única responsable** de:
+
+- cumplir la normativa y obtener los **permisos** aplicables en su jurisdicción;
+- **recaudar y administrar los pagos**, que se hacen por fuera del sistema;
+- **proteger los datos personales** de sus compradores y las claves que los cifran;
+- custodiar las **carteras y credenciales** de administradores y vendedores;
+- **entregar el premio** al ganador.
+
+El software **no organiza sorteos**, no mueve dinero ni criptomonedas, no interviene en los
+pagos ni en la entrega de premios, y sus autores **no se hacen responsables** del uso que
+terceros den a esta herramienta, de la pérdida de claves o credenciales, ni de la legalidad de
+los sorteos creados con ella. Las firmas de cartera solo autorizan cambios en los datos: no
+tienen costo ni transfieren fondos. Al usar este software aceptas ser el **único responsable**
+de tus sorteos.
+
+> Este texto es informativo y **no constituye asesoría legal**. Consulta la normativa de tu
+> jurisdicción antes de operar un sorteo.
+
+## 📄 Licencia
+
+[MIT](LICENSE): úsalo, modifícalo y distribúyelo libremente.
