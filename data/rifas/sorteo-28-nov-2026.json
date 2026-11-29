@@ -1398,6 +1398,10 @@
       "estado": "PAGADO",
       "orden": "0f038676-f815-4d22-9e70-5c9ef5c8f1f9"
     },
+    "515": {
+      "estado": "PENDIENTE",
+      "orden": "b79a2779-d00f-422e-956c-c428ea37c1d9"
+    },
     "519": {
       "estado": "PAGADO",
       "orden": "d94a817c-5222-41f7-b3e3-01293a28dd88"
@@ -1481,6 +1485,10 @@
     "549": {
       "estado": "PAGADO",
       "orden": "799b4ca8-5879-4b81-9176-a4d6d65f6e28"
+    },
+    "551": {
+      "estado": "PENDIENTE",
+      "orden": "b79a2779-d00f-422e-956c-c428ea37c1d9"
     },
     "552": {
       "estado": "PAGADO",
@@ -5608,6 +5616,22 @@
       "registrado": 1795912845,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795912877,
+      "comprobanteHash": null
+    },
+    "b79a2779-d00f-422e-956c-c428ea37c1d9": {
+      "numeros": [
+        515,
+        551
+      ],
+      "seudonimo": "Yan P.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BMqMYJOo0Cs6paks2Pt0jTO4oMIeNYRp/zwM1jEZvoINBz893Dg4HxUx7oPJ524GYaa0NB3UfsRiFHidS02S08fKW3DGAdLYAH/FXCkhemCVS/STVkHhtB4ResTCGfjekDOTprRlLTYiIa6M1jvM2c5SZp5LiIg2Qj9p2ZcYuiwjTVXlg/2+18/MrmkZyXA3IC0V5Pg8bx6eQCqRCdmYYfG0ye0wIJoail2G",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795913127,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
