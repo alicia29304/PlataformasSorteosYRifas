@@ -2,8 +2,7 @@
 
 Plataforma de rifas sin servidor propio ni base de datos. Los datos viven en este repositorio,
 cada cambio lo firma una cartera autorizada (MetaMask, Trust Wallet) y GitHub Actions lo
-verifica antes de guardarlo. Proyecto independiente, derivado de
-[PlataformasSorteosYRifas](https://github.com/jhonsu01/PlataformasSorteosYRifas).
+verifica antes de guardarlo.
 
 **Web:** https://sorteos-web3.aliciagadiaz29304.workers.dev
 
