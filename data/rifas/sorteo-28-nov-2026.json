@@ -1134,6 +1134,10 @@
       "estado": "PAGADO",
       "orden": "239e08be-3733-4e2b-a3e8-4a24942f9aa1"
     },
+    "414": {
+      "estado": "PENDIENTE",
+      "orden": "50abb533-83ba-474d-86bb-4ef2ad0b990a"
+    },
     "415": {
       "estado": "PAGADO",
       "orden": "32ff02aa-45aa-4bc7-baf8-2506788006e7"
@@ -1273,6 +1277,10 @@
     "463": {
       "estado": "PAGADO",
       "orden": "9a2c4191-3d77-4b65-ac40-45dbbf8f9bc2"
+    },
+    "468": {
+      "estado": "PENDIENTE",
+      "orden": "50abb533-83ba-474d-86bb-4ef2ad0b990a"
     },
     "470": {
       "estado": "PAGADO",
@@ -1445,6 +1453,14 @@
     "538": {
       "estado": "PAGADO",
       "orden": "b1c8e23c-afd3-4171-95f8-1e4db0777397"
+    },
+    "540": {
+      "estado": "PENDIENTE",
+      "orden": "50abb533-83ba-474d-86bb-4ef2ad0b990a"
+    },
+    "542": {
+      "estado": "PENDIENTE",
+      "orden": "50abb533-83ba-474d-86bb-4ef2ad0b990a"
     },
     "544": {
       "estado": "PAGADO",
@@ -1745,6 +1761,10 @@
     "646": {
       "estado": "PAGADO",
       "orden": "f2d9fbe1-be6c-49c2-ab0c-0d51bfed40d4"
+    },
+    "648": {
+      "estado": "PENDIENTE",
+      "orden": "50abb533-83ba-474d-86bb-4ef2ad0b990a"
     },
     "650": {
       "estado": "PAGADO",
@@ -5569,6 +5589,25 @@
       "registrado": 1795912233,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795912278,
+      "comprobanteHash": null
+    },
+    "50abb533-83ba-474d-86bb-4ef2ad0b990a": {
+      "numeros": [
+        414,
+        468,
+        540,
+        542,
+        648
+      ],
+      "seudonimo": "Yan P.",
+      "ciudad": "Villa",
+      "metodo": "Transferencia",
+      "privado": "enc1:BCE6aV3fSIXkDMs/xb+TEdM7AYuTCJyWOuEKZQNQ1k0TW8j98hgo7YjPM5jQdJ5Rx1kKdZCRKENXDIjvxFHV89AB9i/1ekXod+dLScrH6HDkgr6/EHGzNaN9+v8B39tdKUhihS3mpqv9b/l8HOqyA+/XUECtfJya6Ik+dpUCCWAslBsE1Ep/UboUzdd+YgH/dy3sPG7awRZU7B0XD9AzwPpOvfuDBa9NEA==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795912845,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
