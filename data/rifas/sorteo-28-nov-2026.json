@@ -386,6 +386,10 @@
       "estado": "PAGADO",
       "orden": "89c359cd-ae02-461f-9e4c-c86daf59365d"
     },
+    "144": {
+      "estado": "PENDIENTE",
+      "orden": "0ae82133-4092-44d9-b7eb-30717fd43df9"
+    },
     "145": {
       "estado": "PAGADO",
       "orden": "62891590-fc95-43fb-81ff-d1dcc30ad528"
@@ -1474,6 +1478,10 @@
       "estado": "PAGADO",
       "orden": "ba6a9b68-d566-4909-a348-fdea375c8c95"
     },
+    "546": {
+      "estado": "PENDIENTE",
+      "orden": "0ae82133-4092-44d9-b7eb-30717fd43df9"
+    },
     "547": {
       "estado": "PAGADO",
       "orden": "53e225cd-96d2-4ac6-98cc-194bcb675b2f"
@@ -1645,6 +1653,10 @@
     "601": {
       "estado": "PAGADO",
       "orden": "d38a50f4-a0cc-4e47-b91c-4e9628ae4693"
+    },
+    "602": {
+      "estado": "PENDIENTE",
+      "orden": "0ae82133-4092-44d9-b7eb-30717fd43df9"
     },
     "604": {
       "estado": "PAGADO",
@@ -5632,6 +5644,23 @@
       "registrado": 1795913127,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795913156,
+      "comprobanteHash": null
+    },
+    "0ae82133-4092-44d9-b7eb-30717fd43df9": {
+      "numeros": [
+        144,
+        546,
+        602
+      ],
+      "seudonimo": "Yuliany S.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BNBBcbNDzqKrz+RvHQpEGq3vAHs5FJg6zb3PKTFHaHubRJptoKJrUAddICX8GHQcE5TRB5l1kYxdEfAh7drJ5Kf0/3JSpRZU55ctrPsMkI3rwqxkuc6l54OKDxNYER+UJMVQDrmy4UoAPbY8Jg9ObdtqVDyy6Vvo5B8jzn+4AtsDJ00KtL+tFf7dtx6usVLZlepYl4HiNR4sAY8hMPB9IcCAxtCIVrQ8gVrs9JQRLPM=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795913282,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
