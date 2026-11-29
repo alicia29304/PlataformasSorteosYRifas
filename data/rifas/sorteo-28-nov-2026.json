@@ -238,6 +238,10 @@
       "estado": "PAGADO",
       "orden": "2e526b26-4f5b-43f9-b014-c1a1ffc0ffaf"
     },
+    "90": {
+      "estado": "PENDIENTE",
+      "orden": "4a250326-af78-45f3-8e56-115f810cc2e8"
+    },
     "92": {
       "estado": "PENDIENTE",
       "orden": "a6cda9a2-8391-41ef-8f27-780f077dc3b8"
@@ -2554,6 +2558,10 @@
       "estado": "PAGADO",
       "orden": "baf7e8fd-ef53-4fd9-9e14-971f3931cd00"
     },
+    "900": {
+      "estado": "PENDIENTE",
+      "orden": "4a250326-af78-45f3-8e56-115f810cc2e8"
+    },
     "901": {
       "estado": "PAGADO",
       "orden": "09a2a207-d444-49db-b1ad-927c42bb95e5"
@@ -2821,6 +2829,10 @@
     "996": {
       "estado": "PAGADO",
       "orden": "ea3cceb2-9a5b-4358-b5ac-9771b4444537"
+    },
+    "997": {
+      "estado": "PENDIENTE",
+      "orden": "4a250326-af78-45f3-8e56-115f810cc2e8"
     },
     "998": {
       "estado": "PAGADO",
@@ -5838,6 +5850,23 @@
       "registrado": 1795917452,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1795917483,
+      "comprobanteHash": null
+    },
+    "4a250326-af78-45f3-8e56-115f810cc2e8": {
+      "numeros": [
+        90,
+        900,
+        997
+      ],
+      "seudonimo": "Jairo D.",
+      "ciudad": "Villa",
+      "metodo": "Transferencia",
+      "privado": "enc1:BNA9h0eSyxwPMYLM6dk5MkteJdwd1FQhddQK+rz2VOs9X9qbFCPYSQtVS/vlQZ4NQsJb60Ncwo6JIrNk+hKgljBUnOPob801czBV6adhfV4Iu/2tDYAZFEyp29ZdwT+l8n/hN0XvpH+b1o9KGu3CH7VkhVf2ahhWZaYbVzEpQDpOWrevZvwV3qbhiE7tiKBQKYPFbREGCeXivbqclhjOVTdmuI7JOrzQZA==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1795918545,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
