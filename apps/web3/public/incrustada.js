@@ -65,7 +65,13 @@ if (PADRE) {
 
   // Avisa a la cartera en que pagina esta la web (rutas y #apartados) para que su barra
   // muestre esa direccion y los favoritos guarden la pagina exacta, no solo la principal.
-  const ubicacion = () => window.parent.postMessage({ fw: 1, tipo: "ubicacion", url: location.href }, PADRE);
+  // Solo direcciones de esta misma web y de largo razonable. La cartera debe tomar el
+  // dominio de su propio marco y usar esto solo como ruta informativa.
+  const ubicacion = () => {
+    const url = location.href;
+    if (new URL(url).origin !== location.origin || url.length > 512) return;
+    window.parent.postMessage({ fw: 1, tipo: "ubicacion", url }, PADRE);
+  };
   for (const m of ["pushState", "replaceState"]) {
     const original = history[m];
     history[m] = function (...args) { const r = original.apply(this, args); ubicacion(); return r; };
