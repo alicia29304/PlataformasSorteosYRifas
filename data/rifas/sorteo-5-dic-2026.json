@@ -58,6 +58,10 @@
       "estado": "PENDIENTE",
       "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
     },
+    "141": {
+      "estado": "PENDIENTE",
+      "orden": "64c37b85-6e90-486a-82f5-f1357db3153f"
+    },
     "156": {
       "estado": "PENDIENTE",
       "orden": "77e8800d-12d4-4ca1-918e-0a0c9c4594ee"
@@ -69,6 +73,10 @@
     "166": {
       "estado": "PENDIENTE",
       "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
+    },
+    "171": {
+      "estado": "PENDIENTE",
+      "orden": "64c37b85-6e90-486a-82f5-f1357db3153f"
     },
     "177": {
       "estado": "PENDIENTE",
@@ -85,6 +93,10 @@
     "194": {
       "estado": "PENDIENTE",
       "orden": "fc7d80e5-0bc8-428a-80f8-937076d30a7a"
+    },
+    "198": {
+      "estado": "PENDIENTE",
+      "orden": "64c37b85-6e90-486a-82f5-f1357db3153f"
     },
     "214": {
       "estado": "PENDIENTE",
@@ -174,6 +186,10 @@
       "estado": "PENDIENTE",
       "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
     },
+    "441": {
+      "estado": "PENDIENTE",
+      "orden": "64c37b85-6e90-486a-82f5-f1357db3153f"
+    },
     "450": {
       "estado": "PENDIENTE",
       "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
@@ -225,6 +241,10 @@
     "586": {
       "estado": "PENDIENTE",
       "orden": "0fa70c36-0767-4166-9c0a-3e250f2bd6b5"
+    },
+    "588": {
+      "estado": "PENDIENTE",
+      "orden": "64c37b85-6e90-486a-82f5-f1357db3153f"
     },
     "599": {
       "estado": "PENDIENTE",
@@ -285,6 +305,10 @@
     "686": {
       "estado": "PENDIENTE",
       "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
+    },
+    "693": {
+      "estado": "PENDIENTE",
+      "orden": "64c37b85-6e90-486a-82f5-f1357db3153f"
     },
     "708": {
       "estado": "PENDIENTE",
@@ -389,6 +413,10 @@
     "933": {
       "estado": "PENDIENTE",
       "orden": "62b32f59-dfd5-4144-8a98-c807487767d9"
+    },
+    "938": {
+      "estado": "PENDIENTE",
+      "orden": "64c37b85-6e90-486a-82f5-f1357db3153f"
     },
     "945": {
       "estado": "PENDIENTE",
@@ -752,6 +780,27 @@
       "estado": "PENDIENTE",
       "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "registrado": 1796082576,
+      "aprobadoPor": null,
+      "aprobado": null,
+      "comprobanteHash": null
+    },
+    "64c37b85-6e90-486a-82f5-f1357db3153f": {
+      "numeros": [
+        141,
+        171,
+        198,
+        441,
+        588,
+        693,
+        938
+      ],
+      "seudonimo": "Yoel R.",
+      "ciudad": "Villau",
+      "metodo": "Efectivo",
+      "privado": "enc1:BGWcWQwo4uNhaHYRbnY+D+JZlewDvo38YRQaY7aBAWOQJwHT7QZQrSjIx/9RPx6iVrTm3e0L2uJM6SP4IY0l5p0v/EZX5i1T6lunWDWXU0P4w3KGz2tY/2wOCB9woaGqXabpbCqAoUjDFm1Th82k266AexTwwLU5vK143xvW6oXfVqqT3hY1meJzS6TOXLnDTBPGqjzHjVpEK06Yr8kf8Yht2NwqsLgrbE458HzzbRi/Aw==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796083160,
       "aprobadoPor": null,
       "aprobado": null,
       "comprobanteHash": null
