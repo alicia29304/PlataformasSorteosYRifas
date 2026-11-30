@@ -26,6 +26,10 @@
       "estado": "PENDIENTE",
       "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
     },
+    "48": {
+      "estado": "PENDIENTE",
+      "orden": "62b32f59-dfd5-4144-8a98-c807487767d9"
+    },
     "52": {
       "estado": "PENDIENTE",
       "orden": "a02408ef-befb-4ca9-b986-83b60e8c9465"
@@ -77,6 +81,10 @@
     "244": {
       "estado": "PENDIENTE",
       "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
+    },
+    "252": {
+      "estado": "PENDIENTE",
+      "orden": "62b32f59-dfd5-4144-8a98-c807487767d9"
     },
     "257": {
       "estado": "PENDIENTE",
@@ -146,6 +154,10 @@
       "estado": "PENDIENTE",
       "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
     },
+    "602": {
+      "estado": "PENDIENTE",
+      "orden": "62b32f59-dfd5-4144-8a98-c807487767d9"
+    },
     "617": {
       "estado": "PAGADO",
       "orden": "48dc4147-6595-4043-b8c1-8699ca1c88ba"
@@ -161,6 +173,10 @@
     "626": {
       "estado": "PENDIENTE",
       "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
+    },
+    "631": {
+      "estado": "PENDIENTE",
+      "orden": "62b32f59-dfd5-4144-8a98-c807487767d9"
     },
     "641": {
       "estado": "PENDIENTE",
@@ -190,6 +206,10 @@
       "estado": "PENDIENTE",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
     },
+    "768": {
+      "estado": "PENDIENTE",
+      "orden": "62b32f59-dfd5-4144-8a98-c807487767d9"
+    },
     "772": {
       "estado": "PENDIENTE",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
@@ -214,6 +234,10 @@
       "estado": "PENDIENTE",
       "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
     },
+    "851": {
+      "estado": "PENDIENTE",
+      "orden": "62b32f59-dfd5-4144-8a98-c807487767d9"
+    },
     "877": {
       "estado": "PENDIENTE",
       "orden": "a02408ef-befb-4ca9-b986-83b60e8c9465"
@@ -221,6 +245,10 @@
     "910": {
       "estado": "PENDIENTE",
       "orden": "fc7d80e5-0bc8-428a-80f8-937076d30a7a"
+    },
+    "933": {
+      "estado": "PENDIENTE",
+      "orden": "62b32f59-dfd5-4144-8a98-c807487767d9"
     },
     "945": {
       "estado": "PENDIENTE",
@@ -431,6 +459,27 @@
       "registrado": 1796078827,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1796078854,
+      "comprobanteHash": null
+    },
+    "62b32f59-dfd5-4144-8a98-c807487767d9": {
+      "numeros": [
+        48,
+        252,
+        602,
+        631,
+        768,
+        851,
+        933
+      ],
+      "seudonimo": "Yan P.",
+      "ciudad": "Villanueva",
+      "metodo": "Efectivo",
+      "privado": "enc1:BA1H2vgvO+FwuO2vYGzPFF+OOPgi7O7GWxxPoAOkzHZVJd4vlKLUgkbe/2FiadCK9U9Dq9dQhGzCZqX/0W8h0/smHhrekTwxAmN5NCZ4e68ypItgOkFE1UXo4l+YqdtXNZ5zYL47fVY+6A/pOOzS0Fg5deektAHnHHeAX7Q6B0Edrxrc1Wic3up35QsOwRIry049i68Ua5O87j1YseEjUM7sZdcNdYop2Q==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796078942,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
