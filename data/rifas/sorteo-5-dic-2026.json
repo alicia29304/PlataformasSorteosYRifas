@@ -50,6 +50,10 @@
       "estado": "PENDIENTE",
       "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
     },
+    "156": {
+      "estado": "PENDIENTE",
+      "orden": "77e8800d-12d4-4ca1-918e-0a0c9c4594ee"
+    },
     "158": {
       "estado": "PAGADO",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
@@ -105,6 +109,10 @@
     "399": {
       "estado": "PENDIENTE",
       "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
+    },
+    "412": {
+      "estado": "PENDIENTE",
+      "orden": "77e8800d-12d4-4ca1-918e-0a0c9c4594ee"
     },
     "422": {
       "estado": "PENDIENTE",
@@ -190,9 +198,17 @@
       "estado": "PAGADO",
       "orden": "fe3ee794-d0e0-4a62-9b63-ac871606914e"
     },
+    "681": {
+      "estado": "PENDIENTE",
+      "orden": "77e8800d-12d4-4ca1-918e-0a0c9c4594ee"
+    },
     "686": {
       "estado": "PENDIENTE",
       "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
+    },
+    "708": {
+      "estado": "PENDIENTE",
+      "orden": "77e8800d-12d4-4ca1-918e-0a0c9c4594ee"
     },
     "736": {
       "estado": "PENDIENTE",
@@ -225,6 +241,14 @@
     "788": {
       "estado": "PENDIENTE",
       "orden": "fc7d80e5-0bc8-428a-80f8-937076d30a7a"
+    },
+    "800": {
+      "estado": "PENDIENTE",
+      "orden": "77e8800d-12d4-4ca1-918e-0a0c9c4594ee"
+    },
+    "829": {
+      "estado": "PENDIENTE",
+      "orden": "77e8800d-12d4-4ca1-918e-0a0c9c4594ee"
     },
     "830": {
       "estado": "PAGADO",
@@ -265,6 +289,10 @@
     "981": {
       "estado": "PENDIENTE",
       "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
+    },
+    "989": {
+      "estado": "PENDIENTE",
+      "orden": "77e8800d-12d4-4ca1-918e-0a0c9c4594ee"
     },
     "994": {
       "estado": "PAGADO",
@@ -478,6 +506,27 @@
       "estado": "PENDIENTE",
       "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "registrado": 1796078942,
+      "aprobadoPor": null,
+      "aprobado": null,
+      "comprobanteHash": null
+    },
+    "77e8800d-12d4-4ca1-918e-0a0c9c4594ee": {
+      "numeros": [
+        156,
+        412,
+        681,
+        708,
+        800,
+        829,
+        989
+      ],
+      "seudonimo": "Willy M.",
+      "ciudad": "Villanueva",
+      "metodo": "Efectivo",
+      "privado": "enc1:BOW8YMZkPVjRImwrbb/mXPcEOCfQYbyN+9cIVnRmZ3X8YC9zGEac8wao43RlOfd8le9U7rliJzNugd+TC4pAGNINoZ6ADJOq3+wj1+12rVrvnsQG4RVjmK6Tla0JGaXTbZeBPhuEm6FHuPQ7As9H17EPjk9BqPPgch8GNBSY3ew+6N2T/JnsxOGqNIRZxyFkDZaIIRwhMdgV5NljM5NHtCFvVmydOpQCCx+vXL0I2TsG",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796079644,
       "aprobadoPor": null,
       "aprobado": null,
       "comprobanteHash": null
