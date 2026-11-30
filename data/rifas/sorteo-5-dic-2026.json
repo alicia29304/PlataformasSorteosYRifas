@@ -26,6 +26,10 @@
       "estado": "PENDIENTE",
       "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
     },
+    "103": {
+      "estado": "PENDIENTE",
+      "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
+    },
     "158": {
       "estado": "PENDIENTE",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
@@ -37,6 +41,14 @@
     "177": {
       "estado": "PENDIENTE",
       "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
+    },
+    "181": {
+      "estado": "PENDIENTE",
+      "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
+    },
+    "188": {
+      "estado": "PENDIENTE",
+      "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
     },
     "224": {
       "estado": "PENDIENTE",
@@ -58,6 +70,10 @@
       "estado": "PENDIENTE",
       "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
     },
+    "323": {
+      "estado": "PENDIENTE",
+      "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
+    },
     "399": {
       "estado": "PENDIENTE",
       "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
@@ -65,6 +81,10 @@
     "422": {
       "estado": "PENDIENTE",
       "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
+    },
+    "437": {
+      "estado": "PENDIENTE",
+      "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
     },
     "439": {
       "estado": "PENDIENTE",
@@ -82,6 +102,10 @@
       "estado": "PAGADO",
       "orden": "fe3ee794-d0e0-4a62-9b63-ac871606914e"
     },
+    "535": {
+      "estado": "PENDIENTE",
+      "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
+    },
     "538": {
       "estado": "PENDIENTE",
       "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
@@ -89,6 +113,10 @@
     "557": {
       "estado": "PENDIENTE",
       "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
+    },
+    "575": {
+      "estado": "PENDIENTE",
+      "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
     },
     "626": {
       "estado": "PENDIENTE",
@@ -105,6 +133,10 @@
     "686": {
       "estado": "PENDIENTE",
       "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
+    },
+    "736": {
+      "estado": "PENDIENTE",
+      "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
     },
     "751": {
       "estado": "PENDIENTE",
@@ -130,9 +162,17 @@
       "estado": "PENDIENTE",
       "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
     },
+    "945": {
+      "estado": "PENDIENTE",
+      "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
+    },
     "947": {
       "estado": "PENDIENTE",
       "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
+    },
+    "981": {
+      "estado": "PENDIENTE",
+      "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
     },
     "999": {
       "estado": "PENDIENTE",
@@ -238,6 +278,30 @@
       "estado": "PENDIENTE",
       "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "registrado": 1796073724,
+      "aprobadoPor": null,
+      "aprobado": null,
+      "comprobanteHash": null
+    },
+    "48df60b5-227b-485f-b5b8-f479e3139820": {
+      "numeros": [
+        103,
+        181,
+        188,
+        323,
+        437,
+        535,
+        575,
+        736,
+        945,
+        981
+      ],
+      "seudonimo": "Camilo C.",
+      "ciudad": "Villanueva",
+      "metodo": "Efectivo",
+      "privado": "enc1:BCIY8jtdxzSws2vTVP2kE8Z9UZe7YZ7gUjKNTBCSjk/NDleaAebWA8sxsN/bSadsQp8tpdF3/0rJK/eOHzINBjRT2DJT+4poq6UkevinDNc8FKYPbbsuSfqZKnNsv5XKj9NpKMgvSFlMypFxehSjOpIkjKCve3t8b4h3b+jHZwkF7BC3tmqfLlcNP8lhAgHlaS3spgVth1QjBoYWWl3LaFit8XKZ31dNJo+K6vMlo/Q=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796073829,
       "aprobadoPor": null,
       "aprobado": null,
       "comprobanteHash": null
