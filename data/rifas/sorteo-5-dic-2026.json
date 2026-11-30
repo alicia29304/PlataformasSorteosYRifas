@@ -18,9 +18,17 @@
       "estado": "PENDIENTE",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
     },
+    "32": {
+      "estado": "PENDIENTE",
+      "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
+    },
     "158": {
       "estado": "PENDIENTE",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
+    },
+    "166": {
+      "estado": "PENDIENTE",
+      "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
     },
     "224": {
       "estado": "PENDIENTE",
@@ -33,6 +41,14 @@
     "267": {
       "estado": "PENDIENTE",
       "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
+    },
+    "322": {
+      "estado": "PENDIENTE",
+      "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
+    },
+    "399": {
+      "estado": "PENDIENTE",
+      "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
     },
     "439": {
       "estado": "PENDIENTE",
@@ -50,6 +66,10 @@
       "estado": "PENDIENTE",
       "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
     },
+    "626": {
+      "estado": "PENDIENTE",
+      "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
+    },
     "661": {
       "estado": "PENDIENTE",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
@@ -57,6 +77,10 @@
     "678": {
       "estado": "PAGADO",
       "orden": "fe3ee794-d0e0-4a62-9b63-ac871606914e"
+    },
+    "686": {
+      "estado": "PENDIENTE",
+      "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
     },
     "751": {
       "estado": "PENDIENTE",
@@ -77,6 +101,10 @@
     "830": {
       "estado": "PENDIENTE",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
+    },
+    "847": {
+      "estado": "PENDIENTE",
+      "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
     }
   },
   "ordenes": {
@@ -135,6 +163,27 @@
       "estado": "PENDIENTE",
       "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "registrado": 1796073475,
+      "aprobadoPor": null,
+      "aprobado": null,
+      "comprobanteHash": null
+    },
+    "ad26d0df-9b2f-4320-bb6b-452213de70f1": {
+      "numeros": [
+        32,
+        166,
+        322,
+        399,
+        626,
+        686,
+        847
+      ],
+      "seudonimo": "Fénix A.",
+      "ciudad": "Villanueva",
+      "metodo": "Efectivo",
+      "privado": "enc1:BJh3ks6L2xPnSd8XNZtmuW8c7b/N4LzNAkbJOOY/NHSKcjBKdlT8jsKQVgMICAZbiD9sgrxzpjYs3M/cHxp5U23qo6OfcJR62SlC76k+Pu33FnWt7mqi551cqLpeWEt0CsydVzXR6l2sgIa7rFBFC8r3MTSSDPKJnx6IOVy0u6TeuuNlpJJcEZ3sHW/qjwDsVHjg6T/rrK6U/opzOy4om4nTZx3mVVE1Q2nwjg==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796073653,
       "aprobadoPor": null,
       "aprobado": null,
       "comprobanteHash": null
