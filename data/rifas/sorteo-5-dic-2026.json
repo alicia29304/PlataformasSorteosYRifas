@@ -10,6 +10,10 @@
   "estado": "ACTIVA",
   "creada": 1795927120,
   "numeros": {
+    "14": {
+      "estado": "PENDIENTE",
+      "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
+    },
     "28": {
       "estado": "PENDIENTE",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
@@ -18,13 +22,33 @@
       "estado": "PENDIENTE",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
     },
+    "224": {
+      "estado": "PENDIENTE",
+      "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
+    },
     "257": {
       "estado": "PENDIENTE",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
     },
+    "267": {
+      "estado": "PENDIENTE",
+      "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
+    },
+    "439": {
+      "estado": "PENDIENTE",
+      "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
+    },
+    "457": {
+      "estado": "PENDIENTE",
+      "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
+    },
     "475": {
       "estado": "PAGADO",
       "orden": "fe3ee794-d0e0-4a62-9b63-ac871606914e"
+    },
+    "557": {
+      "estado": "PENDIENTE",
+      "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
     },
     "661": {
       "estado": "PENDIENTE",
@@ -33,6 +57,10 @@
     "678": {
       "estado": "PAGADO",
       "orden": "fe3ee794-d0e0-4a62-9b63-ac871606914e"
+    },
+    "751": {
+      "estado": "PENDIENTE",
+      "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
     },
     "765": {
       "estado": "PENDIENTE",
@@ -88,6 +116,27 @@
       "registrado": 1796059195,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1796059232,
+      "comprobanteHash": null
+    },
+    "e744492a-4e7f-4c35-9899-29d7feac9d3d": {
+      "numeros": [
+        14,
+        224,
+        267,
+        439,
+        457,
+        557,
+        751
+      ],
+      "seudonimo": "Edwin Q.",
+      "ciudad": "Villanueva",
+      "metodo": "Efectivo",
+      "privado": "enc1:BJxSy3bSQt0kSUTQq3O4NLHgQn3kQr6b9N4E7Rlu+16WTtgyjKBgVIaEW9uEH1LUIQUoPV335jkII3tT/Ub/Wc/7e12/xPT4LACUr3vgJGPiGyr/agNAbBx4yAqGEXbzqSzYHboL+FtTqR7prvi2q75m0JextX4r9sn9s1Twcz4xhIDx6RoXZazvvNFEZQHBDDP/hAQmAhBreM324eLQZQ6Op3qJXwtMA0a7mCDvFkf/",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796073475,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
