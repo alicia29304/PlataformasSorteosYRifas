@@ -82,6 +82,10 @@
       "estado": "PENDIENTE",
       "orden": "fc7d80e5-0bc8-428a-80f8-937076d30a7a"
     },
+    "214": {
+      "estado": "PENDIENTE",
+      "orden": "0fa70c36-0767-4166-9c0a-3e250f2bd6b5"
+    },
     "224": {
       "estado": "PENDIENTE",
       "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
@@ -89,6 +93,14 @@
     "244": {
       "estado": "PENDIENTE",
       "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
+    },
+    "245": {
+      "estado": "PENDIENTE",
+      "orden": "0fa70c36-0767-4166-9c0a-3e250f2bd6b5"
+    },
+    "246": {
+      "estado": "PENDIENTE",
+      "orden": "0fa70c36-0767-4166-9c0a-3e250f2bd6b5"
     },
     "252": {
       "estado": "PENDIENTE",
@@ -117,6 +129,10 @@
     "340": {
       "estado": "PENDIENTE",
       "orden": "96bbe08b-9259-469b-8001-0311bfe71ca9"
+    },
+    "347": {
+      "estado": "PENDIENTE",
+      "orden": "0fa70c36-0767-4166-9c0a-3e250f2bd6b5"
     },
     "399": {
       "estado": "PENDIENTE",
@@ -190,6 +206,10 @@
       "estado": "PENDIENTE",
       "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
     },
+    "586": {
+      "estado": "PENDIENTE",
+      "orden": "0fa70c36-0767-4166-9c0a-3e250f2bd6b5"
+    },
     "599": {
       "estado": "PENDIENTE",
       "orden": "73f9e6c0-6da5-460a-acbc-9d91effd0adc"
@@ -197,6 +217,10 @@
     "602": {
       "estado": "PENDIENTE",
       "orden": "62b32f59-dfd5-4144-8a98-c807487767d9"
+    },
+    "605": {
+      "estado": "PENDIENTE",
+      "orden": "0fa70c36-0767-4166-9c0a-3e250f2bd6b5"
     },
     "615": {
       "estado": "PENDIENTE",
@@ -293,6 +317,10 @@
     "790": {
       "estado": "PENDIENTE",
       "orden": "96bbe08b-9259-469b-8001-0311bfe71ca9"
+    },
+    "795": {
+      "estado": "PENDIENTE",
+      "orden": "0fa70c36-0767-4166-9c0a-3e250f2bd6b5"
     },
     "800": {
       "estado": "PENDIENTE",
@@ -654,6 +682,27 @@
       "estado": "PENDIENTE",
       "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "registrado": 1796080288,
+      "aprobadoPor": null,
+      "aprobado": null,
+      "comprobanteHash": null
+    },
+    "0fa70c36-0767-4166-9c0a-3e250f2bd6b5": {
+      "numeros": [
+        214,
+        245,
+        246,
+        347,
+        586,
+        605,
+        795
+      ],
+      "seudonimo": "Luis G.",
+      "ciudad": "Villanueva",
+      "metodo": "Efectivo",
+      "privado": "enc1:BByxswIBsl3LwHJzGRZ6+/hTbAc9OFYkdIHJidJt0eAQCYO5Q/e6fo8/MnoXDFAzxDLxA8eC8aiEw1LTfTEc57w298+WkCwamNpL6ndecGKGvJ153Ob8gYiAtui3aCEsImMeBPlq11adIls1hKZiDsjLmY/Wwk971uD5k/3JyX0xf3K2ZWOpyCcWw3hw2l5jlhm2l/gSepazZ4LYrV082Nq8ZtaeqU+62daR",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796082487,
       "aprobadoPor": null,
       "aprobado": null,
       "comprobanteHash": null
