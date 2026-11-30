@@ -22,6 +22,10 @@
       "estado": "PENDIENTE",
       "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
     },
+    "94": {
+      "estado": "PENDIENTE",
+      "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
+    },
     "158": {
       "estado": "PENDIENTE",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
@@ -30,9 +34,17 @@
       "estado": "PENDIENTE",
       "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
     },
+    "177": {
+      "estado": "PENDIENTE",
+      "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
+    },
     "224": {
       "estado": "PENDIENTE",
       "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
+    },
+    "244": {
+      "estado": "PENDIENTE",
+      "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
     },
     "257": {
       "estado": "PENDIENTE",
@@ -50,9 +62,17 @@
       "estado": "PENDIENTE",
       "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
     },
+    "422": {
+      "estado": "PENDIENTE",
+      "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
+    },
     "439": {
       "estado": "PENDIENTE",
       "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
+    },
+    "450": {
+      "estado": "PENDIENTE",
+      "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
     },
     "457": {
       "estado": "PENDIENTE",
@@ -61,6 +81,10 @@
     "475": {
       "estado": "PAGADO",
       "orden": "fe3ee794-d0e0-4a62-9b63-ac871606914e"
+    },
+    "538": {
+      "estado": "PENDIENTE",
+      "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
     },
     "557": {
       "estado": "PENDIENTE",
@@ -105,6 +129,14 @@
     "847": {
       "estado": "PENDIENTE",
       "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
+    },
+    "947": {
+      "estado": "PENDIENTE",
+      "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
+    },
+    "999": {
+      "estado": "PENDIENTE",
+      "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
     }
   },
   "ordenes": {
@@ -184,6 +216,28 @@
       "estado": "PENDIENTE",
       "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "registrado": 1796073653,
+      "aprobadoPor": null,
+      "aprobado": null,
+      "comprobanteHash": null
+    },
+    "e8ba42de-d16b-4825-a9a2-dc980289d15c": {
+      "numeros": [
+        94,
+        177,
+        244,
+        422,
+        450,
+        538,
+        947,
+        999
+      ],
+      "seudonimo": "Yesenia R.",
+      "ciudad": "Villanueva",
+      "metodo": "Efectivo",
+      "privado": "enc1:BAaeUsxEUoW/auVdq4uDeGeBA/mlAT17wK3viCIZ8xJJIx3x+jteLiU/cvpvRGkaAJm2td9ENAvJQxYvgwhMat2WOSgAISMGPiDNc/WdYfvpAH33yKestPVIO2qtqiuqj/TGf6+J2N08Drs0M5eK68V/UVNZP5EtbvR5f69sz467Jo2NGaSHv3ZHaOflRlFjxmh9Puh/B/pmJh4S6m4Yevecio0z4bHV4MEpvJ7Z25sMRA==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796073724,
       "aprobadoPor": null,
       "aprobado": null,
       "comprobanteHash": null
