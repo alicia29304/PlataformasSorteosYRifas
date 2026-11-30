@@ -9,6 +9,57 @@
   "fechaSorteo": "2026-12-06T04:30:00.000Z",
   "estado": "ACTIVA",
   "creada": 1795927120,
-  "numeros": {},
-  "ordenes": {}
+  "numeros": {
+    "28": {
+      "estado": "PENDIENTE",
+      "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
+    },
+    "158": {
+      "estado": "PENDIENTE",
+      "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
+    },
+    "257": {
+      "estado": "PENDIENTE",
+      "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
+    },
+    "661": {
+      "estado": "PENDIENTE",
+      "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
+    },
+    "765": {
+      "estado": "PENDIENTE",
+      "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
+    },
+    "772": {
+      "estado": "PENDIENTE",
+      "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
+    },
+    "830": {
+      "estado": "PENDIENTE",
+      "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
+    }
+  },
+  "ordenes": {
+    "c6e3346a-3087-48e1-87e8-c688785c1931": {
+      "numeros": [
+        28,
+        158,
+        257,
+        661,
+        765,
+        772,
+        830
+      ],
+      "seudonimo": "Stella S.",
+      "ciudad": "Villanueva",
+      "metodo": "Efectivo",
+      "privado": "enc1:BNfomMx9xnGUKqTTrkZihU9qND1YKRKcB7UjpQall/h4RCteqDEm4u3lfVCWscxY1TWzqi2xPusMSUvCOOjV4qLsaV8Qxd5OY3mbH/soASFHOg66W2hVgQ6SsgIfFxGfNTKa1kxFSGXZPJ18MbTPHUlwo+IUTsIkn0QxY8qvldDCcx9NBcijMdRA65pkuTsR6ep3A0EDEitVVQn6be4OWJc6MuEuyC2dDwHsyK2y",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796059017,
+      "aprobadoPor": null,
+      "aprobado": null,
+      "comprobanteHash": null
+    }
+  }
 }
