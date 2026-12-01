@@ -90,6 +90,10 @@
       "estado": "PAGADO",
       "orden": "748e8002-c9a8-4b0d-8c81-cacbf02a063b"
     },
+    "128": {
+      "estado": "PENDIENTE",
+      "orden": "787b4117-0fae-4cef-a476-6fe7cd16b088"
+    },
     "132": {
       "estado": "PAGADO",
       "orden": "17a190ce-6e68-49a9-af12-3777cefa42d5"
@@ -125,6 +129,10 @@
     "171": {
       "estado": "PENDIENTE",
       "orden": "64c37b85-6e90-486a-82f5-f1357db3153f"
+    },
+    "176": {
+      "estado": "PENDIENTE",
+      "orden": "787b4117-0fae-4cef-a476-6fe7cd16b088"
     },
     "177": {
       "estado": "PENDIENTE",
@@ -193,6 +201,10 @@
     "267": {
       "estado": "PENDIENTE",
       "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
+    },
+    "269": {
+      "estado": "PENDIENTE",
+      "orden": "787b4117-0fae-4cef-a476-6fe7cd16b088"
     },
     "270": {
       "estado": "PAGADO",
@@ -377,6 +389,10 @@
     "525": {
       "estado": "PENDIENTE",
       "orden": "ed941875-ca14-4ea3-b375-b280b2cc7640"
+    },
+    "528": {
+      "estado": "PENDIENTE",
+      "orden": "787b4117-0fae-4cef-a476-6fe7cd16b088"
     },
     "529": {
       "estado": "PAGADO",
@@ -1395,6 +1411,24 @@
       "estado": "PENDIENTE",
       "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "registrado": 1796161546,
+      "aprobadoPor": null,
+      "aprobado": null,
+      "comprobanteHash": null
+    },
+    "787b4117-0fae-4cef-a476-6fe7cd16b088": {
+      "numeros": [
+        128,
+        176,
+        269,
+        528
+      ],
+      "seudonimo": "Eliberto F.",
+      "ciudad": "Villanueva",
+      "metodo": "Efectivo",
+      "privado": "enc1:BJaxfZOrMu3XS8Sbpv29+yV6gGxI0s+Yc6qXF6K4AANDFN0LVfTrmJ6RxUzepMWtgDgxKXVVdrj8JpEDkl1ZXPQK/sTZXlMB+TXkuQZNzQQ0WP+FkfdADhuCrEjlWd8rKHFz8TtxXnilqobbjiaZuGlGZIAGWyHqPqsbi01sKSw84wotJOwwQyxrWu3NS+r74Z8SCCXB6X6x0emtGOnuPcXrjkkEbtUY4a3nZA==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796161661,
       "aprobadoPor": null,
       "aprobado": null,
       "comprobanteHash": null
