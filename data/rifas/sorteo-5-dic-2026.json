@@ -58,6 +58,10 @@
       "estado": "PENDIENTE",
       "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
     },
+    "107": {
+      "estado": "PENDIENTE",
+      "orden": "132670bb-0e94-4d18-8434-bfddcece4c81"
+    },
     "141": {
       "estado": "PENDIENTE",
       "orden": "64c37b85-6e90-486a-82f5-f1357db3153f"
@@ -69,6 +73,10 @@
     "158": {
       "estado": "PAGADO",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
+    },
+    "162": {
+      "estado": "PENDIENTE",
+      "orden": "132670bb-0e94-4d18-8434-bfddcece4c81"
     },
     "166": {
       "estado": "PENDIENTE",
@@ -158,6 +166,14 @@
       "estado": "PENDIENTE",
       "orden": "4ec8058a-0cc0-473c-b3a1-76a728bae377"
     },
+    "371": {
+      "estado": "PENDIENTE",
+      "orden": "132670bb-0e94-4d18-8434-bfddcece4c81"
+    },
+    "383": {
+      "estado": "PENDIENTE",
+      "orden": "132670bb-0e94-4d18-8434-bfddcece4c81"
+    },
     "396": {
       "estado": "PENDIENTE",
       "orden": "4ec8058a-0cc0-473c-b3a1-76a728bae377"
@@ -169,6 +185,10 @@
     "412": {
       "estado": "PENDIENTE",
       "orden": "77e8800d-12d4-4ca1-918e-0a0c9c4594ee"
+    },
+    "416": {
+      "estado": "PENDIENTE",
+      "orden": "132670bb-0e94-4d18-8434-bfddcece4c81"
     },
     "421": {
       "estado": "PENDIENTE",
@@ -362,6 +382,10 @@
       "estado": "PENDIENTE",
       "orden": "96bbe08b-9259-469b-8001-0311bfe71ca9"
     },
+    "792": {
+      "estado": "PENDIENTE",
+      "orden": "132670bb-0e94-4d18-8434-bfddcece4c81"
+    },
     "795": {
       "estado": "PENDIENTE",
       "orden": "0fa70c36-0767-4166-9c0a-3e250f2bd6b5"
@@ -437,6 +461,10 @@
     "966": {
       "estado": "PENDIENTE",
       "orden": "a02408ef-befb-4ca9-b986-83b60e8c9465"
+    },
+    "968": {
+      "estado": "PENDIENTE",
+      "orden": "132670bb-0e94-4d18-8434-bfddcece4c81"
     },
     "981": {
       "estado": "PENDIENTE",
@@ -801,6 +829,27 @@
       "estado": "PENDIENTE",
       "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "registrado": 1796083160,
+      "aprobadoPor": null,
+      "aprobado": null,
+      "comprobanteHash": null
+    },
+    "132670bb-0e94-4d18-8434-bfddcece4c81": {
+      "numeros": [
+        107,
+        162,
+        371,
+        383,
+        416,
+        792,
+        968
+      ],
+      "seudonimo": "Elías R.",
+      "ciudad": "Villa",
+      "metodo": "Efectivo",
+      "privado": "enc1:BMr47XoKRSEHeE3w6x57gcgk2P56mmQ621atJtCY9NVUUV61wgwGTdtYKhXNDQFumrwDoa+ToR59Uw62hAooXhQQgQZLb9cwr4flZ0QuqsF/O7aBCSkleSnymWd/6PFloDUuy6RL98RLhxQy4O7TrQ7wezWvT814/mg8n9JtgLGISJWm+oKMBeWy7e25mryhNaxcHk1B1mFoox+EFxI09eOMIud+FfdTgvIstp50MW7aGxA+",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796083290,
       "aprobadoPor": null,
       "aprobado": null,
       "comprobanteHash": null
