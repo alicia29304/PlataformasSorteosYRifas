@@ -218,6 +218,10 @@
       "estado": "PENDIENTE",
       "orden": "0fa70c36-0767-4166-9c0a-3e250f2bd6b5"
     },
+    "349": {
+      "estado": "PENDIENTE",
+      "orden": "e1c89b42-f921-4a1f-a9fe-e76c7360a981"
+    },
     "367": {
       "estado": "PENDIENTE",
       "orden": "4ec8058a-0cc0-473c-b3a1-76a728bae377"
@@ -330,6 +334,10 @@
       "estado": "PENDIENTE",
       "orden": "ed941875-ca14-4ea3-b375-b280b2cc7640"
     },
+    "529": {
+      "estado": "PENDIENTE",
+      "orden": "e1c89b42-f921-4a1f-a9fe-e76c7360a981"
+    },
     "535": {
       "estado": "PENDIENTE",
       "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
@@ -417,6 +425,10 @@
     "621": {
       "estado": "PENDIENTE",
       "orden": "fc7d80e5-0bc8-428a-80f8-937076d30a7a"
+    },
+    "624": {
+      "estado": "PENDIENTE",
+      "orden": "e1c89b42-f921-4a1f-a9fe-e76c7360a981"
     },
     "626": {
       "estado": "PENDIENTE",
@@ -1193,6 +1205,23 @@
       "registrado": 1796094457,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1796094486,
+      "comprobanteHash": null
+    },
+    "e1c89b42-f921-4a1f-a9fe-e76c7360a981": {
+      "numeros": [
+        349,
+        529,
+        624
+      ],
+      "seudonimo": "Yenifer Á.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BItswKxfckuFOjc1NXXD7VjAuI7nCuNgcHrrI9cUVQVjE4ZbfflmwHjXd4I3xqmSx8pLvToeHYAssOFim7oKKIzAk/0ZPvzoIL7kuZNwj60K8BrmSPsM5yhScOlmyFNd2HTrBuekmOVcEMqpRz57IshZAauaAhXaYR0LmHzzse8mOQLEw14zPMAUP5EIoMXvvgpfj3l1bS9+89nDBvS3q7tPOQyZ0/pZOog07cJP",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796098255,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
