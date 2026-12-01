@@ -98,6 +98,10 @@
       "estado": "PENDIENTE",
       "orden": "64c37b85-6e90-486a-82f5-f1357db3153f"
     },
+    "151": {
+      "estado": "PENDIENTE",
+      "orden": "2739d832-d6a9-4ac9-8f03-5b9b4329ce25"
+    },
     "152": {
       "estado": "PAGADO",
       "orden": "6c02768b-5836-4421-afbd-6187601c6565"
@@ -182,6 +186,10 @@
       "estado": "PAGADO",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
     },
+    "258": {
+      "estado": "PENDIENTE",
+      "orden": "2739d832-d6a9-4ac9-8f03-5b9b4329ce25"
+    },
     "267": {
       "estado": "PENDIENTE",
       "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
@@ -226,6 +234,10 @@
       "estado": "PENDIENTE",
       "orden": "09963e93-91bc-46e9-b596-0b0ea33488f2"
     },
+    "325": {
+      "estado": "PENDIENTE",
+      "orden": "2739d832-d6a9-4ac9-8f03-5b9b4329ce25"
+    },
     "340": {
       "estado": "PENDIENTE",
       "orden": "96bbe08b-9259-469b-8001-0311bfe71ca9"
@@ -237,6 +249,10 @@
     "349": {
       "estado": "PAGADO",
       "orden": "e1c89b42-f921-4a1f-a9fe-e76c7360a981"
+    },
+    "350": {
+      "estado": "PENDIENTE",
+      "orden": "2739d832-d6a9-4ac9-8f03-5b9b4329ce25"
     },
     "367": {
       "estado": "PENDIENTE",
@@ -1363,6 +1379,24 @@
       "registrado": 1796152388,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1796152425,
+      "comprobanteHash": null
+    },
+    "2739d832-d6a9-4ac9-8f03-5b9b4329ce25": {
+      "numeros": [
+        151,
+        258,
+        325,
+        350
+      ],
+      "seudonimo": "Miler C.",
+      "ciudad": "Villanueva",
+      "metodo": "Efectivo",
+      "privado": "enc1:BJAO5b0oyiT+aiKVH8Rvp8XRBscCOGNyGMOIOhSLErklWWKsS2YV7ajM32RO4ySI7xgRDmArRkx0geZRy7w6KcjxOythy+NeUM/hB2OgDeHSmRn2liiMMZSrovBtPdyiIZtKyH8u+w14Z9sAkHqStMIBhMHlj+FRJQ+6/NgduFXdqPNH43t0e9hNBrbF/EWMM7dCFW9H9HDdpDKW8QF9ZKVbgvZZqUTW3qLE5jg=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796161546,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
