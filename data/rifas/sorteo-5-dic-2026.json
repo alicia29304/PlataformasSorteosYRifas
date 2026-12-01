@@ -358,6 +358,10 @@
       "estado": "PENDIENTE",
       "orden": "d3f28010-5811-42d2-99f3-6b3d4c2b223e"
     },
+    "574": {
+      "estado": "PENDIENTE",
+      "orden": "71faaa2b-4f20-4be0-bd02-2bd9842b0a49"
+    },
     "575": {
       "estado": "PENDIENTE",
       "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
@@ -433,6 +437,10 @@
     "661": {
       "estado": "PAGADO",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
+    },
+    "669": {
+      "estado": "PENDIENTE",
+      "orden": "71faaa2b-4f20-4be0-bd02-2bd9842b0a49"
     },
     "672": {
       "estado": "PENDIENTE",
@@ -533,6 +541,10 @@
     "806": {
       "estado": "PENDIENTE",
       "orden": "4ec8058a-0cc0-473c-b3a1-76a728bae377"
+    },
+    "809": {
+      "estado": "PENDIENTE",
+      "orden": "71faaa2b-4f20-4be0-bd02-2bd9842b0a49"
     },
     "826": {
       "estado": "PENDIENTE",
@@ -1164,6 +1176,23 @@
       "registrado": 1796090845,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1796090877,
+      "comprobanteHash": null
+    },
+    "71faaa2b-4f20-4be0-bd02-2bd9842b0a49": {
+      "numeros": [
+        574,
+        669,
+        809
+      ],
+      "seudonimo": "Yefer M.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BEJToKryDpPaV2rwSnQTx6JJGMKGxZeFEpApFPi4LiKrfsd4XtH0JDBC0dgczQZEgb7noX4DRA6LPZsffNG2ws0whe+c0eWuKIFRmPBC8xLXQzPNt4eI+rcckt0ofUWROrbhosN96UsbD7vFr6ffJNqIF8qfpB4IKFWcAh2wJF7wYRV43KTPIw9wFXAwLssQU++ZxeLfGFRActg886wtR7A4vw8kJrRna4+oFVYo",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796094457,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
