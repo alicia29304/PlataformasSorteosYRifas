@@ -74,6 +74,10 @@
       "estado": "PAGADO",
       "orden": "48dc4147-6595-4043-b8c1-8699ca1c88ba"
     },
+    "84": {
+      "estado": "PENDIENTE",
+      "orden": "dd9734fe-cb4e-43ee-a53e-5b47efaded8f"
+    },
     "86": {
       "estado": "PAGADO",
       "orden": "e363cfac-64a1-40ab-9e2f-db9b47cb5ee5"
@@ -81,6 +85,10 @@
     "94": {
       "estado": "PENDIENTE",
       "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
+    },
+    "98": {
+      "estado": "PENDIENTE",
+      "orden": "dd9734fe-cb4e-43ee-a53e-5b47efaded8f"
     },
     "103": {
       "estado": "PENDIENTE",
@@ -145,6 +153,10 @@
     "171": {
       "estado": "PENDIENTE",
       "orden": "64c37b85-6e90-486a-82f5-f1357db3153f"
+    },
+    "175": {
+      "estado": "PENDIENTE",
+      "orden": "dd9734fe-cb4e-43ee-a53e-5b47efaded8f"
     },
     "176": {
       "estado": "PENDIENTE",
@@ -1519,6 +1531,23 @@
       "registrado": 1796167614,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1796167646,
+      "comprobanteHash": null
+    },
+    "dd9734fe-cb4e-43ee-a53e-5b47efaded8f": {
+      "numeros": [
+        84,
+        98,
+        175
+      ],
+      "seudonimo": "Efrén P.",
+      "ciudad": "Villa",
+      "metodo": "Transferencia",
+      "privado": "enc1:BC/V4ENn95u3QHY8SGtBxeMvzYES8oieKTHZw8rtkASTKYkx3cJzKRvXsL23mHlGy6Wkivt5+K/ngAuB/bTjpB0HOslSWU/9o82BXFbvRogdWWbEiPE/r9ilbK8h2Dt+42EBnDSYJYR3a5yTaBBI/oO+XOkc7NfKaZ611JXbGoo/1RQWk09Hp2vJbmZyRh871zKZL++Hd4Q/rdwfhA8NqbSWai48trdZlFYx",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796169171,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
