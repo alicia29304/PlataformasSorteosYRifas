@@ -259,7 +259,7 @@
       "orden": "683d6071-c2cf-4d89-8cb2-f0dda12ee1f1"
     },
     "390": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "a4139d53-f2f5-44cd-a9c0-7f408c47541f"
     },
     "396": {
@@ -491,7 +491,7 @@
       "orden": "ed941875-ca14-4ea3-b375-b280b2cc7640"
     },
     "673": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "a4139d53-f2f5-44cd-a9c0-7f408c47541f"
     },
     "678": {
@@ -567,7 +567,7 @@
       "orden": "fe3ee794-d0e0-4a62-9b63-ac871606914e"
     },
     "779": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "a4139d53-f2f5-44cd-a9c0-7f408c47541f"
     },
     "786": {
@@ -1324,11 +1324,11 @@
       "ciudad": "Barranca de upia",
       "metodo": "Transferencia",
       "privado": "enc1:BNIvthc+iY6uUqcEDYBj+CZQ1AHoNpTPYBGVWg0VUNJKDMOs+qDjDcRkvbNHKfb48LCFMA6rZippI6Cf3xT+7fYLuLBoyKHiXjNLdDabCO0pKq5+PdVlC9dPSbi4jlVL9gixNPfvMviMmBbWmedn0bMqGDaUKvTQJFVzFZs6SschSsXzTi1kpBU4j+IKiUdYYEOylgLA2J+xsqQo3+AR9ZAKdlkhCwKeowbU",
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "registrado": 1796152287,
-      "aprobadoPor": null,
-      "aprobado": null,
+      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobado": 1796152318,
       "comprobanteHash": null
     }
   }
