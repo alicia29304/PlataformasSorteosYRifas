@@ -10,6 +10,10 @@
   "estado": "ACTIVA",
   "creada": 1795927120,
   "numeros": {
+    "3": {
+      "estado": "PENDIENTE",
+      "orden": "e3cfebd4-9ae8-4a9e-82d3-67c2bdb2bb24"
+    },
     "8": {
       "estado": "PENDIENTE",
       "orden": "a02408ef-befb-4ca9-b986-83b60e8c9465"
@@ -21,6 +25,10 @@
     "14": {
       "estado": "PENDIENTE",
       "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
+    },
+    "17": {
+      "estado": "PENDIENTE",
+      "orden": "e3cfebd4-9ae8-4a9e-82d3-67c2bdb2bb24"
     },
     "28": {
       "estado": "PAGADO",
@@ -146,6 +154,14 @@
       "estado": "PENDIENTE",
       "orden": "73f9e6c0-6da5-460a-acbc-9d91effd0adc"
     },
+    "302": {
+      "estado": "PENDIENTE",
+      "orden": "e3cfebd4-9ae8-4a9e-82d3-67c2bdb2bb24"
+    },
+    "318": {
+      "estado": "PENDIENTE",
+      "orden": "e3cfebd4-9ae8-4a9e-82d3-67c2bdb2bb24"
+    },
     "322": {
       "estado": "PENDIENTE",
       "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
@@ -242,6 +258,10 @@
       "estado": "PENDIENTE",
       "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
     },
+    "541": {
+      "estado": "PENDIENTE",
+      "orden": "e3cfebd4-9ae8-4a9e-82d3-67c2bdb2bb24"
+    },
     "545": {
       "estado": "PENDIENTE",
       "orden": "96bbe08b-9259-469b-8001-0311bfe71ca9"
@@ -330,6 +350,10 @@
       "estado": "PENDIENTE",
       "orden": "64c37b85-6e90-486a-82f5-f1357db3153f"
     },
+    "701": {
+      "estado": "PENDIENTE",
+      "orden": "e3cfebd4-9ae8-4a9e-82d3-67c2bdb2bb24"
+    },
     "708": {
       "estado": "PENDIENTE",
       "orden": "77e8800d-12d4-4ca1-918e-0a0c9c4594ee"
@@ -365,6 +389,10 @@
     "772": {
       "estado": "PAGADO",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
+    },
+    "777": {
+      "estado": "PENDIENTE",
+      "orden": "e3cfebd4-9ae8-4a9e-82d3-67c2bdb2bb24"
     },
     "778": {
       "estado": "PAGADO",
@@ -850,6 +878,27 @@
       "estado": "PENDIENTE",
       "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "registrado": 1796083290,
+      "aprobadoPor": null,
+      "aprobado": null,
+      "comprobanteHash": null
+    },
+    "e3cfebd4-9ae8-4a9e-82d3-67c2bdb2bb24": {
+      "numeros": [
+        3,
+        17,
+        302,
+        318,
+        541,
+        701,
+        777
+      ],
+      "seudonimo": "Pedro R.",
+      "ciudad": "Villanueva",
+      "metodo": "Efectivo",
+      "privado": "enc1:BGZZV/tZ8gETAaZk6Rl4EzV0iXMyEkt8cAzUGAzMr8d2EstAL2V7GclcqCZ9yAfJtj8BUbgUj9g9ke50j/UkDg/lW9ut8ZnMpKefg5YBggNn2Drvp8eqDc5SVrmC2yEYGX1S9XMuEbAh5Dbx8GbS915r0afc2jFpRfdUwk5v7m32p3jfdhaSYG4nqmAXqUiuPmntPQAEHs3sh8toGpXVdMiLVNhOSqJiF+9kuAeek9PrMwk=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796083384,
       "aprobadoPor": null,
       "aprobado": null,
       "comprobanteHash": null
