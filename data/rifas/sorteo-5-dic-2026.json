@@ -522,6 +522,10 @@
       "estado": "PAGADO",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
     },
+    "834": {
+      "estado": "PENDIENTE",
+      "orden": "917c60f9-b654-466f-b20b-29eb108a37df"
+    },
     "840": {
       "estado": "PENDIENTE",
       "orden": "96bbe08b-9259-469b-8001-0311bfe71ca9"
@@ -529,6 +533,10 @@
     "844": {
       "estado": "PENDIENTE",
       "orden": "683d6071-c2cf-4d89-8cb2-f0dda12ee1f1"
+    },
+    "846": {
+      "estado": "PENDIENTE",
+      "orden": "917c60f9-b654-466f-b20b-29eb108a37df"
     },
     "847": {
       "estado": "PENDIENTE",
@@ -589,6 +597,10 @@
     "975": {
       "estado": "PENDIENTE",
       "orden": "ed941875-ca14-4ea3-b375-b280b2cc7640"
+    },
+    "976": {
+      "estado": "PENDIENTE",
+      "orden": "917c60f9-b654-466f-b20b-29eb108a37df"
     },
     "981": {
       "estado": "PENDIENTE",
@@ -1077,6 +1089,23 @@
       "registrado": 1796085684,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1796085715,
+      "comprobanteHash": null
+    },
+    "917c60f9-b654-466f-b20b-29eb108a37df": {
+      "numeros": [
+        834,
+        846,
+        976
+      ],
+      "seudonimo": "Maria A.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BAUBmDKySs8zBjbBxnSERTq4qslRBxSIPbSRXOBquC8hLSR+nTBdY9NBkeLb4Fic5CjYSSSQE/ltBZPKSsCm1Is3l9i5FplxiuJqzsQkOQHjEiV9XLpGcs47WkcJWuhYzPnD0kL6RVdjV1pS+obkT2zX8jvcrQw2QW33gB9GTeWI9QRDbAXraLJReJ6+e2tEh5jGHBeu/TzHYefZl+5WpfD8FACNfeU764e+hCPA",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796086023,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
