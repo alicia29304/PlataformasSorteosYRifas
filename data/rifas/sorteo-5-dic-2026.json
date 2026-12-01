@@ -162,6 +162,10 @@
       "estado": "PENDIENTE",
       "orden": "e3cfebd4-9ae8-4a9e-82d3-67c2bdb2bb24"
     },
+    "310": {
+      "estado": "PENDIENTE",
+      "orden": "ed941875-ca14-4ea3-b375-b280b2cc7640"
+    },
     "318": {
       "estado": "PENDIENTE",
       "orden": "e3cfebd4-9ae8-4a9e-82d3-67c2bdb2bb24"
@@ -222,6 +226,10 @@
       "estado": "PENDIENTE",
       "orden": "132670bb-0e94-4d18-8434-bfddcece4c81"
     },
+    "418": {
+      "estado": "PENDIENTE",
+      "orden": "ed941875-ca14-4ea3-b375-b280b2cc7640"
+    },
     "421": {
       "estado": "PENDIENTE",
       "orden": "d3f28010-5811-42d2-99f3-6b3d4c2b223e"
@@ -229,6 +237,10 @@
     "422": {
       "estado": "PENDIENTE",
       "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
+    },
+    "433": {
+      "estado": "PENDIENTE",
+      "orden": "ed941875-ca14-4ea3-b375-b280b2cc7640"
     },
     "437": {
       "estado": "PENDIENTE",
@@ -265,6 +277,10 @@
     "518": {
       "estado": "PENDIENTE",
       "orden": "fc7d80e5-0bc8-428a-80f8-937076d30a7a"
+    },
+    "525": {
+      "estado": "PENDIENTE",
+      "orden": "ed941875-ca14-4ea3-b375-b280b2cc7640"
     },
     "535": {
       "estado": "PENDIENTE",
@@ -358,6 +374,10 @@
       "estado": "PAGADO",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
     },
+    "672": {
+      "estado": "PENDIENTE",
+      "orden": "ed941875-ca14-4ea3-b375-b280b2cc7640"
+    },
     "678": {
       "estado": "PAGADO",
       "orden": "fe3ee794-d0e0-4a62-9b63-ac871606914e"
@@ -373,6 +393,10 @@
     "693": {
       "estado": "PENDIENTE",
       "orden": "64c37b85-6e90-486a-82f5-f1357db3153f"
+    },
+    "700": {
+      "estado": "PENDIENTE",
+      "orden": "ed941875-ca14-4ea3-b375-b280b2cc7640"
     },
     "701": {
       "estado": "PENDIENTE",
@@ -521,6 +545,10 @@
     "968": {
       "estado": "PENDIENTE",
       "orden": "132670bb-0e94-4d18-8434-bfddcece4c81"
+    },
+    "975": {
+      "estado": "PENDIENTE",
+      "orden": "ed941875-ca14-4ea3-b375-b280b2cc7640"
     },
     "981": {
       "estado": "PENDIENTE",
@@ -948,6 +976,27 @@
       "estado": "PENDIENTE",
       "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "registrado": 1796083480,
+      "aprobadoPor": null,
+      "aprobado": null,
+      "comprobanteHash": null
+    },
+    "ed941875-ca14-4ea3-b375-b280b2cc7640": {
+      "numeros": [
+        310,
+        418,
+        433,
+        525,
+        672,
+        700,
+        975
+      ],
+      "seudonimo": "Boyaquito R.",
+      "ciudad": "Villanueva",
+      "metodo": "Efectivo",
+      "privado": "enc1:BLMHK2kyJGQ2+LelBIOrU7l18AoqBjk9jLOa5B/yl926SdHwH2ClzZ1q6BFN2aQNCNiAX7HrtNgKqpqYAwJh5UqzkF0lMAIbdahcXoFQHFo6Q/wZ0vwA39LM2M9OkFwB1oX2gT1meKNmjMx21ws85gvIzMGwP7Zgj89mjZNz71M/k1lNLicc71PvYuwYmtDPGlOUU01DSPrsBeiodo2pAI7dR6ihOgqCReURNRcCmCRNoXjLk2c=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796083549,
       "aprobadoPor": null,
       "aprobado": null,
       "comprobanteHash": null
