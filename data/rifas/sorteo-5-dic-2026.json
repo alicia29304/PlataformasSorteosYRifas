@@ -1067,11 +1067,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BNfomMx9xnGUKqTTrkZihU9qND1YKRKcB7UjpQall/h4RCteqDEm4u3lfVCWscxY1TWzqi2xPusMSUvCOOjV4qLsaV8Qxd5OY3mbH/soASFHOg66W2hVgQ6SsgIfFxGfNTKa1kxFSGXZPJ18MbTPHUlwo+IUTsIkn0QxY8qvldDCcx9NBcijMdRA65pkuTsR6ep3A0EDEitVVQn6be4OWJc6MuEuyC2dDwHsyK2y",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796059017,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796079407,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "fe3ee794-d0e0-4a62-9b63-ac871606914e": {
       "numeros": [
@@ -1084,11 +1091,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BGjxnKYpgi1HPYG+577NLmBu6RKI2nFSkrM0zaoYGUqJIqNkwegQKCdlSlN/ZaMapMxMj56J2wDhXYqoZCss8el8lAIzK0Bhjv/SQ9tOjwavRaytAbn+6JontBiy+dcOxQA/4Qg/8H8iAoRtdKiBW3NyM02QNO3qIVOGOFrN/y9ovVJbhcY4c85qCiTirsFTTENG7sfVdXBxIA1FotkU/xNagmIqxuT79rg=",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796059195,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796059232,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "e744492a-4e7f-4c35-9899-29d7feac9d3d": {
       "numeros": [
@@ -1105,11 +1119,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BJxSy3bSQt0kSUTQq3O4NLHgQn3kQr6b9N4E7Rlu+16WTtgyjKBgVIaEW9uEH1LUIQUoPV335jkII3tT/Ub/Wc/7e12/xPT4LACUr3vgJGPiGyr/agNAbBx4yAqGEXbzqSzYHboL+FtTqR7prvi2q75m0JextX4r9sn9s1Twcz4xhIDx6RoXZazvvNFEZQHBDDP/hAQmAhBreM324eLQZQ6Op3qJXwtMA0a7mCDvFkf/",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796073475,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "ad26d0df-9b2f-4320-bb6b-452213de70f1": {
       "numeros": [
@@ -1126,11 +1147,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BJh3ks6L2xPnSd8XNZtmuW8c7b/N4LzNAkbJOOY/NHSKcjBKdlT8jsKQVgMICAZbiD9sgrxzpjYs3M/cHxp5U23qo6OfcJR62SlC76k+Pu33FnWt7mqi551cqLpeWEt0CsydVzXR6l2sgIa7rFBFC8r3MTSSDPKJnx6IOVy0u6TeuuNlpJJcEZ3sHW/qjwDsVHjg6T/rrK6U/opzOy4om4nTZx3mVVE1Q2nwjg==",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796073653,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "e8ba42de-d16b-4825-a9a2-dc980289d15c": {
       "numeros": [
@@ -1148,11 +1176,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BAaeUsxEUoW/auVdq4uDeGeBA/mlAT17wK3viCIZ8xJJIx3x+jteLiU/cvpvRGkaAJm2td9ENAvJQxYvgwhMat2WOSgAISMGPiDNc/WdYfvpAH33yKestPVIO2qtqiuqj/TGf6+J2N08Drs0M5eK68V/UVNZP5EtbvR5f69sz467Jo2NGaSHv3ZHaOflRlFjxmh9Puh/B/pmJh4S6m4Yevecio0z4bHV4MEpvJ7Z25sMRA==",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796073724,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "48df60b5-227b-485f-b5b8-f479e3139820": {
       "numeros": [
@@ -1172,11 +1207,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BCIY8jtdxzSws2vTVP2kE8Z9UZe7YZ7gUjKNTBCSjk/NDleaAebWA8sxsN/bSadsQp8tpdF3/0rJK/eOHzINBjRT2DJT+4poq6UkevinDNc8FKYPbbsuSfqZKnNsv5XKj9NpKMgvSFlMypFxehSjOpIkjKCve3t8b4h3b+jHZwkF7BC3tmqfLlcNP8lhAgHlaS3spgVth1QjBoYWWl3LaFit8XKZ31dNJo+K6vMlo/Q=",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796073829,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "a02408ef-befb-4ca9-b986-83b60e8c9465": {
       "numeros": [
@@ -1193,11 +1235,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BMb8/jvvE4A1yixF5ECJ3u679YVbXJNf1qwzBtQP0e6oJs2Wi2PADoBNIqfy3gAiDmoO+ejnYDTseosLm8EaaONUEARuYum5SoHgQiuQ9kE+E7WwiAjQAbKSjMW0WjIkxteXtHpvf4DNnR7fqs5dNgNtHTunrRDKkjPgp9mZL2iInBJ8k0EJowPbaHFjV8SNGnRu5KUyKFBTYlBAGuz2gEfPn9IaF0zambDaDhBs2XA=",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796078446,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "fc7d80e5-0bc8-428a-80f8-937076d30a7a": {
       "numeros": [
@@ -1214,11 +1263,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BHF3IaZmJuAF1N2aDBa72V1Wq+lfWatLVVzecrsBezQGZuibnhz6n4QIdRZbBAIC4vga68SDrB9rnfgpOq2c7MT0Diw+xR2dTargFBfRBZ2r+2rB/aQkFuy65CyhXDSxQzpr63xVAH/zzfuQJ4Smep10vrCZ7LGw6zYPeNgNdIQ4xLkxG5ZoEd0J7eiq2LzXy7lQnmbKV99TVrm0TZdfnAC5uzZdsyff/gUUK/WTDNQsbQg6gIM=",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796078769,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "48dc4147-6595-4043-b8c1-8699ca1c88ba": {
       "numeros": [
@@ -1231,11 +1287,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BOFhA34z2Ptv1zJ+DwTs2jVW/aKmYXGPzfAxpE+Sc5A6DTkN5w4HPatB34s0+FD44e7jhknWB+Iwh035EaMie+T7D8tS7sxex9FwvAYwDaA2Ax7TIaQkjbhVcRMLjloGcFOOTZ+TiiIj95kx1E1tkVMpkbXlHp5eS07+0uoGB3bdS4tOIk7FfDfv08i+OdCqoClB0jsG8CJStP0DW09PljM8lHsHh8aoEro=",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796078827,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796078854,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "62b32f59-dfd5-4144-8a98-c807487767d9": {
       "numeros": [
@@ -1252,11 +1315,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BA1H2vgvO+FwuO2vYGzPFF+OOPgi7O7GWxxPoAOkzHZVJd4vlKLUgkbe/2FiadCK9U9Dq9dQhGzCZqX/0W8h0/smHhrekTwxAmN5NCZ4e68ypItgOkFE1UXo4l+YqdtXNZ5zYL47fVY+6A/pOOzS0Fg5deektAHnHHeAX7Q6B0Edrxrc1Wic3up35QsOwRIry049i68Ua5O87j1YseEjUM7sZdcNdYop2Q==",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796078942,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "77e8800d-12d4-4ca1-918e-0a0c9c4594ee": {
       "numeros": [
@@ -1273,11 +1343,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BOW8YMZkPVjRImwrbb/mXPcEOCfQYbyN+9cIVnRmZ3X8YC9zGEac8wao43RlOfd8le9U7rliJzNugd+TC4pAGNINoZ6ADJOq3+wj1+12rVrvnsQG4RVjmK6Tla0JGaXTbZeBPhuEm6FHuPQ7As9H17EPjk9BqPPgch8GNBSY3ew+6N2T/JnsxOGqNIRZxyFkDZaIIRwhMdgV5NljM5NHtCFvVmydOpQCCx+vXL0I2TsG",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796079644,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "73f9e6c0-6da5-460a-acbc-9d91effd0adc": {
       "numeros": [
@@ -1294,11 +1371,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BNVJ58AvJgUHdEWvPmbP+oz/MEGbuZP2f9UeAQeP0FEfOSjAnb3AAz0AJVA9gznGhVnE89LRJiGjMHiIzU8J1gn3B8UZ+mdDeZWKhu/mU2Eya3CJC29JHmfH3fmSNJUTa0FMKUQ9krZKTYKSSev7wvtFmSwoMB0Qpa+CbBP0qEjSbi8RPKxUoYwdArKaedmkN43X7+1cOM16RSlPhRV0Nhghx11gakO4cXic",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796079761,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "96bbe08b-9259-469b-8001-0311bfe71ca9": {
       "numeros": [
@@ -1315,11 +1399,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BEPZK0bByr3zY5orzduunX//GpQdU3BbVK7epOOJtJMnCee2xhr+KCTpsKsaugB3wbjvJlYLoDwxVv6BvJQBe8OUbFn8a8TI3b6ahPiNqjS5wcbNoDdxLXwk2jupIdNdmBWYo/fzYLwrb+NfZ+FSxg3lHLslLkuolbo7nnKr7Cl7BEnI7eOX0p5r39mwnHq/T28TL5IqpRst1pkuFnY/CrVpTGLOQ0taCdGjCCd3FTSiww==",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796080216,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "d3f28010-5811-42d2-99f3-6b3d4c2b223e": {
       "numeros": [
@@ -1332,11 +1423,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BKg1zbVrY5wVeSeHMlUqWgxBkxNKzDaFqpnBVmBiYA3xUQhYnMMUdnlJR8GFTWZY6M0w0sZT7UpSjVewGjyn61AzdRlstzz6rDTzYUE8nAz89cg6q7qkwz05oJJNGR74uPT/8yiAFbpEIEX0KoibS7T8dc6qK2YP+O201DrM2fY3QiZFwgml0dYxRZhWXv4Xe9IJHuO2PE9ZJ557unEJz6UUjJvyMNFauaqE6E9m494=",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796080288,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "0fa70c36-0767-4166-9c0a-3e250f2bd6b5": {
       "numeros": [
@@ -1353,11 +1451,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BByxswIBsl3LwHJzGRZ6+/hTbAc9OFYkdIHJidJt0eAQCYO5Q/e6fo8/MnoXDFAzxDLxA8eC8aiEw1LTfTEc57w298+WkCwamNpL6ndecGKGvJ153Ob8gYiAtui3aCEsImMeBPlq11adIls1hKZiDsjLmY/Wwk971uD5k/3JyX0xf3K2ZWOpyCcWw3hw2l5jlhm2l/gSepazZ4LYrV082Nq8ZtaeqU+62daR",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796082487,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "4ec8058a-0cc0-473c-b3a1-76a728bae377": {
       "numeros": [
@@ -1374,11 +1479,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BOfMQL7dT4+iTnzaBzM1Lw0B9u6w31ASXKZIHezSxJmfe/2J3pQ6wsaZCqaTjROUSLV9CEAXFfm2QYvCceddKrNpLyVjkAhJNUoZLYw3Ur3Y6jaBT7tRixmSDDocIMHYtQMKIgm5PgEyuIHwKoXvNPgiHJa3tQcT/X9XZEqqNB4lTAktUbteBQhxNZFNQ35hApub8TpN0ryGgKxD19t7aZYqDJ48iq84wPl24EU=",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796082576,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "64c37b85-6e90-486a-82f5-f1357db3153f": {
       "numeros": [
@@ -1395,11 +1507,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BGWcWQwo4uNhaHYRbnY+D+JZlewDvo38YRQaY7aBAWOQJwHT7QZQrSjIx/9RPx6iVrTm3e0L2uJM6SP4IY0l5p0v/EZX5i1T6lunWDWXU0P4w3KGz2tY/2wOCB9woaGqXabpbCqAoUjDFm1Th82k266AexTwwLU5vK143xvW6oXfVqqT3hY1meJzS6TOXLnDTBPGqjzHjVpEK06Yr8kf8Yht2NwqsLgrbE458HzzbRi/Aw==",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796083160,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "132670bb-0e94-4d18-8434-bfddcece4c81": {
       "numeros": [
@@ -1416,11 +1535,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BMr47XoKRSEHeE3w6x57gcgk2P56mmQ621atJtCY9NVUUV61wgwGTdtYKhXNDQFumrwDoa+ToR59Uw62hAooXhQQgQZLb9cwr4flZ0QuqsF/O7aBCSkleSnymWd/6PFloDUuy6RL98RLhxQy4O7TrQ7wezWvT814/mg8n9JtgLGISJWm+oKMBeWy7e25mryhNaxcHk1B1mFoox+EFxI09eOMIud+FfdTgvIstp50MW7aGxA+",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796083290,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "e3cfebd4-9ae8-4a9e-82d3-67c2bdb2bb24": {
       "numeros": [
@@ -1437,11 +1563,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BGZZV/tZ8gETAaZk6Rl4EzV0iXMyEkt8cAzUGAzMr8d2EstAL2V7GclcqCZ9yAfJtj8BUbgUj9g9ke50j/UkDg/lW9ut8ZnMpKefg5YBggNn2Drvp8eqDc5SVrmC2yEYGX1S9XMuEbAh5Dbx8GbS915r0afc2jFpRfdUwk5v7m32p3jfdhaSYG4nqmAXqUiuPmntPQAEHs3sh8toGpXVdMiLVNhOSqJiF+9kuAeek9PrMwk=",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796083384,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "683d6071-c2cf-4d89-8cb2-f0dda12ee1f1": {
       "numeros": [
@@ -1458,11 +1591,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BOKByEfE3krBN5NqCd5EkHj+KC0XxC0qHY4xXV7Ki4NID90ERaWW6R/q7rX0GvswcnN0XLoV4ZQAcyCspPAmMLamHnXpomMhXIEO2uFadQkHmhcDhQ5T6kUOMD0hq+Uot4tBGt6kyb8GUdjnZ91vBrWegniY3mrU113Y6fwPo35/oxl3uJFAXVBabn9E2IHYCn4BA51DP7kW0PTC1TkEyIomfUY03T61OnXbhtlyOylXa02bHIYEvIxSll8/",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796083480,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "ed941875-ca14-4ea3-b375-b280b2cc7640": {
       "numeros": [
@@ -1479,11 +1619,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BLMHK2kyJGQ2+LelBIOrU7l18AoqBjk9jLOa5B/yl926SdHwH2ClzZ1q6BFN2aQNCNiAX7HrtNgKqpqYAwJh5UqzkF0lMAIbdahcXoFQHFo6Q/wZ0vwA39LM2M9OkFwB1oX2gT1meKNmjMx21ws85gvIzMGwP7Zgj89mjZNz71M/k1lNLicc71PvYuwYmtDPGlOUU01DSPrsBeiodo2pAI7dR6ihOgqCReURNRcCmCRNoXjLk2c=",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796083549,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "be9cd7ad-59d9-4e6b-bc5c-d0ad1a02038b": {
       "numeros": [
@@ -1496,11 +1643,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BJkJvFD04Zf9RJBNuvaKYZOwomNBGg486v5cdXKeLBV+NCHfMeRULdtkQXxec6aM2mA+Lx9a1EuuVAaBGKd0nOwYhr371/pW4lvbe9g0Kb+CLlAnTpRDqVigJJhGs7wWzx1b0etL8R7jGwMrcHTgmoUbfjvw5bl/wLzPRuhx5NKrflOy2JQJeX6TQ2c6VevCxgaFeDWK7cQ5jB2oJ/nG5AS9Cn5CzHPsJU6pqycGdt0s",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796084482,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796084508,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "17a190ce-6e68-49a9-af12-3777cefa42d5": {
       "numeros": [
@@ -1517,11 +1671,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BEeGaO1jqM5YbxwonXzJ8M9Skj+10ZWLg+MGF/WBBvM2GxWp+Sk2To0URslKfenye+RFQKoM5WDiB4Tw1RWFwUt2eLlqy+ZreZlfR+DNnnNkRXP5Yr05nhI5O2jEHHQWuZIOjah6xS6yqA19wvXF4JQI+iegKixUGvOxyN6RHLxMLnQF5KXqL8fv9I5/udB3jFFgcILVy2jQExdHJt7CAy8EWutJW8pxnSbL",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796085684,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796085715,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "917c60f9-b654-466f-b20b-29eb108a37df": {
       "numeros": [
@@ -1534,11 +1695,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BAUBmDKySs8zBjbBxnSERTq4qslRBxSIPbSRXOBquC8hLSR+nTBdY9NBkeLb4Fic5CjYSSSQE/ltBZPKSsCm1Is3l9i5FplxiuJqzsQkOQHjEiV9XLpGcs47WkcJWuhYzPnD0kL6RVdjV1pS+obkT2zX8jvcrQw2QW33gB9GTeWI9QRDbAXraLJReJ6+e2tEh5jGHBeu/TzHYefZl+5WpfD8FACNfeU764e+hCPA",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796086023,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796086067,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "09963e93-91bc-46e9-b596-0b0ea33488f2": {
       "numeros": [
@@ -1551,11 +1719,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BNBGPR1UO4IrVXl2eTaXiMRjMsUy7MdijDWeXc52+uwXfXwlmMrLJmV9R7Wt/xx33AC+NyzJMl8slroFNHCULEpSuuwn4nlKERZmdh4zbDuv4bHvJ53zDjXgJVBrZHp5KF9n3JRraL2/6zFgqSxc4t62YFkQhI+Wm1DZNau+bVas/+iYGmfowOpYzTOXYNcyIl231Co065ACJNzi8xBtJcwbGQMsSx6ESuJztly/",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796086328,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796218264,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "748e8002-c9a8-4b0d-8c81-cacbf02a063b": {
       "numeros": [
@@ -1568,11 +1743,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BFMKQFNx5+aTokJRnIDydsSu1+zO/dUFlm6+cnTFj/eQTC/K5D0PhXJqZTRB0C4xUrfjjDxtIPRVOC8FfSzTZi40G5UUTKhI8OlQ3sRxmmDwbwl0O4tCddeHwTrEqAyLYj67fgq0/PPCNPcBA2O0eAu5oiyOu7cfbdIEEFataoXU5U56XSidc/Q0LJD6z2qQsjRNwNOGDTYMjZW2okvc7J1dg63RZTDUG4gZIsdlDEuG",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796090845,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796090877,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "71faaa2b-4f20-4be0-bd02-2bd9842b0a49": {
       "numeros": [
@@ -1585,11 +1767,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BEJToKryDpPaV2rwSnQTx6JJGMKGxZeFEpApFPi4LiKrfsd4XtH0JDBC0dgczQZEgb7noX4DRA6LPZsffNG2ws0whe+c0eWuKIFRmPBC8xLXQzPNt4eI+rcckt0ofUWROrbhosN96UsbD7vFr6ffJNqIF8qfpB4IKFWcAh2wJF7wYRV43KTPIw9wFXAwLssQU++ZxeLfGFRActg886wtR7A4vw8kJrRna4+oFVYo",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796094457,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796094486,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "e1c89b42-f921-4a1f-a9fe-e76c7360a981": {
       "numeros": [
@@ -1602,11 +1791,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BItswKxfckuFOjc1NXXD7VjAuI7nCuNgcHrrI9cUVQVjE4ZbfflmwHjXd4I3xqmSx8pLvToeHYAssOFim7oKKIzAk/0ZPvzoIL7kuZNwj60K8BrmSPsM5yhScOlmyFNd2HTrBuekmOVcEMqpRz57IshZAauaAhXaYR0LmHzzse8mOQLEw14zPMAUP5EIoMXvvgpfj3l1bS9+89nDBvS3q7tPOQyZ0/pZOog07cJP",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796098255,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796098292,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "7f66aec0-c5d1-4e44-8347-41fceeb30925": {
       "numeros": [
@@ -1623,11 +1819,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BPVSjHTkYCHjMsTNsiWl8QDpnxhQ2Nl3W5NcuSlmbNvWc2PyIMZ1DwwxURngYqPIdDeIh2A4dt7Ds+6QQ0sWQcBedHsdfUHbmqmva5gU6FitUXmEnSO8ts2b+Qc3rgZGNZyY5VHC+yqIpwGn37mW0pVWbF8iB64YnbTs4zVE/UJ9/ybV6L+0fyuPqvZygmyl/cN2FmOokaERLOr4QBoM4zwQ3RV5IoBmguV1Vg==",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796144105,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796144144,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "5995a66b-d088-4329-b340-25ba8659f864": {
       "numeros": [
@@ -1640,11 +1843,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BIiGkOVeLU7oxwDylTZsLnKk3++f2pMIyjJg0o1sFq8gaYhSo/mr3PozJug1vFfHWrYyORrc7mCAX46IKd34sXfZHxTCFD9oub7VLz4gX7gQGJVVAk1YomjCCKk74qXlGsah+m/bXs30kxqbrIVWDspkjVSWRXMzdX3QbV5PHRr6KWzLnXU1bH8TZ0ux83n5qK+o1UqmwEXCr2FV6WYD8LAJnxIkQHzu5b7JfXCBqWHJ",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796144224,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796144253,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "a4139d53-f2f5-44cd-a9c0-7f408c47541f": {
       "numeros": [
@@ -1657,11 +1867,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BNIvthc+iY6uUqcEDYBj+CZQ1AHoNpTPYBGVWg0VUNJKDMOs+qDjDcRkvbNHKfb48LCFMA6rZippI6Cf3xT+7fYLuLBoyKHiXjNLdDabCO0pKq5+PdVlC9dPSbi4jlVL9gixNPfvMviMmBbWmedn0bMqGDaUKvTQJFVzFZs6SschSsXzTi1kpBU4j+IKiUdYYEOylgLA2J+xsqQo3+AR9ZAKdlkhCwKeowbU",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796152287,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796152318,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "6c02768b-5836-4421-afbd-6187601c6565": {
       "numeros": [
@@ -1675,11 +1892,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BMfJ3ggWb0+ZBrtnxmBcMQWH/75+H2hz+grZ/3r51G75D3JOHa+5awhIAzgV18u7ZcyrKcsskUkpiM0PS8RfcTxPq/K+OTYPaXA6t+862oJtv2RM0QQ4Ga84wI5GJuYYrg3PQbE1MUIlYw3A3LLKQBPXDj9CzY5VzWfcdhew0DqQBS+BG7b6WYe250LH5QVtGYplt2Mjb8Qd2te5xrKbkJKSguEaivBfKA==",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796152388,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796152425,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "2739d832-d6a9-4ac9-8f03-5b9b4329ce25": {
       "numeros": [
@@ -1693,11 +1917,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BJAO5b0oyiT+aiKVH8Rvp8XRBscCOGNyGMOIOhSLErklWWKsS2YV7ajM32RO4ySI7xgRDmArRkx0geZRy7w6KcjxOythy+NeUM/hB2OgDeHSmRn2liiMMZSrovBtPdyiIZtKyH8u+w14Z9sAkHqStMIBhMHlj+FRJQ+6/NgduFXdqPNH43t0e9hNBrbF/EWMM7dCFW9H9HDdpDKW8QF9ZKVbgvZZqUTW3qLE5jg=",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796161546,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "787b4117-0fae-4cef-a476-6fe7cd16b088": {
       "numeros": [
@@ -1711,11 +1942,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BJaxfZOrMu3XS8Sbpv29+yV6gGxI0s+Yc6qXF6K4AANDFN0LVfTrmJ6RxUzepMWtgDgxKXVVdrj8JpEDkl1ZXPQK/sTZXlMB+TXkuQZNzQQ0WP+FkfdADhuCrEjlWd8rKHFz8TtxXnilqobbjiaZuGlGZIAGWyHqPqsbi01sKSw84wotJOwwQyxrWu3NS+r74Z8SCCXB6X6x0emtGOnuPcXrjkkEbtUY4a3nZA==",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796161661,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "bb3207ad-f4ba-45eb-a5ca-0f55e930c2de": {
       "numeros": [
@@ -1732,11 +1970,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BM+s4b1GX6B5WDNL5sPBlRdKnc/1TySEaX0a1AISiUzJCXkrpj6tLUBxNtOv4ZDBl2us7Uhe9lrtYkPhwK7y5j4WLTCg3dFBWie2yvTGD4ynTZfNPktaqu7O66LEoeoKSLdUCmr+LBxUZEqGS/Vafqo07dquQ7Rn/Pk6msL5s9ZhFtMzJYWch/KafiHx3uU17hSbaFYC21z49huHK2f2Tcygz7OugTuCjg==",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796166598,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796166638,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "e363cfac-64a1-40ab-9e2f-db9b47cb5ee5": {
       "numeros": [
@@ -1751,11 +1996,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BO6oKn/giPDpfhu73kGGCjaBcWv0z/3KjqaRkRN3QI50X2PBbMT9fVAIhQldSk3cIcGdmErbPSanRIpsL9Kkm4Fl4NNx1XlJHUezw3VknEEhR1UEoqWjzPa/qKxOUNxE0efRIIwHavNMePg/OjPnVXb9GXavIoHFYdMizFCJv+CGNIHokYEtbyNp0QoPiTkoDDAK660GjFRL2cMWw492bBa3oW/0zRyyGse7QMYeVr/OwA==",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796167614,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796167646,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "dd9734fe-cb4e-43ee-a53e-5b47efaded8f": {
       "numeros": [
@@ -1768,11 +2020,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BC/V4ENn95u3QHY8SGtBxeMvzYES8oieKTHZw8rtkASTKYkx3cJzKRvXsL23mHlGy6Wkivt5+K/ngAuB/bTjpB0HOslSWU/9o82BXFbvRogdWWbEiPE/r9ilbK8h2Dt+42EBnDSYJYR3a5yTaBBI/oO+XOkc7NfKaZ611JXbGoo/1RQWk09Hp2vJbmZyRh871zKZL++Hd4Q/rdwfhA8NqbSWai48trdZlFYx",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796169171,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796169197,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "ae74c2b2-31a7-4699-9f06-a9cea9dbd343": {
       "numeros": [
@@ -1785,11 +2044,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BKLPgh/8wyauZg+hHsWQYlmf8yv/7ytpsy+OKmBWs/0COLv/qrCCMEn4Gk+UKVybPtxtJ4xM97MThoJK5mRx+1rjn5oCdlU18gamw2srYwaSXHkZhGi17rF2sd/thuubXSteEe63Dn/MSyOENawOD/JS4oFT5QZyB1HiF4aUZxgSc4Cfl0Q1e3+nUIHLtsMPHcBtsV1TH8zWSCjfVrekrSnEu1MEUUGdz2eya0l8Pu4=",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796176984,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "e3d92397-3eca-4f35-b35e-6763b74b358d": {
       "numeros": [
@@ -1803,11 +2069,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BJGyZoMIi9w0hCI8rG2LQ3L7zMo9+HUQMJNlhjtKYAblSWupqx/0s7bHN9jGXDgHfExm1HcP47Kxj3hPEF+UNZLrD3KArJLs3gYFe9SW0BrtUyvfYXvg9oLhByZHkRXdIx98rhx/FP61lPA1UpjOvcCsxsa3kpXd1joG8mtpjWbruXqsPzT0hmHl6VayT9leJpHUdl9QDHojh/4uFzhJwsY/kgeJ70Z/scof",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796177206,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796177239,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "889ef455-c67f-4749-91a5-ea4e0c08264f": {
       "numeros": [
@@ -1824,11 +2097,18 @@
       "metodo": "Efectivo",
       "privado": "enc1:BJup/CF54aCgs6jUgiAvxdF9usuf8wyc6ZK/xTb2hs1gERRMkrnnYaoT0ZGj5CGJkCJ+QGtrUEvIF8dQrSEgFxRkGHXwg2LgDOJ5VkjxF8U7hN5PLm1SBvULm9e+xfaOjA3fwlKrrqbaJbA8PLPrmgzL6kO6jl5aEeYfrXUw4ev8nUEM4tRTXsFzLkKCp37Wcj6cqV4WYBnYP7MIAcwZm3e3FxjlsRIaQw==",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796187358,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "e815f52d-d002-4569-855b-51ca01eff46c": {
       "numeros": [
@@ -1845,11 +2125,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BDLXGddtnBSm5I5POC3EA8rq8hp0DOUYWcRvERcrGGqGFgw2zjiNS+nOX9bTDvsuakxESONQSpOMeCSnxj8LB6VTnSb3PVFJFdwv1xh4Gtn1jXStgare72to+9LBaGk/UZ4TSB+CkEHSOULnL4NcIoVjhfMx/aI/eIbFoKf4aPjWCG3jnQWVDtmhnbAH8cyp6wFw9bpvyeOiW5bUtXyXgEuhiyVWAXeoTj+t24D2",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796223611,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796223644,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "52030f6e-479b-40f5-96f4-c8258f3de388": {
       "numeros": [
@@ -1866,11 +2153,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BMerT7bu7R7WyYdJrD8sAp9OxjMjTG4pTbFhlHI8UZluRe2b2jXm5MDIeQEofTZUXUdsxUfZrwLijIGgezdRYgG+ffNIT79/BLbO5yUJGRD1NApRZMCCetqVjGJgw7UXWWfN3ki/goPhc+fwM0UHv6jUQq3x782W8YOtXUEMpW0fJzrE9oXHGz68oSuh/ikkqWMN6kQ3JaeNwvHkqD4alM9/08RdEV6ODKVasA4evk4=",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796225316,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796225349,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "10d3447d-ef3e-4422-a3fd-0f4fa082d16a": {
       "numeros": [
@@ -1883,11 +2177,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BIMpHPu6xP4vcBkGQGyTDWfQQy3VvgQCE9s4Cp7oufiIIJ11E2PLNqudIpfc6w5s8d40Hv68iBNHF4nEZkAh2lzYwsBiDAcd21X6FnYEu4f/27k/dDL0+C3yz4SwZqzYIJ2zIA/F8l1qzBggwySEi1uky9KQ9tLFuL9Jsyx7G3tReiBO7yUyOmRz6FyZXDbiplhYJMz0qXP3RdbKSvPaKQEh6mn/5eWm1OwRng==",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796226189,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796226230,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "416431b1-be5f-446c-8809-1623f0db3d84": {
       "numeros": [
@@ -1901,11 +2202,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BM4evU6b6oMdB/w99XbTHkQJoD/Llccrr/qG47vIo8aYfL0ap00ogm/o/Zl16ZfFMOB4qk+pwxyzSnHSdsXFK+7Y1PUv9I5ED1THB1qpMzrEt0zZ/eYrACLwVl40nc5LOFdTcmG7AVN5s630jCCaK+bMG6iBUJZWTzFteaWQv2UQvFGAHAje1mv1i3xvwimQfNFLrgaGGSNgnAnyqRpI5POuRVEKNEY=",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796226989,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796227024,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "0ecda800-1d1f-4245-863b-d84c2d99b9d0": {
       "numeros": [
@@ -1918,11 +2226,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BHbRqmzpOLPKZgUA0Lo6hvKjAtDPNuxfZpQDWN0Q95joWSOW2RjLfTB+C6x/Y+mr0mYUXeK8fDcMJ1qad1vGkpXOHjUOVm+ZoVWu8aYY+tmvAc458/8k99KHHIutEuOGXuo48EjuHh1+P46uAh+1Zzl9SikXSwX1X5bweVRFIlpn3casFtM8K0hEV9Paq2bnXKj1mdS45AwEnPp/jvfiV/QEL2LaZlMo4512cDQ=",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796228121,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "3857e439-97d7-43e2-a877-434109bb2bcf": {
       "numeros": [
@@ -1938,11 +2253,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BP8LYP3WU44NDzhpnOvuizUN+i0rkJ+3998hJvRGh4LMBa71891i3f08pbFOgnP79Op22eBHB1YNNkrl94bxVvucCGwkPItEgkeui+eO09SWC8a7LcEm73agWcE0G9rLBj4pkhNvNVbj9lUPTwlKteZ5lmV/b0URJshGpbtVsMFSc06NftaUCULjhMyDijXipRalD0zmdt3xrDbg2u6Bp+QY8Cwh7IgqdaIZPu1+GNGj7RY=",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796236377,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796236410,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "1e9d0274-8dd7-4a5d-816c-a495d4530303": {
       "numeros": [
@@ -1955,11 +2277,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BNh95uXceIj0mJNa95g41KZ4ew6aiw2i9xnmTQ7/DTIeedTnwn2UA/afQxJlejWRpiS5pSEBS16j9d9t5XUZpk8De17pH7YLq3Lp0QKciKWslh7FXdNuNV7hjSzSLbeKMNTKXUUQ+aYxBIS49Rxn7pqFY/IOWfrA5XuyXr/2nwkaH8NmyWSnWkU7D52R//r3IjwN45XT6MqgrbSRADi8KY+vc0y+dzqRZ3bTWUX5",
       "estado": "PENDIENTE",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796238707,
       "aprobadoPor": null,
       "aprobado": null,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "6fddd557-5041-4b87-89ea-b34ec6ca7130": {
       "numeros": [
@@ -1972,11 +2301,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BJgy9kO/H9Zn5+5B3Onz0XRxtNRhmdntm7XjiAhGdjYifr3u++mh41L/W2ITITGWCeQotDRcE4rOoAYwaU3NDDzlJQL3XZ9X6apFK9XMJksKTywKKPXv+FCsEBjJxVT5Jtk6Fml8cKfkGL1Cp9Hj3h0p4f+4IkbRayOr/66fzfCqaUuXPTDIsJdUaeuciyuopTyfpP78K7A9Ysko/yb9ANO99ZWU+Al8ckn4Ia6l",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796238877,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796239055,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "257590e6-106d-4953-9252-3196ac3404b1": {
       "numeros": [
@@ -1989,11 +2325,18 @@
       "metodo": "Transferencia",
       "privado": "enc1:BFy8+hlGaB7viWR/thc43BL6Few8Ch3SOaFIQIUafVgqIGrHmOJrNjgZo9Q6leqWq5yXMEnQUAbmXUKyADsfrLUmNVAtnLvY/Of+FDGAGLv03ReIhl3kyu7za6K/CZPcYoG6hrhYRTu8meIIFqiDKFLjG5QLEeKZc+0fXS9yqqFYJ0mpLptBtd9GzJrsV9SfNQeuvE4ENPcn8GCOj9khnELpB0iEXTWXbAFgXZq2",
       "estado": "PAGADO",
-      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796239486,
-      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796239519,
-      "comprobanteHash": null
+      "comprobanteHash": null,
+      "transferencias": [
+        {
+          "desde": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+          "hacia": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+          "fecha": 1796250063
+        }
+      ]
     },
     "0cb67c8d-232f-4499-aae0-2ae6f47bac82": {
       "numeros": [
