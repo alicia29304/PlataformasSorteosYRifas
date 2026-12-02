@@ -6,7 +6,7 @@ import {
   hayVersionNueva, modalAdjuntar, modalComprobante, mostrarModal, pad, panelEspera, pedir, rolDe, selectorComprobante,
 } from "./comun.js";
 import { cifrar, descifrar, importarPrivada } from "./cifrado.js";
-import { ticketsAPng, compartirImagen, imprimirImagen } from "./compartirTickets.js";
+import { ticketsAPng, compartirImagen } from "./compartirTickets.js";
 
 const MAX_SEL = 10;
 const raiz = document.getElementById("app");
@@ -296,12 +296,22 @@ function modalTicket(rifa, numeroInicial = null) {
     const enlace = enlaceTicket(rifa.slug, n);
     const archivo = `tickets-${rifa.slug}-${n}.png`;
     const textoCompartir = `${rifa.titulo} — números: ${lista}`;
-    const imagen = () => ticketsAPng({
+    // La imagen se dibuja al abrir el ticket: el navegador solo abre el menu de compartir si
+    // se llama justo al tocar, y dibujarla en ese momento hacia perder el toque.
+    let imagenLista = null;
+    const compartir = h("button", { class: "btn", style: "width:100%;margin-top:14px", disabled: true, onclick: async () => {
+      if (!imagenLista) return;
+      const r = await compartirImagen(imagenLista, archivo, textoCompartir);
+      if (r === "sin_soporte") await modalImagen(imagenLista, archivo, enlace);
+    } }, "Preparando la imagen…");
+    ticketsAPng({
       titulo: rifa.titulo, descripcion: rifa.descripcion, nombre: pagado ? nombre : "", fecha: fecha(rifa.fechaSorteo),
       tickets: orden.numeros.map((x) => ({ num: pad(x, rifa.max), estado, pagado })),
-    });
-    // Sin soporte para archivos en un celular suele ser el navegador de una cartera: tampoco imprime.
-    const sinSoporte = !navigator.canShare?.({ files: [new File(["x"], "x.png", { type: "image/png" })] }) && navigator.maxTouchPoints > 0;
+    }).then((b) => {
+      imagenLista = b;
+      compartir.disabled = false;
+      compartir.textContent = "📤 Compartir imagen";
+    }).catch(avisarError);
     resultado.replaceChildren(
       pagado ? h("div", { class: "gracias", style: "margin-top:14px" }, h("div", { class: "gracias-t" }, `🎉 ¡Gracias ${nombre} por tu compra!`)) : "",
       h("div", { class: "tickets", style: "margin-top:14px" }, orden.numeros.map((x) => h("div", { class: `ticket${pagado ? "" : " pend"}` },
@@ -310,14 +320,8 @@ function modalTicket(rifa, numeroInicial = null) {
           h("div", { class: "ticket-fecha" }, `🗓️ ${fecha(rifa.fechaSorteo)}`),
           h("div", { class: `ticket-estado${pagado ? " ok" : ""}` }, estado)),
         h("div", { class: "ticket-der" }, h("span", { class: "ticket-n-l" }, "N.º"), h("span", { class: "ticket-n" }, pad(x, rifa.max)))))),
-      h("a", { class: "btn", style: "display:block;text-align:center;margin-top:14px", href: `https://wa.me/?text=${encodeURIComponent(`${textoCompartir}\n${enlace}`)}`, target: "_blank", rel: "noopener" }, "💬 Enviar por WhatsApp"),
-      h("div", { class: "compartir-bar" },
-        h("button", { class: "btn-ghost", onclick: () => imagen().then(async (b) => {
-          const r = await compartirImagen(b, archivo, textoCompartir);
-          if (r === "sin_soporte") await modalImagen(b, archivo, enlace);
-        }).catch(avisarError) }, "📤 Imagen"),
-        h("button", { class: "btn-ghost", onclick: () => imagen().then((b) => (sinSoporte ? modalImagen(b, archivo, enlace) : imprimirImagen(b))).catch(avisarError) }, "🖨️ PDF"),
-        h("button", { class: "btn-ghost", onclick: (e) => copiar(enlace, e.target) }, "🔗 Enlace")));
+      compartir,
+      h("a", { class: "btn-ghost", style: "display:block;text-align:center;margin-top:10px", href: `https://wa.me/?text=${encodeURIComponent(`${textoCompartir}\n${enlace}`)}`, target: "_blank", rel: "noopener" }, "💬 Enviar enlace por WhatsApp"));
   }
 }
 
