@@ -23,7 +23,7 @@
       "orden": "4ec8058a-0cc0-473c-b3a1-76a728bae377"
     },
     "12": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "257590e6-106d-4953-9252-3196ac3404b1"
     },
     "14": {
@@ -283,7 +283,7 @@
       "orden": "62b32f59-dfd5-4144-8a98-c807487767d9"
     },
     "255": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "257590e6-106d-4953-9252-3196ac3404b1"
     },
     "257": {
@@ -387,7 +387,7 @@
       "orden": "96bbe08b-9259-469b-8001-0311bfe71ca9"
     },
     "346": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "257590e6-106d-4953-9252-3196ac3404b1"
     },
     "347": {
@@ -1976,11 +1976,11 @@
       "ciudad": "Florida",
       "metodo": "Transferencia",
       "privado": "enc1:BFy8+hlGaB7viWR/thc43BL6Few8Ch3SOaFIQIUafVgqIGrHmOJrNjgZo9Q6leqWq5yXMEnQUAbmXUKyADsfrLUmNVAtnLvY/Of+FDGAGLv03ReIhl3kyu7za6K/CZPcYoG6hrhYRTu8meIIFqiDKFLjG5QLEeKZc+0fXS9yqqFYJ0mpLptBtd9GzJrsV9SfNQeuvE4ENPcn8GCOj9khnELpB0iEXTWXbAFgXZq2",
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "registrado": 1796239486,
-      "aprobadoPor": null,
-      "aprobado": null,
+      "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "aprobado": 1796239519,
       "comprobanteHash": null
     }
   }
