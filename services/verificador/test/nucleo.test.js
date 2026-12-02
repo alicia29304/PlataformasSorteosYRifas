@@ -368,6 +368,44 @@ test("llave: el vendedor publica su candado, el admin entrega y solo ese candado
   assert.match(procesar(await firmar(admin, "entregar_llave", { direccion: dir(vendedor), ...entrega }), e, AHORA).motivo, /cambio su llave/);
 });
 
+test("transferir ventas: pasa ventas, aprobaciones y rifas a la cartera nueva", async () => {
+  const e = await escenario();
+  const reg = await firmar(vendedor, "registrar_pago", PAGO);
+  procesar(reg, e, AHORA);
+  procesar(await firmar(vendedor, "aprobar_pago", { slug: "prueba", orden: reg.nonce }), e, AHORA);
+  const pendiente = await firmar(vendedor, "registrar_pago", { ...PAGO, numeros: [20] });
+  procesar(pendiente, e, AHORA);
+  const nueva = Wallet.createRandom();
+  procesar(await firmar(admin, "asignar_vendedor", { direccion: dir(nueva), nombre: "Alvaro nuevo", rifas: [] }), e, AHORA);
+  const datos = { desde: dir(vendedor), hacia: dir(nueva), quitarOrigen: true };
+
+  assert.match(procesar(await firmar(vendedor, "transferir_ventas", datos), e, AHORA).motivo, /administrador/);
+  assert.match(procesar(await firmar(admin, "transferir_ventas", { ...datos, hacia: dir(extrano) }), e, AHORA).motivo, /destino debe ser/);
+  assert.match(procesar(await firmar(admin, "transferir_ventas", { ...datos, hacia: dir(vendedor) }), e, AHORA).motivo, /distintas/);
+  assert.equal(procesar(await firmar(admin, "transferir_ventas", datos), e, AHORA).resultado, "ACEPTADA");
+
+  const o = e.rifas.prueba.ordenes[reg.nonce];
+  assert.deepEqual([o.registradoPor, o.aprobadoPor], [dir(nueva), dir(nueva)]);
+  assert.equal(o.transferencias[0].desde, dir(vendedor));
+  assert.equal(e.rifas.prueba.ordenes[pendiente.nonce].registradoPor, dir(nueva));
+  assert.deepEqual(e.roles.vendedores[dir(nueva)].rifas, ["prueba"]);
+  assert.equal(Object.hasOwn(e.roles.vendedores, dir(vendedor)), false, "el vendedor anterior se quita");
+
+  // La cartera nueva puede anular la venta pendiente que ahora es suya.
+  assert.equal(procesar(await firmar(nueva, "anular_pago", { slug: "prueba", orden: pendiente.nonce, motivo: "no pago" }), e, AHORA).resultado, "ACEPTADA");
+  // Repetirlo con una cartera ya quitada y sin ventas no hace nada util: se rechaza.
+  assert.match(procesar(await firmar(admin, "transferir_ventas", datos), e, AHORA).motivo, /no tiene ventas/);
+});
+
+test("transferir ventas: se puede conservar al vendedor anterior", async () => {
+  const e = await escenario();
+  procesar(await firmar(vendedor, "registrar_pago", PAGO), e, AHORA);
+  procesar(await firmar(admin, "asignar_vendedor", { direccion: dir(otroVendedor), nombre: "Bea", rifas: ["otra"] }), e, AHORA);
+  procesar(await firmar(admin, "transferir_ventas", { desde: dir(vendedor), hacia: dir(otroVendedor), quitarOrigen: false }), e, AHORA);
+  assert.ok(Object.hasOwn(e.roles.vendedores, dir(vendedor)));
+  assert.deepEqual(e.roles.vendedores[dir(otroVendedor)].rifas.sort(), ["otra", "prueba"]);
+});
+
 test("limite de numeros, rango y cierre de ventas", async () => {
   const e = await escenario();
   const muchos = Array.from({ length: 11 }, (_, i) => i);

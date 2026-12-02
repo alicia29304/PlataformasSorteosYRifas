@@ -415,6 +415,7 @@ function vistaVendedores(rifas) {
   const lista = Object.entries(cuenta.roles.vendedores);
   return h("section", {},
     encabezadoPagina("Usuarios vendedores", "Solo se necesita su nombre y la dirección pública de su cartera. Sin correos ni contraseñas.",
+      h("button", { class: "btn-ghost", onclick: () => modalTransferir(rifas).catch(avisarError) }, "⇄ Transferir ventas"),
       h("button", { class: "btn", onclick: () => modalVendedor(rifas) }, "+ Agregar vendedor")),
     lista.length === 0 ? h("p", { class: "mut" }, "Aún no hay vendedores.") : lista.map(([dir, v]) => h("div", { class: "orden" },
       h("div", {}, h("b", {}, v.nombre), h("div", { class: "mut small" }, dir),
@@ -426,6 +427,48 @@ function vistaVendedores(rifas) {
           await confirmar("Quitar vendedor", `${v.nombre} ya no podrá registrar ni aprobar pagos.`, { boton: "Continuar" });
           ejecutar("Quitando vendedor", "revocar_vendedor", { direccion: dir });
         } }, "Quitar")))));
+}
+
+/**
+ * Un vendedor cambio de cartera: todo lo de la vieja pasa a la nueva con una sola firma.
+ * El origen puede ser una cartera ya quitada, mientras tenga ventas registradas.
+ */
+async function modalTransferir(rifas) {
+  const completas = await Promise.all(rifas.map((r) => pedir(`/rifas/${r.slug}`)));
+  const ventas = new Map();
+  for (const rifa of completas) {
+    for (const o of Object.values(rifa.ordenes)) {
+      for (const quien of new Set([o.registradoPor, o.aprobadoPor].filter(Boolean))) ventas.set(quien, (ventas.get(quien) ?? 0) + 1);
+    }
+  }
+  const vendedores = Object.entries(cuenta.roles.vendedores);
+  const origenes = [...new Set([...vendedores.map(([d]) => d), ...ventas.keys()])].filter((d) => !cuenta.roles.admins.includes(d));
+  if (!vendedores.length) { avisarError(new Error("Primero agrega al vendedor con su cartera nueva.")); return; }
+
+  const etiqueta = (d) => `${cuenta.roles.vendedores[d]?.nombre ?? "Sin nombre (ya quitado)"} · ${corta(d)} · ${ventas.get(d) ?? 0} venta(s)`;
+  const desde = h("select", { class: "inp" }, origenes.map((d) => h("option", { value: d }, etiqueta(d))));
+  const hacia = h("select", { class: "inp" }, vendedores.map(([d, v]) => h("option", { value: d }, `${v.nombre} · ${corta(d)}`)));
+  const quitar = h("input", { type: "checkbox", checked: true });
+  const resumen = h("p", { class: "mut small" });
+  const error = h("div");
+  const pintarResumen = () => {
+    const n = ventas.get(desde.value) ?? 0;
+    const origen = cuenta.roles.vendedores[desde.value];
+    resumen.textContent = `Pasarán ${n} venta(s)${origen?.rifas.length ? ` y ${origen.rifas.length} rifa(s) asignada(s)` : ""} a la cartera nueva.`;
+  };
+  desde.addEventListener("change", pintarResumen);
+  pintarResumen();
+  const cerrar = mostrarModal("Transferir ventas",
+    h("p", { class: "mut small" }, "Si un vendedor cambió de cartera, agrega primero la nueva en Usuarios vendedores y luego pasa aquí todo lo de la anterior."),
+    h("label", { class: "campo small" }, "De (cartera anterior)", desde),
+    h("label", { class: "campo small" }, "A (cartera nueva)", hacia),
+    h("label", { class: "small", style: "display:flex;gap:8px;margin-top:10px" }, quitar, "Quitar la cartera anterior al terminar"),
+    resumen, error,
+    h("button", { class: "btn", style: "width:100%;margin-top:14px", onclick: () => {
+      if (desde.value === hacia.value) { error.replaceChildren(h("p", { class: "err" }, "Elige dos carteras distintas.")); return; }
+      cerrar();
+      ejecutar("Transfiriendo ventas", "transferir_ventas", { desde: desde.value, hacia: hacia.value, quitarOrigen: quitar.checked });
+    } }, "Transferir todo"));
 }
 
 function modalVendedor(rifas, direccion = "", actual = null) {
@@ -588,6 +631,7 @@ async function vistaPagos(rifas) {
         lineaCliente(d),
         h("div", { class: "mut small" }, `Registró ${nombreCartera(o.registradoPor)} · ${fecha(new Date(o.registrado * 1000).toISOString())}`),
         o.aprobadoPor ? h("div", { class: "mut small" }, `Aprobó ${nombreCartera(o.aprobadoPor)}`) : null,
+        o.transferencias?.length ? h("div", { class: "mut small" }, `⇄ Transferida desde ${corta(o.transferencias.at(-1).desde)}`) : null,
         o.motivoAnulacion ? h("div", { class: "mut small" }, `Anulado: ${o.motivoAnulacion}`) : null),
       h("div", { class: "acciones" },
         o.comprobanteHash ? h("button", { class: "btn-ghost small", onclick: () => modalComprobante(rifa.slug, id) }, "Comprobante")

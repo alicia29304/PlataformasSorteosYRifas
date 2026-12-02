@@ -166,6 +166,39 @@ const ACCIONES = {
     return { roles: true };
   },
 
+  // Un vendedor cambio de cartera: sus ventas, aprobaciones y rifas pasan a la nueva.
+  // La auditoria conserva las firmas originales; cada orden guarda de donde vino.
+  transferir_ventas(estado, d, { rol, fecha }) {
+    soloAdmin(rol);
+    soloCampos(d, ["desde", "hacia", "quitarOrigen"]);
+    regla(typeof d.desde === "string" && DIRECCION.test(d.desde), "Cartera de origen invalida");
+    regla(typeof d.hacia === "string" && DIRECCION.test(d.hacia), "Cartera de destino invalida");
+    regla(d.desde !== d.hacia, "Elige dos carteras distintas");
+    regla(typeof d.quitarOrigen === "boolean", "Valor invalido");
+    const destino = Object.hasOwn(estado.roles.vendedores, d.hacia) ? estado.roles.vendedores[d.hacia] : null;
+    regla(destino, "La cartera de destino debe ser un vendedor");
+    const origen = Object.hasOwn(estado.roles.vendedores, d.desde) ? estado.roles.vendedores[d.desde] : null;
+
+    let movidas = 0;
+    for (const rifa of Object.values(estado.rifas)) {
+      for (const orden of Object.values(rifa.ordenes)) {
+        let cambio = false;
+        if (orden.registradoPor === d.desde) { orden.registradoPor = d.hacia; cambio = true; }
+        if (orden.aprobadoPor === d.desde) { orden.aprobadoPor = d.hacia; cambio = true; }
+        if (cambio) {
+          orden.transferencias = [...(orden.transferencias ?? []), { desde: d.desde, hacia: d.hacia, fecha }];
+          movidas += 1;
+        }
+      }
+    }
+    regla(movidas > 0 || origen, "Esa cartera no tiene ventas ni es vendedor");
+    if (origen) {
+      destino.rifas = [...new Set([...destino.rifas, ...origen.rifas])];
+      if (d.quitarOrigen) delete estado.roles.vendedores[d.desde];
+    }
+    return { roles: true };
+  },
+
   revocar_vendedor(estado, d, { rol }) {
     soloAdmin(rol);
     soloCampos(d, ["direccion"]);
