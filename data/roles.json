@@ -65,7 +65,10 @@
       "nombre": "Shag",
       "rifas": [
         "sorteo-5-dic-2026"
-      ]
+      ],
+      "llave": {
+        "publica": "BOP7OIg0TLN6swtgR+GJV+4l4y1CgmvfNHTmdb12CKwqV5xdkAK+l3yUZLK+mXGgeHK+xkJH/ZeKClWwqew+6CA="
+      }
     },
     "0xc9052dd60ae8b20d3b4a1e40a94926c7abf78503": {
       "nombre": "Scoo",
