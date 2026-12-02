@@ -22,6 +22,10 @@
       "estado": "PENDIENTE",
       "orden": "4ec8058a-0cc0-473c-b3a1-76a728bae377"
     },
+    "12": {
+      "estado": "PENDIENTE",
+      "orden": "257590e6-106d-4953-9252-3196ac3404b1"
+    },
     "14": {
       "estado": "PENDIENTE",
       "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
@@ -278,6 +282,10 @@
       "estado": "PENDIENTE",
       "orden": "62b32f59-dfd5-4144-8a98-c807487767d9"
     },
+    "255": {
+      "estado": "PENDIENTE",
+      "orden": "257590e6-106d-4953-9252-3196ac3404b1"
+    },
     "257": {
       "estado": "PAGADO",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
@@ -377,6 +385,10 @@
     "340": {
       "estado": "PENDIENTE",
       "orden": "96bbe08b-9259-469b-8001-0311bfe71ca9"
+    },
+    "346": {
+      "estado": "PENDIENTE",
+      "orden": "257590e6-106d-4953-9252-3196ac3404b1"
     },
     "347": {
       "estado": "PENDIENTE",
@@ -1952,6 +1964,23 @@
       "registrado": 1796238877,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1796239055,
+      "comprobanteHash": null
+    },
+    "257590e6-106d-4953-9252-3196ac3404b1": {
+      "numeros": [
+        12,
+        255,
+        346
+      ],
+      "seudonimo": "Marisol G.",
+      "ciudad": "Florida",
+      "metodo": "Transferencia",
+      "privado": "enc1:BFy8+hlGaB7viWR/thc43BL6Few8Ch3SOaFIQIUafVgqIGrHmOJrNjgZo9Q6leqWq5yXMEnQUAbmXUKyADsfrLUmNVAtnLvY/Of+FDGAGLv03ReIhl3kyu7za6K/CZPcYoG6hrhYRTu8meIIFqiDKFLjG5QLEeKZc+0fXS9yqqFYJ0mpLptBtd9GzJrsV9SfNQeuvE4ENPcn8GCOj9khnELpB0iEXTWXbAFgXZq2",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796239486,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
