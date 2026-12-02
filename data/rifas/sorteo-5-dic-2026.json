@@ -50,6 +50,10 @@
       "estado": "PAGADO",
       "orden": "e815f52d-d002-4569-855b-51ca01eff46c"
     },
+    "37": {
+      "estado": "PENDIENTE",
+      "orden": "10d3447d-ef3e-4422-a3fd-0f4fa082d16a"
+    },
     "46": {
       "estado": "PENDIENTE",
       "orden": "73f9e6c0-6da5-460a-acbc-9d91effd0adc"
@@ -350,6 +354,10 @@
       "estado": "PENDIENTE",
       "orden": "2739d832-d6a9-4ac9-8f03-5b9b4329ce25"
     },
+    "357": {
+      "estado": "PENDIENTE",
+      "orden": "10d3447d-ef3e-4422-a3fd-0f4fa082d16a"
+    },
     "367": {
       "estado": "PENDIENTE",
       "orden": "4ec8058a-0cc0-473c-b3a1-76a728bae377"
@@ -549,6 +557,10 @@
     "577": {
       "estado": "PENDIENTE",
       "orden": "683d6071-c2cf-4d89-8cb2-f0dda12ee1f1"
+    },
+    "578": {
+      "estado": "PENDIENTE",
+      "orden": "10d3447d-ef3e-4422-a3fd-0f4fa082d16a"
     },
     "581": {
       "estado": "PAGADO",
@@ -1758,6 +1770,23 @@
       "registrado": 1796225316,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1796225349,
+      "comprobanteHash": null
+    },
+    "10d3447d-ef3e-4422-a3fd-0f4fa082d16a": {
+      "numeros": [
+        37,
+        357,
+        578
+      ],
+      "seudonimo": "Juliana R.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BIMpHPu6xP4vcBkGQGyTDWfQQy3VvgQCE9s4Cp7oufiIIJ11E2PLNqudIpfc6w5s8d40Hv68iBNHF4nEZkAh2lzYwsBiDAcd21X6FnYEu4f/27k/dDL0+C3yz4SwZqzYIJ2zIA/F8l1qzBggwySEi1uky9KQ9tLFuL9Jsyx7G3tReiBO7yUyOmRz6FyZXDbiplhYJMz0qXP3RdbKSvPaKQEh6mn/5eWm1OwRng==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796226189,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
