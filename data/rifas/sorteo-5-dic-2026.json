@@ -286,6 +286,10 @@
       "estado": "PENDIENTE",
       "orden": "2739d832-d6a9-4ac9-8f03-5b9b4329ce25"
     },
+    "330": {
+      "estado": "PENDIENTE",
+      "orden": "ae74c2b2-31a7-4699-9f06-a9cea9dbd343"
+    },
     "340": {
       "estado": "PENDIENTE",
       "orden": "96bbe08b-9259-469b-8001-0311bfe71ca9"
@@ -590,6 +594,10 @@
       "estado": "PAGADO",
       "orden": "fe3ee794-d0e0-4a62-9b63-ac871606914e"
     },
+    "679": {
+      "estado": "PENDIENTE",
+      "orden": "ae74c2b2-31a7-4699-9f06-a9cea9dbd343"
+    },
     "681": {
       "estado": "PENDIENTE",
       "orden": "77e8800d-12d4-4ca1-918e-0a0c9c4594ee"
@@ -697,6 +705,10 @@
     "801": {
       "estado": "PAGADO",
       "orden": "5995a66b-d088-4329-b340-25ba8659f864"
+    },
+    "805": {
+      "estado": "PENDIENTE",
+      "orden": "ae74c2b2-31a7-4699-9f06-a9cea9dbd343"
     },
     "806": {
       "estado": "PENDIENTE",
@@ -1548,6 +1560,23 @@
       "registrado": 1796169171,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1796169197,
+      "comprobanteHash": null
+    },
+    "ae74c2b2-31a7-4699-9f06-a9cea9dbd343": {
+      "numeros": [
+        330,
+        679,
+        805
+      ],
+      "seudonimo": "Lorena V.",
+      "ciudad": "Villanueva",
+      "metodo": "Efectivo",
+      "privado": "enc1:BKLPgh/8wyauZg+hHsWQYlmf8yv/7ytpsy+OKmBWs/0COLv/qrCCMEn4Gk+UKVybPtxtJ4xM97MThoJK5mRx+1rjn5oCdlU18gamw2srYwaSXHkZhGi17rF2sd/thuubXSteEe63Dn/MSyOENawOD/JS4oFT5QZyB1HiF4aUZxgSc4Cfl0Q1e3+nUIHLtsMPHcBtsV1TH8zWSCjfVrekrSnEu1MEUUGdz2eya0l8Pu4=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796176984,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
