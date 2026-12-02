@@ -70,6 +70,10 @@
       "estado": "PENDIENTE",
       "orden": "a02408ef-befb-4ca9-b986-83b60e8c9465"
     },
+    "64": {
+      "estado": "PENDIENTE",
+      "orden": "889ef455-c67f-4749-91a5-ea4e0c08264f"
+    },
     "68": {
       "estado": "PAGADO",
       "orden": "48dc4147-6595-4043-b8c1-8699ca1c88ba"
@@ -81,6 +85,10 @@
     "86": {
       "estado": "PAGADO",
       "orden": "e363cfac-64a1-40ab-9e2f-db9b47cb5ee5"
+    },
+    "92": {
+      "estado": "PENDIENTE",
+      "orden": "889ef455-c67f-4749-91a5-ea4e0c08264f"
     },
     "94": {
       "estado": "PENDIENTE",
@@ -366,6 +374,10 @@
       "estado": "PENDIENTE",
       "orden": "683d6071-c2cf-4d89-8cb2-f0dda12ee1f1"
     },
+    "409": {
+      "estado": "PENDIENTE",
+      "orden": "889ef455-c67f-4749-91a5-ea4e0c08264f"
+    },
     "412": {
       "estado": "PENDIENTE",
       "orden": "77e8800d-12d4-4ca1-918e-0a0c9c4594ee"
@@ -454,6 +466,10 @@
       "estado": "PAGADO",
       "orden": "e1c89b42-f921-4a1f-a9fe-e76c7360a981"
     },
+    "530": {
+      "estado": "PENDIENTE",
+      "orden": "889ef455-c67f-4749-91a5-ea4e0c08264f"
+    },
     "531": {
       "estado": "PAGADO",
       "orden": "e3d92397-3eca-4f35-b35e-6763b74b358d"
@@ -473,6 +489,10 @@
     "541": {
       "estado": "PENDIENTE",
       "orden": "e3cfebd4-9ae8-4a9e-82d3-67c2bdb2bb24"
+    },
+    "544": {
+      "estado": "PENDIENTE",
+      "orden": "889ef455-c67f-4749-91a5-ea4e0c08264f"
     },
     "545": {
       "estado": "PENDIENTE",
@@ -734,6 +754,10 @@
       "estado": "PAGADO",
       "orden": "71faaa2b-4f20-4be0-bd02-2bd9842b0a49"
     },
+    "817": {
+      "estado": "PENDIENTE",
+      "orden": "889ef455-c67f-4749-91a5-ea4e0c08264f"
+    },
     "826": {
       "estado": "PENDIENTE",
       "orden": "73f9e6c0-6da5-460a-acbc-9d91effd0adc"
@@ -789,6 +813,10 @@
     "920": {
       "estado": "PAGADO",
       "orden": "bb3207ad-f4ba-45eb-a5ca-0f55e930c2de"
+    },
+    "931": {
+      "estado": "PENDIENTE",
+      "orden": "889ef455-c67f-4749-91a5-ea4e0c08264f"
     },
     "933": {
       "estado": "PENDIENTE",
@@ -1611,6 +1639,27 @@
       "registrado": 1796177206,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1796177239,
+      "comprobanteHash": null
+    },
+    "889ef455-c67f-4749-91a5-ea4e0c08264f": {
+      "numeros": [
+        64,
+        92,
+        409,
+        530,
+        544,
+        817,
+        931
+      ],
+      "seudonimo": "Alex N.",
+      "ciudad": "Villanueva",
+      "metodo": "Efectivo",
+      "privado": "enc1:BJup/CF54aCgs6jUgiAvxdF9usuf8wyc6ZK/xTb2hs1gERRMkrnnYaoT0ZGj5CGJkCJ+QGtrUEvIF8dQrSEgFxRkGHXwg2LgDOJ5VkjxF8U7hN5PLm1SBvULm9e+xfaOjA3fwlKrrqbaJbA8PLPrmgzL6kO6jl5aEeYfrXUw4ev8nUEM4tRTXsFzLkKCp37Wcj6cqV4WYBnYP7MIAcwZm3e3FxjlsRIaQw==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796187358,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
