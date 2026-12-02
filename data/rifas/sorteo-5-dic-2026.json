@@ -138,6 +138,10 @@
       "estado": "PENDIENTE",
       "orden": "64c37b85-6e90-486a-82f5-f1357db3153f"
     },
+    "143": {
+      "estado": "PENDIENTE",
+      "orden": "52030f6e-479b-40f5-96f4-c8258f3de388"
+    },
     "151": {
       "estado": "PENDIENTE",
       "orden": "2739d832-d6a9-4ac9-8f03-5b9b4329ce25"
@@ -157,6 +161,10 @@
     "158": {
       "estado": "PAGADO",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
+    },
+    "159": {
+      "estado": "PENDIENTE",
+      "orden": "52030f6e-479b-40f5-96f4-c8258f3de388"
     },
     "162": {
       "estado": "PENDIENTE",
@@ -242,6 +250,10 @@
       "estado": "PENDIENTE",
       "orden": "0fa70c36-0767-4166-9c0a-3e250f2bd6b5"
     },
+    "250": {
+      "estado": "PENDIENTE",
+      "orden": "52030f6e-479b-40f5-96f4-c8258f3de388"
+    },
     "252": {
       "estado": "PENDIENTE",
       "orden": "62b32f59-dfd5-4144-8a98-c807487767d9"
@@ -253,6 +265,10 @@
     "258": {
       "estado": "PENDIENTE",
       "orden": "2739d832-d6a9-4ac9-8f03-5b9b4329ce25"
+    },
+    "260": {
+      "estado": "PENDIENTE",
+      "orden": "52030f6e-479b-40f5-96f4-c8258f3de388"
     },
     "267": {
       "estado": "PENDIENTE",
@@ -441,6 +457,10 @@
     "457": {
       "estado": "PENDIENTE",
       "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
+    },
+    "468": {
+      "estado": "PENDIENTE",
+      "orden": "52030f6e-479b-40f5-96f4-c8258f3de388"
     },
     "475": {
       "estado": "PAGADO",
@@ -650,6 +670,10 @@
       "estado": "PENDIENTE",
       "orden": "ae74c2b2-31a7-4699-9f06-a9cea9dbd343"
     },
+    "680": {
+      "estado": "PENDIENTE",
+      "orden": "52030f6e-479b-40f5-96f4-c8258f3de388"
+    },
     "681": {
       "estado": "PENDIENTE",
       "orden": "77e8800d-12d4-4ca1-918e-0a0c9c4594ee"
@@ -701,6 +725,10 @@
     "745": {
       "estado": "PAGADO",
       "orden": "bb3207ad-f4ba-45eb-a5ca-0f55e930c2de"
+    },
+    "746": {
+      "estado": "PENDIENTE",
+      "orden": "52030f6e-479b-40f5-96f4-c8258f3de388"
     },
     "751": {
       "estado": "PENDIENTE",
@@ -1709,6 +1737,27 @@
       "registrado": 1796223611,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1796223644,
+      "comprobanteHash": null
+    },
+    "52030f6e-479b-40f5-96f4-c8258f3de388": {
+      "numeros": [
+        143,
+        159,
+        250,
+        260,
+        468,
+        680,
+        746
+      ],
+      "seudonimo": "Victoria G.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BMerT7bu7R7WyYdJrD8sAp9OxjMjTG4pTbFhlHI8UZluRe2b2jXm5MDIeQEofTZUXUdsxUfZrwLijIGgezdRYgG+ffNIT79/BLbO5yUJGRD1NApRZMCCetqVjGJgw7UXWWfN3ki/goPhc+fwM0UHv6jUQq3x782W8YOtXUEMpW0fJzrE9oXHGz68oSuh/ikkqWMN6kQ3JaeNwvHkqD4alM9/08RdEV6ODKVasA4evk4=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796225316,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
