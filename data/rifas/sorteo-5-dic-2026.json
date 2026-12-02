@@ -46,6 +46,10 @@
       "estado": "PENDIENTE",
       "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
     },
+    "35": {
+      "estado": "PENDIENTE",
+      "orden": "e815f52d-d002-4569-855b-51ca01eff46c"
+    },
     "46": {
       "estado": "PENDIENTE",
       "orden": "73f9e6c0-6da5-460a-acbc-9d91effd0adc"
@@ -210,6 +214,10 @@
       "estado": "PENDIENTE",
       "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
     },
+    "227": {
+      "estado": "PENDIENTE",
+      "orden": "e815f52d-d002-4569-855b-51ca01eff46c"
+    },
     "230": {
       "estado": "PAGADO",
       "orden": "e3d92397-3eca-4f35-b35e-6763b74b358d"
@@ -305,6 +313,10 @@
     "330": {
       "estado": "PENDIENTE",
       "orden": "ae74c2b2-31a7-4699-9f06-a9cea9dbd343"
+    },
+    "331": {
+      "estado": "PENDIENTE",
+      "orden": "e815f52d-d002-4569-855b-51ca01eff46c"
     },
     "340": {
       "estado": "PENDIENTE",
@@ -538,6 +550,10 @@
       "estado": "PAGADO",
       "orden": "6c02768b-5836-4421-afbd-6187601c6565"
     },
+    "592": {
+      "estado": "PENDIENTE",
+      "orden": "e815f52d-d002-4569-855b-51ca01eff46c"
+    },
     "597": {
       "estado": "PAGADO",
       "orden": "be9cd7ad-59d9-4e6b-bc5c-d0ad1a02038b"
@@ -754,6 +770,10 @@
       "estado": "PAGADO",
       "orden": "71faaa2b-4f20-4be0-bd02-2bd9842b0a49"
     },
+    "813": {
+      "estado": "PENDIENTE",
+      "orden": "e815f52d-d002-4569-855b-51ca01eff46c"
+    },
     "817": {
       "estado": "PENDIENTE",
       "orden": "889ef455-c67f-4749-91a5-ea4e0c08264f"
@@ -769,6 +789,10 @@
     "830": {
       "estado": "PAGADO",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
+    },
+    "832": {
+      "estado": "PENDIENTE",
+      "orden": "e815f52d-d002-4569-855b-51ca01eff46c"
     },
     "834": {
       "estado": "PAGADO",
@@ -865,6 +889,10 @@
     "976": {
       "estado": "PAGADO",
       "orden": "917c60f9-b654-466f-b20b-29eb108a37df"
+    },
+    "980": {
+      "estado": "PENDIENTE",
+      "orden": "e815f52d-d002-4569-855b-51ca01eff46c"
     },
     "981": {
       "estado": "PENDIENTE",
@@ -1658,6 +1686,27 @@
       "estado": "PENDIENTE",
       "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "registrado": 1796187358,
+      "aprobadoPor": null,
+      "aprobado": null,
+      "comprobanteHash": null
+    },
+    "e815f52d-d002-4569-855b-51ca01eff46c": {
+      "numeros": [
+        35,
+        227,
+        331,
+        592,
+        813,
+        832,
+        980
+      ],
+      "seudonimo": "Bairon B.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BDLXGddtnBSm5I5POC3EA8rq8hp0DOUYWcRvERcrGGqGFgw2zjiNS+nOX9bTDvsuakxESONQSpOMeCSnxj8LB6VTnSb3PVFJFdwv1xh4Gtn1jXStgare72to+9LBaGk/UZ4TSB+CkEHSOULnL4NcIoVjhfMx/aI/eIbFoKf4aPjWCG3jnQWVDtmhnbAH8cyp6wFw9bpvyeOiW5bUtXyXgEuhiyVWAXeoTj+t24D2",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796223611,
       "aprobadoPor": null,
       "aprobado": null,
       "comprobanteHash": null
