@@ -402,6 +402,10 @@
       "estado": "PENDIENTE",
       "orden": "132670bb-0e94-4d18-8434-bfddcece4c81"
     },
+    "372": {
+      "estado": "PENDIENTE",
+      "orden": "1e9d0274-8dd7-4a5d-816c-a495d4530303"
+    },
     "383": {
       "estado": "PENDIENTE",
       "orden": "132670bb-0e94-4d18-8434-bfddcece4c81"
@@ -437,6 +441,10 @@
     "405": {
       "estado": "PENDIENTE",
       "orden": "683d6071-c2cf-4d89-8cb2-f0dda12ee1f1"
+    },
+    "406": {
+      "estado": "PENDIENTE",
+      "orden": "1e9d0274-8dd7-4a5d-816c-a495d4530303"
     },
     "409": {
       "estado": "PENDIENTE",
@@ -821,6 +829,10 @@
     "792": {
       "estado": "PENDIENTE",
       "orden": "132670bb-0e94-4d18-8434-bfddcece4c81"
+    },
+    "794": {
+      "estado": "PENDIENTE",
+      "orden": "1e9d0274-8dd7-4a5d-816c-a495d4530303"
     },
     "795": {
       "estado": "PENDIENTE",
@@ -1894,6 +1906,23 @@
       "registrado": 1796236377,
       "aprobadoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
       "aprobado": 1796236410,
+      "comprobanteHash": null
+    },
+    "1e9d0274-8dd7-4a5d-816c-a495d4530303": {
+      "numeros": [
+        372,
+        406,
+        794
+      ],
+      "seudonimo": "Yulimar M.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BNh95uXceIj0mJNa95g41KZ4ew6aiw2i9xnmTQ7/DTIeedTnwn2UA/afQxJlejWRpiS5pSEBS16j9d9t5XUZpk8De17pH7YLq3Lp0QKciKWslh7FXdNuNV7hjSzSLbeKMNTKXUUQ+aYxBIS49Rxn7pqFY/IOWfrA5XuyXr/2nwkaH8NmyWSnWkU7D52R//r3IjwN45XT6MqgrbSRADi8KY+vc0y+dzqRZ3bTWUX5",
+      "estado": "PENDIENTE",
+      "registradoPor": "0xf4f3b05812721e6b5d2161935de800022f99b80c",
+      "registrado": 1796238707,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
