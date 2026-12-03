@@ -550,6 +550,10 @@
       "estado": "PENDIENTE",
       "orden": "132670bb-0e94-4d18-8434-bfddcece4c81"
     },
+    "417": {
+      "estado": "PENDIENTE",
+      "orden": "f5bb3273-1b80-40b3-a39a-a92aaa8e7f14"
+    },
     "418": {
       "estado": "PENDIENTE",
       "orden": "ed941875-ca14-4ea3-b375-b280b2cc7640"
@@ -697,6 +701,10 @@
     "547": {
       "estado": "PAGADO",
       "orden": "7b66480a-fe98-48e8-9541-14c98d923515"
+    },
+    "549": {
+      "estado": "PENDIENTE",
+      "orden": "f5bb3273-1b80-40b3-a39a-a92aaa8e7f14"
     },
     "550": {
       "estado": "PAGADO",
@@ -1077,6 +1085,10 @@
     "840": {
       "estado": "PENDIENTE",
       "orden": "96bbe08b-9259-469b-8001-0311bfe71ca9"
+    },
+    "842": {
+      "estado": "PENDIENTE",
+      "orden": "f5bb3273-1b80-40b3-a39a-a92aaa8e7f14"
     },
     "844": {
       "estado": "PENDIENTE",
@@ -2751,6 +2763,23 @@
       "registrado": 1796332689,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796332730,
+      "comprobanteHash": null
+    },
+    "f5bb3273-1b80-40b3-a39a-a92aaa8e7f14": {
+      "numeros": [
+        417,
+        549,
+        842
+      ],
+      "seudonimo": "Juan R.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BFvo7V0ACpANXKiGEt+IX3AKKHZKMtZ8lr3u2NIu6IkBP3hEN7oFziSJEg1LMmZQ8oRSk0ljAXVksLr1AKWuyx1KdYFKTFrJc8+0Ul1TMXb8cSmR3bsL/WCmemzLF7XQDOzmIST3Ms9pzlOTDlouzk0EBV4XbibHTBn5BWzBqp8oelht0dZgzzZv1pNlTsj3PQIe8EoEiLKZCd429LhE95GtviosnuwPvkBnQmuI",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796332933,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
