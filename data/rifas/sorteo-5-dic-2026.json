@@ -218,6 +218,10 @@
       "estado": "PAGADO",
       "orden": "17a190ce-6e68-49a9-af12-3777cefa42d5"
     },
+    "180": {
+      "estado": "PENDIENTE",
+      "orden": "36bfa830-ca89-4dde-95c1-09c15d0da04e"
+    },
     "181": {
       "estado": "PENDIENTE",
       "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
@@ -521,6 +525,10 @@
     "433": {
       "estado": "PENDIENTE",
       "orden": "ed941875-ca14-4ea3-b375-b280b2cc7640"
+    },
+    "434": {
+      "estado": "PENDIENTE",
+      "orden": "36bfa830-ca89-4dde-95c1-09c15d0da04e"
     },
     "437": {
       "estado": "PENDIENTE",
@@ -845,6 +853,10 @@
     "736": {
       "estado": "PENDIENTE",
       "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
+    },
+    "737": {
+      "estado": "PENDIENTE",
+      "orden": "36bfa830-ca89-4dde-95c1-09c15d0da04e"
     },
     "742": {
       "estado": "PENDIENTE",
@@ -2489,6 +2501,23 @@
       "registrado": 1796268261,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796268290,
+      "comprobanteHash": null
+    },
+    "36bfa830-ca89-4dde-95c1-09c15d0da04e": {
+      "numeros": [
+        180,
+        434,
+        737
+      ],
+      "seudonimo": "Maira C.",
+      "ciudad": "Cabuyaro",
+      "metodo": "Efectivo",
+      "privado": "enc1:BLWRimbU4PpKK6bSetZLVCAn+4i5lWFAGlJ4H/wf9cRyQqjiBsxac8mTd6QMiPO+M2i5UetuAh3c5tsM9so3c1syGEzAJvyjehPUyd4OlAD6KVKWb/Kv0cjTh81wbKjfaFVhZPioDxEf65nhkNYKdEgUHzf6gIGLlHSf1CqbW8WBZMe7TXmsYRPbFWORshS5CkMRBvcAvkcwEKoB4+jLui2dLk5AFEhHK6d+3w==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796284871,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
