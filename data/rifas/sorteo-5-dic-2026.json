@@ -362,6 +362,10 @@
       "estado": "PAGADO",
       "orden": "7f66aec0-c5d1-4e44-8347-41fceeb30925"
     },
+    "294": {
+      "estado": "PENDIENTE",
+      "orden": "e7f56f32-8b96-400a-90fe-163629e7718a"
+    },
     "295": {
       "estado": "PENDIENTE",
       "orden": "73f9e6c0-6da5-460a-acbc-9d91effd0adc"
@@ -474,6 +478,10 @@
       "estado": "PENDIENTE",
       "orden": "132670bb-0e94-4d18-8434-bfddcece4c81"
     },
+    "386": {
+      "estado": "PENDIENTE",
+      "orden": "e7f56f32-8b96-400a-90fe-163629e7718a"
+    },
     "387": {
       "estado": "PENDIENTE",
       "orden": "683d6071-c2cf-4d89-8cb2-f0dda12ee1f1"
@@ -581,6 +589,10 @@
     "457": {
       "estado": "PENDIENTE",
       "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
+    },
+    "464": {
+      "estado": "PENDIENTE",
+      "orden": "e7f56f32-8b96-400a-90fe-163629e7718a"
     },
     "468": {
       "estado": "PAGADO",
@@ -1089,6 +1101,10 @@
     "920": {
       "estado": "PAGADO",
       "orden": "bb3207ad-f4ba-45eb-a5ca-0f55e930c2de"
+    },
+    "921": {
+      "estado": "PENDIENTE",
+      "orden": "e7f56f32-8b96-400a-90fe-163629e7718a"
     },
     "929": {
       "estado": "PAGADO",
@@ -2644,6 +2660,24 @@
       "registrado": 1796314270,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796314298,
+      "comprobanteHash": null
+    },
+    "e7f56f32-8b96-400a-90fe-163629e7718a": {
+      "numeros": [
+        294,
+        386,
+        464,
+        921
+      ],
+      "seudonimo": "Luis M.",
+      "ciudad": "Monterrey",
+      "metodo": "Transferencia",
+      "privado": "enc1:BPdHN5/rVKpuqobRhv+/XGEgMn9CQWBwxO1+pgeznrM3Z2K3EvQzl8gLxdsbYlNTQlImdSWDMl3xIVdI/UUp1qXwnII5YwN34H3X9OiLWxxNSFvzO3n+E0m3MlaTto0McwaYSHa+DBQoe2R4HZc1SdjW1jQCqqvzqX0dTdi5kKXASYx8yaVm3Fk0fg1zZz+NQqDQg8KRkzGllmOhc919h/a+BBoJsY0Gig/H",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796318031,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
