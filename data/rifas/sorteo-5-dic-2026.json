@@ -290,6 +290,10 @@
       "estado": "PENDIENTE",
       "orden": "62b32f59-dfd5-4144-8a98-c807487767d9"
     },
+    "253": {
+      "estado": "PENDIENTE",
+      "orden": "6ccffec1-753f-4b62-a846-ad36cb4fa14d"
+    },
     "255": {
       "estado": "PAGADO",
       "orden": "257590e6-106d-4953-9252-3196ac3404b1"
@@ -662,6 +666,10 @@
       "estado": "PENDIENTE",
       "orden": "64c37b85-6e90-486a-82f5-f1357db3153f"
     },
+    "590": {
+      "estado": "PENDIENTE",
+      "orden": "6ccffec1-753f-4b62-a846-ad36cb4fa14d"
+    },
     "591": {
       "estado": "PAGADO",
       "orden": "6c02768b-5836-4421-afbd-6187601c6565"
@@ -845,6 +853,10 @@
     "752": {
       "estado": "PAGADO",
       "orden": "207901b9-5f05-41d2-a2de-ffea90751615"
+    },
+    "755": {
+      "estado": "PENDIENTE",
+      "orden": "6ccffec1-753f-4b62-a846-ad36cb4fa14d"
     },
     "765": {
       "estado": "PAGADO",
@@ -2431,6 +2443,23 @@
       "registrado": 1796265473,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796265498,
+      "comprobanteHash": null
+    },
+    "6ccffec1-753f-4b62-a846-ad36cb4fa14d": {
+      "numeros": [
+        253,
+        590,
+        755
+      ],
+      "seudonimo": "Sergio O.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BLZO/22S5DeFrOimtLS0wd1z6Gm0F5OUviXMlzmzKDt0c/7qiGtrRJLuRweCps5AgF22UMpLeLn5LE+sfWITjTuUtprrgiuFXYtnEUE/zIM7vJ7PZEW5r8gyMvC4QeuaAoM82J9Qmcgwi7dYyA/fkoFcSSoo+Ajt5G+zITUJidrqDauMDQe58RPNkLPfZnN4w6G+rXwOWYTHxuwFQxYE5l+ChfDluZM0ZUJbYmLxq5OztA==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796265611,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
