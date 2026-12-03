@@ -82,6 +82,10 @@
       "estado": "PAGADO",
       "orden": "7f66aec0-c5d1-4e44-8347-41fceeb30925"
     },
+    "58": {
+      "estado": "PENDIENTE",
+      "orden": "9fb1dab1-42bc-4cf2-b324-0616924c2d40"
+    },
     "60": {
       "estado": "PENDIENTE",
       "orden": "a02408ef-befb-4ca9-b986-83b60e8c9465"
@@ -858,6 +862,10 @@
       "estado": "PENDIENTE",
       "orden": "77e8800d-12d4-4ca1-918e-0a0c9c4594ee"
     },
+    "685": {
+      "estado": "PENDIENTE",
+      "orden": "9fb1dab1-42bc-4cf2-b324-0616924c2d40"
+    },
     "686": {
       "estado": "PENDIENTE",
       "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
@@ -1161,6 +1169,10 @@
     "968": {
       "estado": "PENDIENTE",
       "orden": "132670bb-0e94-4d18-8434-bfddcece4c81"
+    },
+    "969": {
+      "estado": "PENDIENTE",
+      "orden": "9fb1dab1-42bc-4cf2-b324-0616924c2d40"
     },
     "970": {
       "estado": "PAGADO",
@@ -2678,6 +2690,23 @@
       "registrado": 1796318031,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796318064,
+      "comprobanteHash": null
+    },
+    "9fb1dab1-42bc-4cf2-b324-0616924c2d40": {
+      "numeros": [
+        58,
+        685,
+        969
+      ],
+      "seudonimo": "Lorena R.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BC1dEQ8SpjPYYcR3s5qJsJxiB0tlTvj8qJ2sgkYwIYGuULNYcS6SrQOCSiSwMP8JeqVE8s0zjHt2woJLsuRP4tFng6gVl1wRoUEoTUtFZY3lUgtXPLjMnF9hLewTpDoxOUv17CQzZwKzPsW+z03GCsWfvQ4xmkTNTA4dCx462KnREA9bb3RWMQywmePqQeFr2f6KxdQVjGELSHvWw38cy/J/i68rvs9IdiLV8NE=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796322518,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
