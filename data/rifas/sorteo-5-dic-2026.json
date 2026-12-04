@@ -134,6 +134,10 @@
       "estado": "PENDIENTE",
       "orden": "0ecda800-1d1f-4245-863b-d84c2d99b9d0"
     },
+    "81": {
+      "estado": "PENDIENTE",
+      "orden": "6c4a2168-c5b5-496d-b1f5-69db5f5cdc63"
+    },
     "84": {
       "estado": "PAGADO",
       "orden": "dd9734fe-cb4e-43ee-a53e-5b47efaded8f"
@@ -634,6 +638,10 @@
       "estado": "PAGADO",
       "orden": "a4139d53-f2f5-44cd-a9c0-7f408c47541f"
     },
+    "393": {
+      "estado": "PENDIENTE",
+      "orden": "6c4a2168-c5b5-496d-b1f5-69db5f5cdc63"
+    },
     "394": {
       "estado": "PAGADO",
       "orden": "6c02768b-5836-4421-afbd-6187601c6565"
@@ -813,6 +821,10 @@
     "484": {
       "estado": "PAGADO",
       "orden": "124a6662-8bc8-42b1-9a32-e7a54e3bc5c7"
+    },
+    "485": {
+      "estado": "PENDIENTE",
+      "orden": "6c4a2168-c5b5-496d-b1f5-69db5f5cdc63"
     },
     "491": {
       "estado": "PAGADO",
@@ -3559,6 +3571,23 @@
       "registrado": 1796414269,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796414296,
+      "comprobanteHash": null
+    },
+    "6c4a2168-c5b5-496d-b1f5-69db5f5cdc63": {
+      "numeros": [
+        81,
+        393,
+        485
+      ],
+      "seudonimo": "Argenis D.",
+      "ciudad": "Cabuyaro",
+      "metodo": "Transferencia",
+      "privado": "enc1:BITX80xwL5WDFnN6CTKZUiiqqnVj890obh03XcnZqvheN2URtQGMOmJ43SRTmDoJ0+nbuvAGKN90qlgqoGBRQ/ciBZu/MwWQOtpVpbAt/3N+GOQxkufxIziBpA9G9MeECA6l8uFIwufnjw1dPMsKUkJnrOzsQXxUIiBScvro0z6/Bi2pujhMfNLLSh9hFz4fcHeCqiSyT2qncXpJbF7wVI2aHIWCri5rfClIzQYP",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796424511,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
