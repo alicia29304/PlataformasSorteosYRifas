@@ -14,6 +14,10 @@
       "estado": "PENDIENTE",
       "orden": "e3cfebd4-9ae8-4a9e-82d3-67c2bdb2bb24"
     },
+    "4": {
+      "estado": "PENDIENTE",
+      "orden": "a99932b7-9edf-46fd-82ad-b927bb1ecafd"
+    },
     "8": {
       "estado": "PENDIENTE",
       "orden": "a02408ef-befb-4ca9-b986-83b60e8c9465"
@@ -226,6 +230,10 @@
       "estado": "PAGADO",
       "orden": "124a6662-8bc8-42b1-9a32-e7a54e3bc5c7"
     },
+    "161": {
+      "estado": "PENDIENTE",
+      "orden": "a99932b7-9edf-46fd-82ad-b927bb1ecafd"
+    },
     "162": {
       "estado": "PENDIENTE",
       "orden": "132670bb-0e94-4d18-8434-bfddcece4c81"
@@ -301,6 +309,10 @@
     "205": {
       "estado": "PAGADO",
       "orden": "4512a902-e968-4b31-947d-99f99a66e896"
+    },
+    "208": {
+      "estado": "PENDIENTE",
+      "orden": "a99932b7-9edf-46fd-82ad-b927bb1ecafd"
     },
     "212": {
       "estado": "PAGADO",
@@ -3224,6 +3236,23 @@
       "registrado": 1796394531,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796394634,
+      "comprobanteHash": null
+    },
+    "a99932b7-9edf-46fd-82ad-b927bb1ecafd": {
+      "numeros": [
+        4,
+        161,
+        208
+      ],
+      "seudonimo": "Alexander P.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BPtLxCoNx7cOpKLkoOpBB1mzxFfAQut2QwtacX7wndFbYwy9TrpZJqUZz2fmu2K2AXBd6zCRgUrtuUAmbycS5EgpYP19dTZ/QgGgJYA6T16LHKlrmEllD/RDILQ4Byfl58wrA9xdDlyo49NHckeb6HxzRP2jg+CT4Fc/XOxbnhPIWfxK30Y3/93kqtRa7sjTrBVx81NT/3nsLn1BYz3dfVNqy6AT/g70VuWjTK+JzA==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796394911,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
