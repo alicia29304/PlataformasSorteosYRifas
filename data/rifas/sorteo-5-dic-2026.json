@@ -542,6 +542,10 @@
       "estado": "PAGADO",
       "orden": "1e9d0274-8dd7-4a5d-816c-a495d4530303"
     },
+    "374": {
+      "estado": "PENDIENTE",
+      "orden": "339d6048-4dc2-4d35-b9d5-0e4993909042"
+    },
     "383": {
       "estado": "PENDIENTE",
       "orden": "132670bb-0e94-4d18-8434-bfddcece4c81"
@@ -1094,6 +1098,10 @@
       "estado": "PAGADO",
       "orden": "6ccffec1-753f-4b62-a846-ad36cb4fa14d"
     },
+    "759": {
+      "estado": "PENDIENTE",
+      "orden": "339d6048-4dc2-4d35-b9d5-0e4993909042"
+    },
     "765": {
       "estado": "PAGADO",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
@@ -1309,6 +1317,10 @@
     "933": {
       "estado": "PENDIENTE",
       "orden": "62b32f59-dfd5-4144-8a98-c807487767d9"
+    },
+    "936": {
+      "estado": "PENDIENTE",
+      "orden": "339d6048-4dc2-4d35-b9d5-0e4993909042"
     },
     "938": {
       "estado": "PENDIENTE",
@@ -3082,6 +3094,23 @@
       "registrado": 1796394101,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796394131,
+      "comprobanteHash": null
+    },
+    "339d6048-4dc2-4d35-b9d5-0e4993909042": {
+      "numeros": [
+        374,
+        759,
+        936
+      ],
+      "seudonimo": "Anaís V.",
+      "ciudad": "Villa",
+      "metodo": "Transferencia",
+      "privado": "enc1:BFt31RBfVdCX0ocjqweS/RhfbhH8v9HAk/OuggBBL03tC8hNfTOpySJMmTVUTlGHXNEM5/dt9mDr6hz5w9vFmF/IuAH++B1oabvOOIVviXLdBst6ksUsOmcS+/9g0g248wqwN1FhWf2HdkCmFiaZFXlyOl8TDTNSxfNdfR6GISD6J8HMdYOBc80Xt3KYZDHLPgi9E46D9FQcjQEjgsUFQSygR6lCzLEoZ1oJb3LLVQ==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796394214,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
