@@ -471,7 +471,7 @@
       "orden": "73f9e6c0-6da5-460a-acbc-9d91effd0adc"
     },
     "296": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "5a6bdd00-1b6d-4837-baee-c3d4bf8f0e46"
     },
     "297": {
@@ -1319,7 +1319,7 @@
       "orden": "207901b9-5f05-41d2-a2de-ffea90751615"
     },
     "804": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "5a6bdd00-1b6d-4837-baee-c3d4bf8f0e46"
     },
     "805": {
@@ -1539,7 +1539,7 @@
       "orden": "17a190ce-6e68-49a9-af12-3777cefa42d5"
     },
     "955": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "5a6bdd00-1b6d-4837-baee-c3d4bf8f0e46"
     },
     "956": {
@@ -3525,11 +3525,11 @@
       "ciudad": "Boyacá",
       "metodo": "Transferencia",
       "privado": "enc1:BBw5e4Y7zmCqNni9Y58DTVpVKOx/ccJLqqu/YNDU+qUMcHLn4aH5CCuY9ZgBt8BGRCf718RoTrsLC9xJDuR3DV3H6rue/fCHz5G5PiKbrvAVJgAQdOQA0t3lAykPB9eerKVqBkl4KAxfL5eOA7C9CvMl9RfiZt4PBjvLsl5aPAtN68rNoH+I90frggeZx48CITFDLeOCSS1SMy+YvevooA7oKsVKYuoUwYGJqsI=",
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796408184,
-      "aprobadoPor": null,
-      "aprobado": null,
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "aprobado": 1796408207,
       "comprobanteHash": null
     }
   }
