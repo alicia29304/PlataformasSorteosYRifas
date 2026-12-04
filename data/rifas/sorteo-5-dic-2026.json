@@ -494,6 +494,10 @@
       "estado": "PENDIENTE",
       "orden": "e3cfebd4-9ae8-4a9e-82d3-67c2bdb2bb24"
     },
+    "308": {
+      "estado": "PENDIENTE",
+      "orden": "d2be6552-b439-4986-bbe7-ae309aa80ae7"
+    },
     "310": {
       "estado": "PENDIENTE",
       "orden": "ed941875-ca14-4ea3-b375-b280b2cc7640"
@@ -1038,6 +1042,10 @@
       "estado": "PAGADO",
       "orden": "5185fc08-4a2e-4c0b-b242-28c9fbadb58f"
     },
+    "612": {
+      "estado": "PENDIENTE",
+      "orden": "d2be6552-b439-4986-bbe7-ae309aa80ae7"
+    },
     "615": {
       "estado": "PENDIENTE",
       "orden": "96bbe08b-9259-469b-8001-0311bfe71ca9"
@@ -1265,6 +1273,10 @@
     "759": {
       "estado": "PAGADO",
       "orden": "339d6048-4dc2-4d35-b9d5-0e4993909042"
+    },
+    "764": {
+      "estado": "PENDIENTE",
+      "orden": "d2be6552-b439-4986-bbe7-ae309aa80ae7"
     },
     "765": {
       "estado": "PAGADO",
@@ -3588,6 +3600,23 @@
       "registrado": 1796424511,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796424535,
+      "comprobanteHash": null
+    },
+    "d2be6552-b439-4986-bbe7-ae309aa80ae7": {
+      "numeros": [
+        308,
+        612,
+        764
+      ],
+      "seudonimo": "Marife M.",
+      "ciudad": "Cabuyaro",
+      "metodo": "Transferencia",
+      "privado": "enc1:BDxGLt3irCzC1ONRKkTmYjm1sbQDesuSwREmOyh375k0WY3g21z79XZqdK9dDdTfH8oTSrAQeaZjmWa7GnYz+YovmUE14yk3RCmbhzXvobxiexZNkRf3Ma721MSpoXgqh2QnnqrqwEMJuCfzSaPplUj18NYK1SxuAwkMTdzU04T11RbIlHCIZxE/uGCq/DNjZ9kp1RUkqpuoactW00Q4QO83lNaNBdrPF67ZNDge",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796424640,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
