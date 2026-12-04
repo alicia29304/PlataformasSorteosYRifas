@@ -382,6 +382,10 @@
       "estado": "PENDIENTE",
       "orden": "0ecda800-1d1f-4245-863b-d84c2d99b9d0"
     },
+    "301": {
+      "estado": "PENDIENTE",
+      "orden": "452b9b34-d39f-456a-8e5e-824bef134e0b"
+    },
     "302": {
       "estado": "PENDIENTE",
       "orden": "e3cfebd4-9ae8-4a9e-82d3-67c2bdb2bb24"
@@ -638,6 +642,10 @@
       "estado": "PAGADO",
       "orden": "be9cd7ad-59d9-4e6b-bc5c-d0ad1a02038b"
     },
+    "503": {
+      "estado": "PENDIENTE",
+      "orden": "452b9b34-d39f-456a-8e5e-824bef134e0b"
+    },
     "507": {
       "estado": "PENDIENTE",
       "orden": "fc7d80e5-0bc8-428a-80f8-937076d30a7a"
@@ -862,6 +870,10 @@
       "estado": "PAGADO",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
     },
+    "664": {
+      "estado": "PENDIENTE",
+      "orden": "452b9b34-d39f-456a-8e5e-824bef134e0b"
+    },
     "669": {
       "estado": "PAGADO",
       "orden": "71faaa2b-4f20-4be0-bd02-2bd9842b0a49"
@@ -1018,6 +1030,10 @@
       "estado": "PENDIENTE",
       "orden": "0fa70c36-0767-4166-9c0a-3e250f2bd6b5"
     },
+    "798": {
+      "estado": "PENDIENTE",
+      "orden": "452b9b34-d39f-456a-8e5e-824bef134e0b"
+    },
     "800": {
       "estado": "PENDIENTE",
       "orden": "77e8800d-12d4-4ca1-918e-0a0c9c4594ee"
@@ -1129,6 +1145,14 @@
     "888": {
       "estado": "PAGADO",
       "orden": "5185fc08-4a2e-4c0b-b242-28c9fbadb58f"
+    },
+    "889": {
+      "estado": "PENDIENTE",
+      "orden": "452b9b34-d39f-456a-8e5e-824bef134e0b"
+    },
+    "892": {
+      "estado": "PENDIENTE",
+      "orden": "452b9b34-d39f-456a-8e5e-824bef134e0b"
     },
     "894": {
       "estado": "PAGADO",
@@ -2780,6 +2804,26 @@
       "registrado": 1796332933,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796332965,
+      "comprobanteHash": null
+    },
+    "452b9b34-d39f-456a-8e5e-824bef134e0b": {
+      "numeros": [
+        301,
+        503,
+        664,
+        798,
+        889,
+        892
+      ],
+      "seudonimo": "Daniel R.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BBD0WZTdhEikWkv0shwDz5Vzxs2BgBDABY8DoiIn/HEACI/ItDEmaUs11pm1lS7DuazSPv+YL6AJ2IHfuTWqhafiUmQ1GUb6B8IE1J19klkChP8H1tg7YZ8exczaUbV0dg703xPeIRGqsI4P2DMTi9aPIYPaeUSBhgs0qQfkP1ifNqnl3FQN31KEHe5nquaXrvXMsG3lUh3grGM58SzheKsvkfPeLpMoGm0=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796391525,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
