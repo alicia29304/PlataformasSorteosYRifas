@@ -602,6 +602,10 @@
       "estado": "PAGADO",
       "orden": "10d3447d-ef3e-4422-a3fd-0f4fa082d16a"
     },
+    "359": {
+      "estado": "PENDIENTE",
+      "orden": "d7d53993-d22a-49b9-85b2-24e2ad3d7819"
+    },
     "361": {
       "estado": "PAGADO",
       "orden": "76b59f9b-c8f3-460e-9c65-4469bd200680"
@@ -866,6 +870,10 @@
       "estado": "PAGADO",
       "orden": "be9cd7ad-59d9-4e6b-bc5c-d0ad1a02038b"
     },
+    "499": {
+      "estado": "PENDIENTE",
+      "orden": "d7d53993-d22a-49b9-85b2-24e2ad3d7819"
+    },
     "503": {
       "estado": "PAGADO",
       "orden": "452b9b34-d39f-456a-8e5e-824bef134e0b"
@@ -953,6 +961,10 @@
     "550": {
       "estado": "PAGADO",
       "orden": "a4de83ba-b733-4a3f-aae9-20d841b8f8a4"
+    },
+    "551": {
+      "estado": "PENDIENTE",
+      "orden": "d7d53993-d22a-49b9-85b2-24e2ad3d7819"
     },
     "555": {
       "estado": "PAGADO",
@@ -1206,6 +1218,10 @@
       "estado": "PAGADO",
       "orden": "5f7082f0-a4d1-443c-93d3-5f22c54ec5fa"
     },
+    "698": {
+      "estado": "PENDIENTE",
+      "orden": "d7d53993-d22a-49b9-85b2-24e2ad3d7819"
+    },
     "699": {
       "estado": "PAGADO",
       "orden": "a4de83ba-b733-4a3f-aae9-20d841b8f8a4"
@@ -1309,6 +1325,10 @@
     "768": {
       "estado": "PENDIENTE",
       "orden": "62b32f59-dfd5-4144-8a98-c807487767d9"
+    },
+    "771": {
+      "estado": "PENDIENTE",
+      "orden": "d7d53993-d22a-49b9-85b2-24e2ad3d7819"
     },
     "772": {
       "estado": "PAGADO",
@@ -1437,6 +1457,14 @@
     "834": {
       "estado": "PAGADO",
       "orden": "917c60f9-b654-466f-b20b-29eb108a37df"
+    },
+    "836": {
+      "estado": "PENDIENTE",
+      "orden": "d7d53993-d22a-49b9-85b2-24e2ad3d7819"
+    },
+    "837": {
+      "estado": "PENDIENTE",
+      "orden": "d7d53993-d22a-49b9-85b2-24e2ad3d7819"
     },
     "838": {
       "estado": "PAGADO",
@@ -3690,6 +3718,27 @@
       "registrado": 1796424964,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796425005,
+      "comprobanteHash": null
+    },
+    "d7d53993-d22a-49b9-85b2-24e2ad3d7819": {
+      "numeros": [
+        359,
+        499,
+        551,
+        698,
+        771,
+        836,
+        837
+      ],
+      "seudonimo": "Doctor G.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BGkMGpDhTtUpKuip2ks7RcTfWWLEGLekG1pqFQVv1McIReDrlwPtSQmogSJ6dRXCKb36Cf/6VKDrd9OysJrZ26Hc33f18ZJKiWHwoYr64xqIn/kU6WvNcM/75rr0CNBOXhrNSBkxgEbSKHtlpK1UyoDhTjJLoaEl0EafbN4vsHTBCTjV67jcqceWaLD/bID2yiGkiyJ/dmRxn66Jp0SJqwfsrAkRYvOPgk8DlvjtnA==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796427098,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
