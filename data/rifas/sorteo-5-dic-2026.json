@@ -678,6 +678,10 @@
       "estado": "PAGADO",
       "orden": "104b7d01-deb4-4072-a271-5cde4bed5306"
     },
+    "289": {
+      "estado": "PENDIENTE",
+      "orden": "72e01795-76d1-4055-b851-9a013ada951c"
+    },
     "292": {
       "estado": "PAGADO",
       "orden": "7f66aec0-c5d1-4e44-8347-41fceeb30925"
@@ -1990,6 +1994,10 @@
       "estado": "PAGADO",
       "orden": "342b0437-5a77-4020-8699-32799aff9c7a"
     },
+    "859": {
+      "estado": "PENDIENTE",
+      "orden": "72e01795-76d1-4055-b851-9a013ada951c"
+    },
     "860": {
       "estado": "PAGADO",
       "orden": "9122f8b1-70d8-4fa2-9003-47e81637ab04"
@@ -2277,6 +2285,10 @@
     "995": {
       "estado": "PAGADO",
       "orden": "3857e439-97d7-43e2-a877-434109bb2bcf"
+    },
+    "996": {
+      "estado": "PENDIENTE",
+      "orden": "72e01795-76d1-4055-b851-9a013ada951c"
     },
     "999": {
       "estado": "PAGADO",
@@ -4915,6 +4927,23 @@
       "registrado": 1796506847,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796506890,
+      "comprobanteHash": null
+    },
+    "72e01795-76d1-4055-b851-9a013ada951c": {
+      "numeros": [
+        289,
+        859,
+        996
+      ],
+      "seudonimo": "Harold G.",
+      "ciudad": "Cabuyaro",
+      "metodo": "Transferencia",
+      "privado": "enc1:BFyTNp6EO8Xb7pFnpgUdtW8sEU0n301WXOIEu0M5JZPHFZ0CR/JIC1PI3HR23h/qhhzPiejUTOm27Wvm8biDE+Zk/kXGu0t2OSdKhSQRFHWVD2hMBT3BQuYle3+fm5hLS71Fi6QetwnFeyB3g+G+0XvtSL8+rSVdcWfVSp/jP7KVBe6qrXjGMuq7Dl2hA0fk0DS/F8l4K+c07ox1tTjm01C6nqBDiO5OGXWOSi9ReQ==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796508596,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
