@@ -162,6 +162,10 @@
       "estado": "PENDIENTE",
       "orden": "889ef455-c67f-4749-91a5-ea4e0c08264f"
     },
+    "67": {
+      "estado": "PENDIENTE",
+      "orden": "cb9998cc-0685-4441-a6a4-bbde6b8016ca"
+    },
     "68": {
       "estado": "PAGADO",
       "orden": "48dc4147-6595-4043-b8c1-8699ca1c88ba"
@@ -1726,6 +1730,10 @@
       "estado": "PENDIENTE",
       "orden": "132670bb-0e94-4d18-8434-bfddcece4c81"
     },
+    "793": {
+      "estado": "PENDIENTE",
+      "orden": "cb9998cc-0685-4441-a6a4-bbde6b8016ca"
+    },
     "794": {
       "estado": "PAGADO",
       "orden": "1e9d0274-8dd7-4a5d-816c-a495d4530303"
@@ -1969,6 +1977,10 @@
     "895": {
       "estado": "PAGADO",
       "orden": "76b59f9b-c8f3-460e-9c65-4469bd200680"
+    },
+    "900": {
+      "estado": "PENDIENTE",
+      "orden": "cb9998cc-0685-4441-a6a4-bbde6b8016ca"
     },
     "901": {
       "estado": "PAGADO",
@@ -4677,6 +4689,23 @@
       "registrado": 1796503970,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796503997,
+      "comprobanteHash": null
+    },
+    "cb9998cc-0685-4441-a6a4-bbde6b8016ca": {
+      "numeros": [
+        67,
+        793,
+        900
+      ],
+      "seudonimo": "Sara Q.",
+      "ciudad": "Caburyaro",
+      "metodo": "Transferencia",
+      "privado": "enc1:BFOXp62Tu9PhHyt+1fyZ9nUwhxCyExey12LKq3sZNhxqOWgGuODIBBccTBhIKdIJiAGpuzflpt9Rob3pvNQe7INK84q0WQbKvNbam3alV2dAfHLyQu/KHchUqEFHKBNy9/cZCjf8RWQnjCRdWSHwKqUnlPzAZ74cnqT4EVA2zXCiPiNAigrhiE002ZGL8X8rpICnMWPuMYFwCRWVMjlwsrz/DafxLEGi7KbZEc4d",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796504231,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
