@@ -1242,6 +1242,10 @@
       "estado": "PAGADO",
       "orden": "2d14192d-f956-4966-b09c-9bd264073f75"
     },
+    "568": {
+      "estado": "PENDIENTE",
+      "orden": "1f1d8ecd-e3b8-4671-9ebf-dd4912b6b0e4"
+    },
     "571": {
       "estado": "PAGADO",
       "orden": "781d1111-4fe2-48a0-a126-15f48cecb3a5"
@@ -1466,6 +1470,10 @@
       "estado": "PAGADO",
       "orden": "452b9b34-d39f-456a-8e5e-824bef134e0b"
     },
+    "667": {
+      "estado": "PENDIENTE",
+      "orden": "1f1d8ecd-e3b8-4671-9ebf-dd4912b6b0e4"
+    },
     "668": {
       "estado": "PENDIENTE",
       "orden": "c66b7e69-5653-4b04-841e-7faaa76a2f67"
@@ -1489,6 +1497,10 @@
     "674": {
       "estado": "PAGADO",
       "orden": "984a6765-512f-45bc-8d21-27d810ecf690"
+    },
+    "677": {
+      "estado": "PENDIENTE",
+      "orden": "1f1d8ecd-e3b8-4671-9ebf-dd4912b6b0e4"
     },
     "678": {
       "estado": "PAGADO",
@@ -4735,6 +4747,23 @@
       "registrado": 1796504286,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796504308,
+      "comprobanteHash": null
+    },
+    "1f1d8ecd-e3b8-4671-9ebf-dd4912b6b0e4": {
+      "numeros": [
+        568,
+        667,
+        677
+      ],
+      "seudonimo": "Indira G.",
+      "ciudad": "Cabuyaro",
+      "metodo": "Transferencia",
+      "privado": "enc1:BB/1rrH+gemxlYP0wPwv4Rvsmwb7fU7obXMzeF/HgsN5HEXKD9nFPn2dl1/9MbQr44bHQqct8Xq2yQfA4n9kin8aTHikU/Ddf7pdv7tKUkFcGUr+nYirEMWJtSbjUbrGcrToIIM59TqJcUweUuQXg29/cspy0H8Nvdme7KnO9ipVZ4MsR0nn5FMQFIZCXlU5atOfOOLO3HCyN6LVJwUE0QKC+E2eV0dcWyCSoAHSnRg=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796506034,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
