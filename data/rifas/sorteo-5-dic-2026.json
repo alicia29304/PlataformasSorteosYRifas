@@ -187,7 +187,7 @@
       "orden": "7c6cd77c-ffd4-4701-b5be-2412adc86b36"
     },
     "73": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "414791c6-ce1b-4255-9ac8-ff788670f768"
     },
     "74": {
@@ -291,7 +291,7 @@
       "orden": "1ddece1c-9228-4473-bb3c-16d1eeaeb63b"
     },
     "124": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "414791c6-ce1b-4255-9ac8-ff788670f768"
     },
     "126": {
@@ -303,7 +303,7 @@
       "orden": "787b4117-0fae-4cef-a476-6fe7cd16b088"
     },
     "130": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "414791c6-ce1b-4255-9ac8-ff788670f768"
     },
     "131": {
@@ -547,7 +547,7 @@
       "orden": "e3d92397-3eca-4f35-b35e-6763b74b358d"
     },
     "233": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "414791c6-ce1b-4255-9ac8-ff788670f768"
     },
     "238": {
@@ -1107,7 +1107,7 @@
       "orden": "2bcb8935-7db2-4067-b018-79b652eb865b"
     },
     "473": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "414791c6-ce1b-4255-9ac8-ff788670f768"
     },
     "475": {
@@ -1807,7 +1807,7 @@
       "orden": "fc7d80e5-0bc8-428a-80f8-937076d30a7a"
     },
     "787": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "414791c6-ce1b-4255-9ac8-ff788670f768"
     },
     "788": {
@@ -4910,11 +4910,11 @@
       "ciudad": "Villanueva",
       "metodo": "Transferencia",
       "privado": "enc1:BIx38O5OOOiObwNx7VvIMWn5pYiGLO606JTw5+An2fVpLlri0N7MpUY+Ub5i8XrhIgieV1FmLAn1bCEkN3zprFlv2huY8/sxt1K6qlhq/jefKv8lCjwmc/UdodigedAuxXE6q/WBIKFbdqhX5eC4PhvmFLEasnp4Yhm95AbnhiOt9V5wLcDC+4sm2ATILQgqudUAdDU2zOdxAkrr83pAFMeZPvImXiwDIWc=",
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796506847,
-      "aprobadoPor": null,
-      "aprobado": null,
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "aprobado": 1796506890,
       "comprobanteHash": null
     }
   }
