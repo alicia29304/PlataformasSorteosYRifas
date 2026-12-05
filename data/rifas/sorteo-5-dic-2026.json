@@ -42,6 +42,10 @@
       "estado": "PENDIENTE",
       "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
     },
+    "15": {
+      "estado": "PENDIENTE",
+      "orden": "0ffb5269-19fc-4ebd-9c96-8de0cf68bc05"
+    },
     "17": {
       "estado": "PENDIENTE",
       "orden": "e3cfebd4-9ae8-4a9e-82d3-67c2bdb2bb24"
@@ -206,6 +210,10 @@
       "estado": "PAGADO",
       "orden": "0ecda800-1d1f-4245-863b-d84c2d99b9d0"
     },
+    "78": {
+      "estado": "PENDIENTE",
+      "orden": "0ffb5269-19fc-4ebd-9c96-8de0cf68bc05"
+    },
     "79": {
       "estado": "PAGADO",
       "orden": "2bcb8935-7db2-4067-b018-79b652eb865b"
@@ -237,6 +245,10 @@
     "91": {
       "estado": "PAGADO",
       "orden": "459cc2e7-696f-4528-8c9a-f574f2a623af"
+    },
+    "93": {
+      "estado": "PENDIENTE",
+      "orden": "0ffb5269-19fc-4ebd-9c96-8de0cf68bc05"
     },
     "94": {
       "estado": "PAGADO",
@@ -309,6 +321,10 @@
     "126": {
       "estado": "PAGADO",
       "orden": "ea903895-692e-4610-959e-5574237db334"
+    },
+    "127": {
+      "estado": "PENDIENTE",
+      "orden": "0ffb5269-19fc-4ebd-9c96-8de0cf68bc05"
     },
     "128": {
       "estado": "PAGADO",
@@ -894,6 +910,10 @@
       "estado": "PAGADO",
       "orden": "76b59f9b-c8f3-460e-9c65-4469bd200680"
     },
+    "362": {
+      "estado": "PENDIENTE",
+      "orden": "0ffb5269-19fc-4ebd-9c96-8de0cf68bc05"
+    },
     "363": {
       "estado": "PAGADO",
       "orden": "207901b9-5f05-41d2-a2de-ffea90751615"
@@ -1377,6 +1397,10 @@
     "555": {
       "estado": "PAGADO",
       "orden": "02636cbc-46e8-48a8-a052-35726ce0a4b5"
+    },
+    "556": {
+      "estado": "PENDIENTE",
+      "orden": "0ffb5269-19fc-4ebd-9c96-8de0cf68bc05"
     },
     "557": {
       "estado": "PENDIENTE",
@@ -1925,6 +1949,10 @@
     "784": {
       "estado": "PAGADO",
       "orden": "104b7d01-deb4-4072-a271-5cde4bed5306"
+    },
+    "785": {
+      "estado": "PENDIENTE",
+      "orden": "0ffb5269-19fc-4ebd-9c96-8de0cf68bc05"
     },
     "786": {
       "estado": "PENDIENTE",
@@ -5274,6 +5302,27 @@
       "registrado": 1796514537,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796514567,
+      "comprobanteHash": null
+    },
+    "0ffb5269-19fc-4ebd-9c96-8de0cf68bc05": {
+      "numeros": [
+        15,
+        78,
+        93,
+        127,
+        362,
+        556,
+        785
+      ],
+      "seudonimo": "Yaury B.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BCavTVAv6PB7zjb+FSVAMysMaP5Y8JjHg/PQzxsCqkjwIBXaU+TEl24PX4N0gNE8jYt1K/q7bmfaReN5c1BleEUwOahOy0XmOt0iqtJKx84kW2MVOa8A6hT09wjuoHky6VA4NUzQMAVpJhv7XtiRWhGcPQRNiKbEDtPB8s9cMepdwwx6d2AXBeZ2TQ/g6UsGoBBnPTuBWPwYpE1horeSBgx4j+Jj37p/N9s=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796514871,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
