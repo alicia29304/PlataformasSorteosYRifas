@@ -22,6 +22,10 @@
       "estado": "PAGADO",
       "orden": "a99932b7-9edf-46fd-82ad-b927bb1ecafd"
     },
+    "5": {
+      "estado": "PENDIENTE",
+      "orden": "d31be573-78ef-4a18-bcf2-1a4f522c279e"
+    },
     "8": {
       "estado": "PENDIENTE",
       "orden": "a02408ef-befb-4ca9-b986-83b60e8c9465"
@@ -741,6 +745,10 @@
     "297": {
       "estado": "PAGADO",
       "orden": "0ecda800-1d1f-4245-863b-d84c2d99b9d0"
+    },
+    "298": {
+      "estado": "PENDIENTE",
+      "orden": "d31be573-78ef-4a18-bcf2-1a4f522c279e"
     },
     "299": {
       "estado": "PAGADO",
@@ -1762,6 +1770,10 @@
       "estado": "PAGADO",
       "orden": "9c98ad84-d160-45c2-aa00-a23d1b681744"
     },
+    "714": {
+      "estado": "PENDIENTE",
+      "orden": "d31be573-78ef-4a18-bcf2-1a4f522c279e"
+    },
     "715": {
       "estado": "PENDIENTE",
       "orden": "73f9e6c0-6da5-460a-acbc-9d91effd0adc"
@@ -1985,6 +1997,10 @@
     "806": {
       "estado": "PAGADO",
       "orden": "4ec8058a-0cc0-473c-b3a1-76a728bae377"
+    },
+    "807": {
+      "estado": "PENDIENTE",
+      "orden": "d31be573-78ef-4a18-bcf2-1a4f522c279e"
     },
     "808": {
       "estado": "PAGADO",
@@ -5207,6 +5223,24 @@
       "registrado": 1796512989,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796513015,
+      "comprobanteHash": null
+    },
+    "d31be573-78ef-4a18-bcf2-1a4f522c279e": {
+      "numeros": [
+        5,
+        298,
+        714,
+        807
+      ],
+      "seudonimo": "Johan G.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BNGwKMBdOEVjVrPaQa/bRyjVrUqgR/nqZWFbLi1AlppKF72/bYEItfji0o2H8etv8XzlwIcrhZPSzkWWGTC7wu8XJ1QXEIfsciyLPCR6aSTPsFJmsr3KxGVn1pQXIDVCu7WQzwX6z4UvO+6W+sFMok1cJNKRjMLgsduNUapsnZtGEudqWsbITSe8rbO5KDQUlOs8Vt3zzztSMuJXBCWhlIf+AXXZ7sWsfWuz",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796513989,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
