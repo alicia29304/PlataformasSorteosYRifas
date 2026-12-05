@@ -578,6 +578,10 @@
       "estado": "PAGADO",
       "orden": "e3d92397-3eca-4f35-b35e-6763b74b358d"
     },
+    "231": {
+      "estado": "PENDIENTE",
+      "orden": "6b72af0d-cd8b-4740-8a9e-2fd3cf579e97"
+    },
     "233": {
       "estado": "PAGADO",
       "orden": "414791c6-ce1b-4255-9ac8-ff788670f768"
@@ -893,6 +897,10 @@
     "363": {
       "estado": "PAGADO",
       "orden": "207901b9-5f05-41d2-a2de-ffea90751615"
+    },
+    "365": {
+      "estado": "PENDIENTE",
+      "orden": "6b72af0d-cd8b-4740-8a9e-2fd3cf579e97"
     },
     "367": {
       "estado": "PAGADO",
@@ -2409,6 +2417,10 @@
     "991": {
       "estado": "PAGADO",
       "orden": "652fc6e2-3e20-4055-a08b-239a7c96f6ec"
+    },
+    "992": {
+      "estado": "PENDIENTE",
+      "orden": "6b72af0d-cd8b-4740-8a9e-2fd3cf579e97"
     },
     "994": {
       "estado": "PAGADO",
@@ -5245,6 +5257,23 @@
       "registrado": 1796514397,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796514424,
+      "comprobanteHash": null
+    },
+    "6b72af0d-cd8b-4740-8a9e-2fd3cf579e97": {
+      "numeros": [
+        231,
+        365,
+        992
+      ],
+      "seudonimo": "Urrego E.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BDascWs2GcS7Jgl7MZEVNn+NvVoB2uXdqnCy0lZfb/D5KNY3kE6e1lWWO0m5POd2zq8IE1sycICCS4BH0dTxwUbpEcnIdVKD3Q/dktqv6QFjRmvDBnQMBzyXi0vZptuhPhl9CTN/spdq665/IwwZxrzaYkSfFOuksR8qc+m8fhCoCFor0JX5ySXHGb5rJ0P9s8ZDb+k5XHUOCN4U+k76qmX5Bsd6nyTu6sOB6AkokA==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796514537,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
