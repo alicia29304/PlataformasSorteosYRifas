@@ -482,6 +482,10 @@
       "estado": "PAGADO",
       "orden": "2d14192d-f956-4966-b09c-9bd264073f75"
     },
+    "287": {
+      "estado": "PENDIENTE",
+      "orden": "984a6765-512f-45bc-8d21-27d810ecf690"
+    },
     "292": {
       "estado": "PAGADO",
       "orden": "7f66aec0-c5d1-4e44-8347-41fceeb30925"
@@ -910,6 +914,10 @@
       "estado": "PENDIENTE",
       "orden": "fc7d80e5-0bc8-428a-80f8-937076d30a7a"
     },
+    "519": {
+      "estado": "PENDIENTE",
+      "orden": "984a6765-512f-45bc-8d21-27d810ecf690"
+    },
     "524": {
       "estado": "PAGADO",
       "orden": "09963e93-91bc-46e9-b596-0b0ea33488f2"
@@ -1189,6 +1197,10 @@
     "673": {
       "estado": "PAGADO",
       "orden": "a4139d53-f2f5-44cd-a9c0-7f408c47541f"
+    },
+    "674": {
+      "estado": "PENDIENTE",
+      "orden": "984a6765-512f-45bc-8d21-27d810ecf690"
     },
     "678": {
       "estado": "PAGADO",
@@ -3768,6 +3780,23 @@
       "registrado": 1796433050,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796433083,
+      "comprobanteHash": null
+    },
+    "984a6765-512f-45bc-8d21-27d810ecf690": {
+      "numeros": [
+        287,
+        519,
+        674
+      ],
+      "seudonimo": "Sofía O.",
+      "ciudad": "Monterrey",
+      "metodo": "Transferencia",
+      "privado": "enc1:BKcYf/OsZjxsBz8013xO3lYTbiGQudcURrGW4xqbQD81dH86CGM/LKl6IOYwKYdXJq2ZpUVQr3TXm5rq0phF2lPwGwaJivO9cUyySQRNFZ3Ut0K4Lbhr3HYH6HsMNQk/jx+IZw8j1ZaUnp3JPxZEQI/5S/xiO/lqij4/PHUakUfvxTpO21kBRJRhTulrha1wL2AfEjDHDaJX6asynGePqixlYdjz1Jffr4O75Q==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796433300,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
