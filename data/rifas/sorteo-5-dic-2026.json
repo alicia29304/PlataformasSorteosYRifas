@@ -114,6 +114,10 @@
       "estado": "PAGADO",
       "orden": "7f66aec0-c5d1-4e44-8347-41fceeb30925"
     },
+    "57": {
+      "estado": "PENDIENTE",
+      "orden": "9c98ad84-d160-45c2-aa00-a23d1b681744"
+    },
     "58": {
       "estado": "PAGADO",
       "orden": "9fb1dab1-42bc-4cf2-b324-0616924c2d40"
@@ -1070,6 +1074,10 @@
       "estado": "PENDIENTE",
       "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
     },
+    "559": {
+      "estado": "PENDIENTE",
+      "orden": "9c98ad84-d160-45c2-aa00-a23d1b681744"
+    },
     "560": {
       "estado": "PAGADO",
       "orden": "30bdc6a1-fe71-4e3b-ac14-b65b98007edf"
@@ -1369,6 +1377,10 @@
     "712": {
       "estado": "PENDIENTE",
       "orden": "96bbe08b-9259-469b-8001-0311bfe71ca9"
+    },
+    "713": {
+      "estado": "PENDIENTE",
+      "orden": "9c98ad84-d160-45c2-aa00-a23d1b681744"
     },
     "715": {
       "estado": "PENDIENTE",
@@ -4098,6 +4110,23 @@
       "registrado": 1796478117,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796478146,
+      "comprobanteHash": null
+    },
+    "9c98ad84-d160-45c2-aa00-a23d1b681744": {
+      "numeros": [
+        57,
+        559,
+        713
+      ],
+      "seudonimo": "Aida M.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BI1uSnqO2BVvanMa/BC8b/1uun2P6L2UcBGzJqwdGoDsaHFdT9EeRKxL4jbnJ3f9JVkOxenZk0g2B52AtdYswlbELBRvFhECTI5BUZLjlj9kyQeHXhyJjDEpa+IbXD2q6bNyKs8iVBq7pSSAgPThiY1Bwwv4ez0LJgkktmMv2zee2VqBhN7OtQolWzXX447zIaCUOIJ5H0hjDWVvXW39nOAOEP+7mPNJ4A==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796481219,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
