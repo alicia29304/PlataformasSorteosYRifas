@@ -74,6 +74,10 @@
       "estado": "PENDIENTE",
       "orden": "ad26d0df-9b2f-4320-bb6b-452213de70f1"
     },
+    "33": {
+      "estado": "PENDIENTE",
+      "orden": "a89dbe82-cf7f-429f-b204-f7d604627c44"
+    },
     "35": {
       "estado": "PAGADO",
       "orden": "e815f52d-d002-4569-855b-51ca01eff46c"
@@ -137,6 +141,10 @@
     "60": {
       "estado": "PENDIENTE",
       "orden": "a02408ef-befb-4ca9-b986-83b60e8c9465"
+    },
+    "61": {
+      "estado": "PENDIENTE",
+      "orden": "a89dbe82-cf7f-429f-b204-f7d604627c44"
     },
     "62": {
       "estado": "PAGADO",
@@ -1413,6 +1421,10 @@
     "661": {
       "estado": "PAGADO",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
+    },
+    "662": {
+      "estado": "PENDIENTE",
+      "orden": "a89dbe82-cf7f-429f-b204-f7d604627c44"
     },
     "664": {
       "estado": "PAGADO",
@@ -4561,6 +4573,23 @@
       "registrado": 1796501013,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796501044,
+      "comprobanteHash": null
+    },
+    "a89dbe82-cf7f-429f-b204-f7d604627c44": {
+      "numeros": [
+        33,
+        61,
+        662
+      ],
+      "seudonimo": "Ninfa G.",
+      "ciudad": null,
+      "metodo": "Transferencia",
+      "privado": "enc1:BMgW4vy2SZYT098cAWDZs6DlnH3bumHGsxQqV6VU1kEIXC7uaUYUVb3cei5YANofyCuuCAocgzkSTcjZ7KO4IopQs8oZ35Hcfjux7stPzTmrBhi3tJnzodB7Q0+WXNMP02Iy1FH97JgSd53YvhwjnkIy47UMaQ/kjtlhKmph32IZ2eAs6jThI6raIatqEPnKei8mRLKS8KKEk46UotTgWMi9q1lqDRWPRjusQw==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796502463,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
