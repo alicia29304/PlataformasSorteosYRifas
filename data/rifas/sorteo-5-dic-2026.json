@@ -98,6 +98,10 @@
       "estado": "PAGADO",
       "orden": "7f66aec0-c5d1-4e44-8347-41fceeb30925"
     },
+    "51": {
+      "estado": "PENDIENTE",
+      "orden": "7c6cd77c-ffd4-4701-b5be-2412adc86b36"
+    },
     "52": {
       "estado": "PENDIENTE",
       "orden": "a02408ef-befb-4ca9-b986-83b60e8c9465"
@@ -153,6 +157,10 @@
     "71": {
       "estado": "PAGADO",
       "orden": "5f7082f0-a4d1-443c-93d3-5f22c54ec5fa"
+    },
+    "72": {
+      "estado": "PENDIENTE",
+      "orden": "7c6cd77c-ffd4-4701-b5be-2412adc86b36"
     },
     "74": {
       "estado": "PAGADO",
@@ -670,6 +678,10 @@
       "estado": "PAGADO",
       "orden": "e815f52d-d002-4569-855b-51ca01eff46c"
     },
+    "336": {
+      "estado": "PENDIENTE",
+      "orden": "7c6cd77c-ffd4-4701-b5be-2412adc86b36"
+    },
     "338": {
       "estado": "PAGADO",
       "orden": "3857e439-97d7-43e2-a877-434109bb2bcf"
@@ -937,6 +949,10 @@
     "459": {
       "estado": "PAGADO",
       "orden": "88a9ee93-73b8-4680-a7c2-26c92c63c145"
+    },
+    "461": {
+      "estado": "PENDIENTE",
+      "orden": "7c6cd77c-ffd4-4701-b5be-2412adc86b36"
     },
     "464": {
       "estado": "PAGADO",
@@ -1454,6 +1470,10 @@
       "estado": "PAGADO",
       "orden": "bb3207ad-f4ba-45eb-a5ca-0f55e930c2de"
     },
+    "719": {
+      "estado": "PENDIENTE",
+      "orden": "7c6cd77c-ffd4-4701-b5be-2412adc86b36"
+    },
     "723": {
       "estado": "PAGADO",
       "orden": "7f66aec0-c5d1-4e44-8347-41fceeb30925"
@@ -1521,6 +1541,10 @@
     "759": {
       "estado": "PAGADO",
       "orden": "339d6048-4dc2-4d35-b9d5-0e4993909042"
+    },
+    "761": {
+      "estado": "PENDIENTE",
+      "orden": "7c6cd77c-ffd4-4701-b5be-2412adc86b36"
     },
     "764": {
       "estado": "PAGADO",
@@ -1857,6 +1881,10 @@
     "933": {
       "estado": "PENDIENTE",
       "orden": "62b32f59-dfd5-4144-8a98-c807487767d9"
+    },
+    "934": {
+      "estado": "PENDIENTE",
+      "orden": "7c6cd77c-ffd4-4701-b5be-2412adc86b36"
     },
     "936": {
       "estado": "PAGADO",
@@ -4322,6 +4350,27 @@
       "registrado": 1796494393,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796494422,
+      "comprobanteHash": null
+    },
+    "7c6cd77c-ffd4-4701-b5be-2412adc86b36": {
+      "numeros": [
+        51,
+        72,
+        336,
+        461,
+        719,
+        761,
+        934
+      ],
+      "seudonimo": "Yeison T.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BHjD4uPDHTyUInRV5yMkdwob+Er4bg1fVXLarY9X7DQWSgYFDZ5OkWFleXRxDha3qBscg4G3hkgeLMYCxymya/5TGzzAiyeHlCUrh5daZLILosvsO8EdeJTWHrx1/dH1ud8pg4j+Va+xh7XILsvhZHxoYTGIXsmfB58vuayZuKJ1BpOtjyOz8sLQboO1IlTzrsHt1Tq8hvLrbTjOFBGSKJjpoWguEYBYhD2dNEa/",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796494762,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
