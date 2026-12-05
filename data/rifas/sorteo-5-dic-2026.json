@@ -586,6 +586,10 @@
       "estado": "PAGADO",
       "orden": "124a6662-8bc8-42b1-9a32-e7a54e3bc5c7"
     },
+    "316": {
+      "estado": "PENDIENTE",
+      "orden": "de531c46-477f-41ae-9623-cf2a08d945b9"
+    },
     "318": {
       "estado": "PENDIENTE",
       "orden": "e3cfebd4-9ae8-4a9e-82d3-67c2bdb2bb24"
@@ -1350,6 +1354,10 @@
       "estado": "PENDIENTE",
       "orden": "e3cfebd4-9ae8-4a9e-82d3-67c2bdb2bb24"
     },
+    "702": {
+      "estado": "PENDIENTE",
+      "orden": "de531c46-477f-41ae-9623-cf2a08d945b9"
+    },
     "708": {
       "estado": "PAGADO",
       "orden": "77e8800d-12d4-4ca1-918e-0a0c9c4594ee"
@@ -1597,6 +1605,10 @@
     "838": {
       "estado": "PAGADO",
       "orden": "30bdc6a1-fe71-4e3b-ac14-b65b98007edf"
+    },
+    "839": {
+      "estado": "PENDIENTE",
+      "orden": "de531c46-477f-41ae-9623-cf2a08d945b9"
     },
     "840": {
       "estado": "PENDIENTE",
@@ -4040,6 +4052,23 @@
       "registrado": 1796475658,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796475685,
+      "comprobanteHash": null
+    },
+    "de531c46-477f-41ae-9623-cf2a08d945b9": {
+      "numeros": [
+        316,
+        702,
+        839
+      ],
+      "seudonimo": "Jeferson T.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BIfQLookd7uP1WQ1a4amhnuSlvvN+xY7iJ+ftO6fGb63eN25Kfly3K67AtLR4yNUozZIOFne94ZCQ4JaMIYTSMAYIt27ysOAKFLVRzII1Sdm5TZF60RGwNle2DFYV/kaPZHV00Sb6g+kpsFOV2aGCSh9V6AAkUzwMFrzJe1H33RioH1N1+Bam7xwTlbm2u21KPe4ohuSxD0a7veEwC7dTAOcPWQS1f7+jm0tGY+B",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796475769,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
