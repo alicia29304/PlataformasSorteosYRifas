@@ -722,6 +722,10 @@
       "estado": "PAGADO",
       "orden": "ea903895-692e-4610-959e-5574237db334"
     },
+    "305": {
+      "estado": "PENDIENTE",
+      "orden": "81320e4e-7c22-4019-85dc-8c0726de750b"
+    },
     "308": {
       "estado": "PAGADO",
       "orden": "d2be6552-b439-4986-bbe7-ae309aa80ae7"
@@ -1145,6 +1149,10 @@
     "485": {
       "estado": "PAGADO",
       "orden": "6c4a2168-c5b5-496d-b1f5-69db5f5cdc63"
+    },
+    "488": {
+      "estado": "PENDIENTE",
+      "orden": "81320e4e-7c22-4019-85dc-8c0726de750b"
     },
     "491": {
       "estado": "PAGADO",
@@ -1753,6 +1761,10 @@
     "761": {
       "estado": "PAGADO",
       "orden": "7c6cd77c-ffd4-4701-b5be-2412adc86b36"
+    },
+    "762": {
+      "estado": "PENDIENTE",
+      "orden": "81320e4e-7c22-4019-85dc-8c0726de750b"
     },
     "764": {
       "estado": "PAGADO",
@@ -4942,6 +4954,23 @@
       "estado": "PENDIENTE",
       "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796508596,
+      "aprobadoPor": null,
+      "aprobado": null,
+      "comprobanteHash": null
+    },
+    "81320e4e-7c22-4019-85dc-8c0726de750b": {
+      "numeros": [
+        305,
+        488,
+        762
+      ],
+      "seudonimo": "Mauricio R.",
+      "ciudad": "Cabuyaro",
+      "metodo": "Transferencia",
+      "privado": "enc1:BAvp7uBym2mNv+iLebv4dM/tbQG8vIA2Ff3O9MMNxx7zHwLuX9yuVaZmHeUySWc7R6qkPmPrTYQ8XkT9hmcqrk0Bf6SIJypPXS3GTqeqXARIEwddiL9/XkbubM1wyKjPg6sgwHkO6Q39NdokpMHtEyP9htMbb0cnn12NHAdcEJL+fzr6N1lqAFSKEGodfi5Vr0KDzW5qU8ljZpzdwD6acQFCM+f/R0xeoZ5sERavg7O7QJ9r",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796508636,
       "aprobadoPor": null,
       "aprobado": null,
       "comprobanteHash": null
