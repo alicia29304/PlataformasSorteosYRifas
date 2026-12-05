@@ -402,6 +402,10 @@
       "estado": "PAGADO",
       "orden": "1af2e5e2-52a5-40e6-af84-c9acdb4758b9"
     },
+    "211": {
+      "estado": "PENDIENTE",
+      "orden": "c4cbefb2-3715-4aea-9cb7-0245e05ea353"
+    },
     "212": {
       "estado": "PAGADO",
       "orden": "a4de83ba-b733-4a3f-aae9-20d841b8f8a4"
@@ -533,6 +537,10 @@
     "285": {
       "estado": "PAGADO",
       "orden": "2d14192d-f956-4966-b09c-9bd264073f75"
+    },
+    "286": {
+      "estado": "PENDIENTE",
+      "orden": "c4cbefb2-3715-4aea-9cb7-0245e05ea353"
     },
     "287": {
       "estado": "PAGADO",
@@ -1673,6 +1681,10 @@
     "869": {
       "estado": "PAGADO",
       "orden": "3857e439-97d7-43e2-a877-434109bb2bcf"
+    },
+    "871": {
+      "estado": "PENDIENTE",
+      "orden": "c4cbefb2-3715-4aea-9cb7-0245e05ea353"
     },
     "872": {
       "estado": "PAGADO",
@@ -4127,6 +4139,23 @@
       "registrado": 1796481219,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796481246,
+      "comprobanteHash": null
+    },
+    "c4cbefb2-3715-4aea-9cb7-0245e05ea353": {
+      "numeros": [
+        211,
+        286,
+        871
+      ],
+      "seudonimo": "Elimar A.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BGNV49w5KkXjBdODvpI79M9u59J+DHmFPsy1iuheO8z0V3R80WBHwJdwx/vTvj9K/Ar/oa2xnTFtO8aOtfndSt0lhHZVuiEJjkNKW3Fnl/AlPwOPd6NADH7yzOrmrUTiKtCxyAHFMIeF5IDylgJBwq61TvuAiPiAXncgd7s+Ub4LS7pnRr5bu90DGLhqtsIphjx9CVypO9gVPohRCiE+YV+XHh0wzZ2jdbad4cA=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796481327,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
