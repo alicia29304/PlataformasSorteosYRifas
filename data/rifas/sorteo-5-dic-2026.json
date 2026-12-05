@@ -430,6 +430,10 @@
       "estado": "PAGADO",
       "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
     },
+    "178": {
+      "estado": "PENDIENTE",
+      "orden": "170f3ab2-56ac-4d3d-8787-9b5c1bb637ea"
+    },
     "179": {
       "estado": "PAGADO",
       "orden": "17a190ce-6e68-49a9-af12-3777cefa42d5"
@@ -946,6 +950,10 @@
       "estado": "PAGADO",
       "orden": "96aca846-56cc-442c-a7aa-2c6702f519f3"
     },
+    "402": {
+      "estado": "PENDIENTE",
+      "orden": "170f3ab2-56ac-4d3d-8787-9b5c1bb637ea"
+    },
     "403": {
       "estado": "PAGADO",
       "orden": "0138a22a-86b9-4e44-8ea1-1bb98c26b6cf"
@@ -1177,6 +1185,10 @@
     "503": {
       "estado": "PAGADO",
       "orden": "452b9b34-d39f-456a-8e5e-824bef134e0b"
+    },
+    "505": {
+      "estado": "PENDIENTE",
+      "orden": "170f3ab2-56ac-4d3d-8787-9b5c1bb637ea"
     },
     "506": {
       "estado": "PAGADO",
@@ -5000,6 +5012,23 @@
       "estado": "PENDIENTE",
       "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796508685,
+      "aprobadoPor": null,
+      "aprobado": null,
+      "comprobanteHash": null
+    },
+    "170f3ab2-56ac-4d3d-8787-9b5c1bb637ea": {
+      "numeros": [
+        178,
+        402,
+        505
+      ],
+      "seudonimo": "José B.",
+      "ciudad": "Cabuyaro",
+      "metodo": "Transferencia",
+      "privado": "enc1:BNYQ7ZJhz5TxBbkhcI9pN+sQvIZxPjKiWXKIfOSxBc9YCxMQsrL3GBoEkVR3pE3N6leqD2LLdyN85AMEghQKa1xY6haAvpMbVVsnus7fb5s0aosNNnOJofNMtcPOLuFiu7Pm0cNh1TOkNMKP7QbQqXpNHkx5jiyRBKQVoECGtQ7LSanRlw+Xrxx/S4HtMrRKSnrH+upf0oUWhQlPRWTPixm9QaqxfbZ3Ygs5xbzqLA==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796508729,
       "aprobadoPor": null,
       "aprobado": null,
       "comprobanteHash": null
