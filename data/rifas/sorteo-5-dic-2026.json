@@ -1654,6 +1654,10 @@
       "estado": "PAGADO",
       "orden": "77e8800d-12d4-4ca1-918e-0a0c9c4594ee"
     },
+    "709": {
+      "estado": "PENDIENTE",
+      "orden": "b612c706-1b37-406a-9f35-a0de188c9a26"
+    },
     "710": {
       "estado": "PAGADO",
       "orden": "f0fc9244-b83f-43c9-8997-e75175b94bb7"
@@ -1918,6 +1922,10 @@
       "estado": "PAGADO",
       "orden": "7d1f3974-e098-4eef-930d-0a9e83804435"
     },
+    "824": {
+      "estado": "PENDIENTE",
+      "orden": "b612c706-1b37-406a-9f35-a0de188c9a26"
+    },
     "826": {
       "estado": "PENDIENTE",
       "orden": "73f9e6c0-6da5-460a-acbc-9d91effd0adc"
@@ -2109,6 +2117,10 @@
     "910": {
       "estado": "PENDIENTE",
       "orden": "fc7d80e5-0bc8-428a-80f8-937076d30a7a"
+    },
+    "911": {
+      "estado": "PENDIENTE",
+      "orden": "b612c706-1b37-406a-9f35-a0de188c9a26"
     },
     "914": {
       "estado": "PAGADO",
@@ -4971,6 +4983,23 @@
       "estado": "PENDIENTE",
       "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796508636,
+      "aprobadoPor": null,
+      "aprobado": null,
+      "comprobanteHash": null
+    },
+    "b612c706-1b37-406a-9f35-a0de188c9a26": {
+      "numeros": [
+        709,
+        824,
+        911
+      ],
+      "seudonimo": "Joselin T.",
+      "ciudad": "Cabuyaro",
+      "metodo": "Transferencia",
+      "privado": "enc1:BPqFfMWEwZFd+FfKiYFTljTbnb+0CmNlmLNcDlbQVi6jfOfIxCms5GVpHN/VNqeXe/DnsB+wxmEQsibLf2gs9jP7LhfvQTq6yjvF17yXZtnJNC3f23BcqLK3JOz2LH2SZNjhgsje9fCI6cjdikKBOhU2cu643mZe6/BZ6T+Wp8KM8eU7kAmWFauditIbKfny9bScvNK51Gn+elIdE4693rEyaApbi4xUNOr/4E9S",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796508685,
       "aprobadoPor": null,
       "aprobado": null,
       "comprobanteHash": null
