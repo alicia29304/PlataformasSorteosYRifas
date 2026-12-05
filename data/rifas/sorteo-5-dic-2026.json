@@ -187,7 +187,7 @@
       "orden": "889ef455-c67f-4749-91a5-ea4e0c08264f"
     },
     "94": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
     },
     "98": {
@@ -339,7 +339,7 @@
       "orden": "787b4117-0fae-4cef-a476-6fe7cd16b088"
     },
     "177": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
     },
     "179": {
@@ -451,7 +451,7 @@
       "orden": "17a190ce-6e68-49a9-af12-3777cefa42d5"
     },
     "244": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
     },
     "245": {
@@ -839,7 +839,7 @@
       "orden": "d3f28010-5811-42d2-99f3-6b3d4c2b223e"
     },
     "422": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
     },
     "423": {
@@ -891,7 +891,7 @@
       "orden": "0ce5f092-7f4b-40b2-b7a9-5f8831bf91b0"
     },
     "450": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
     },
     "451": {
@@ -1055,7 +1055,7 @@
       "orden": "d3f28010-5811-42d2-99f3-6b3d4c2b223e"
     },
     "538": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
     },
     "540": {
@@ -1835,7 +1835,7 @@
       "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
     },
     "947": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
     },
     "950": {
@@ -1943,7 +1943,7 @@
       "orden": "3857e439-97d7-43e2-a877-434109bb2bcf"
     },
     "999": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
     }
   },
@@ -2071,11 +2071,11 @@
       "ciudad": "Villanueva",
       "metodo": "Efectivo",
       "privado": "enc1:BAaeUsxEUoW/auVdq4uDeGeBA/mlAT17wK3viCIZ8xJJIx3x+jteLiU/cvpvRGkaAJm2td9ENAvJQxYvgwhMat2WOSgAISMGPiDNc/WdYfvpAH33yKestPVIO2qtqiuqj/TGf6+J2N08Drs0M5eK68V/UVNZP5EtbvR5f69sz467Jo2NGaSHv3ZHaOflRlFjxmh9Puh/B/pmJh4S6m4Yevecio0z4bHV4MEpvJ7Z25sMRA==",
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796073724,
-      "aprobadoPor": null,
-      "aprobado": null,
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "aprobado": 1796490077,
       "comprobanteHash": null,
       "transferencias": [
         {
