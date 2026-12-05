@@ -42,6 +42,10 @@
       "estado": "PENDIENTE",
       "orden": "e3cfebd4-9ae8-4a9e-82d3-67c2bdb2bb24"
     },
+    "20": {
+      "estado": "PENDIENTE",
+      "orden": "1af2e5e2-52a5-40e6-af84-c9acdb4758b9"
+    },
     "21": {
       "estado": "PAGADO",
       "orden": "0ce5f092-7f4b-40b2-b7a9-5f8831bf91b0"
@@ -369,6 +373,10 @@
     "208": {
       "estado": "PAGADO",
       "orden": "a99932b7-9edf-46fd-82ad-b927bb1ecafd"
+    },
+    "209": {
+      "estado": "PENDIENTE",
+      "orden": "1af2e5e2-52a5-40e6-af84-c9acdb4758b9"
     },
     "212": {
       "estado": "PAGADO",
@@ -701,6 +709,10 @@
     "391": {
       "estado": "PAGADO",
       "orden": "76b59f9b-c8f3-460e-9c65-4469bd200680"
+    },
+    "392": {
+      "estado": "PENDIENTE",
+      "orden": "1af2e5e2-52a5-40e6-af84-c9acdb4758b9"
     },
     "393": {
       "estado": "PAGADO",
@@ -3913,6 +3925,23 @@
       "registrado": 1796437513,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796437537,
+      "comprobanteHash": null
+    },
+    "1af2e5e2-52a5-40e6-af84-c9acdb4758b9": {
+      "numeros": [
+        20,
+        209,
+        392
+      ],
+      "seudonimo": "Maritza T.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BGinXGy/z4cAOZHGcGJ79UTHbEMIb9vuHVab7ytqEw/CTFUPVzK+1rzCKLdenR7Tmep6UJ95JDafxuuCijXC74ZjMG1d7Q+IAH08M1H1pBpE+Rhmi1yRveThrdlXxrvCrwURkDa50jkC0uD2DDP0buRvkEySBHHHoozQ0qVBEptXRHCYM0DVCn8AocQzakXBqc8ZIuYOo0NCG1VEeO7aZibTf90VXdSnyMhbPG7d",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796439325,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
