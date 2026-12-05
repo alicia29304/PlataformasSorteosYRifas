@@ -254,6 +254,10 @@
       "estado": "PAGADO",
       "orden": "77e8800d-12d4-4ca1-918e-0a0c9c4594ee"
     },
+    "157": {
+      "estado": "PENDIENTE",
+      "orden": "ed341814-71a3-4963-8134-9d94485daefa"
+    },
     "158": {
       "estado": "PAGADO",
       "orden": "c6e3346a-3087-48e1-87e8-c688785c1931"
@@ -730,6 +734,10 @@
       "estado": "PAGADO",
       "orden": "77e8800d-12d4-4ca1-918e-0a0c9c4594ee"
     },
+    "415": {
+      "estado": "PENDIENTE",
+      "orden": "ed341814-71a3-4963-8134-9d94485daefa"
+    },
     "416": {
       "estado": "PENDIENTE",
       "orden": "132670bb-0e94-4d18-8434-bfddcece4c81"
@@ -1157,6 +1165,10 @@
     "650": {
       "estado": "PAGADO",
       "orden": "6c02768b-5836-4421-afbd-6187601c6565"
+    },
+    "653": {
+      "estado": "PENDIENTE",
+      "orden": "ed341814-71a3-4963-8134-9d94485daefa"
     },
     "657": {
       "estado": "PAGADO",
@@ -3797,6 +3809,23 @@
       "registrado": 1796433300,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796433331,
+      "comprobanteHash": null
+    },
+    "ed341814-71a3-4963-8134-9d94485daefa": {
+      "numeros": [
+        157,
+        415,
+        653
+      ],
+      "seudonimo": "Guillermo T.",
+      "ciudad": "Villau",
+      "metodo": "Transferencia",
+      "privado": "enc1:BDaAPGsvqC/lW0dqvdAKz/cQ3vZNv/OwgaJEUykCkYfnDDbq99JWMidBX+zbYSPsfGj37vtbfzNEIaNuJOLhCjx5pN0F3OxMGZ5yZxcBHvfNJ1+PE2AIGOkUUXHh3T/CXgZkjiXyTJZWfYCh3bMLImb1F390mgPaZuSwsYgAYfqeD5wvYdn8IifH1FQ2rEzsDvxss8a+vLzHM5lWTPvMPP9nVwhAvR5IV3V9RX6+",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796435795,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
