@@ -222,6 +222,10 @@
       "estado": "PAGADO",
       "orden": "e8ba42de-d16b-4825-a9a2-dc980289d15c"
     },
+    "95": {
+      "estado": "PENDIENTE",
+      "orden": "b02c8ae0-776f-4d1d-9d6a-68471e9a1d9b"
+    },
     "98": {
       "estado": "PAGADO",
       "orden": "dd9734fe-cb4e-43ee-a53e-5b47efaded8f"
@@ -465,6 +469,10 @@
     "209": {
       "estado": "PAGADO",
       "orden": "1af2e5e2-52a5-40e6-af84-c9acdb4758b9"
+    },
+    "210": {
+      "estado": "PENDIENTE",
+      "orden": "b02c8ae0-776f-4d1d-9d6a-68471e9a1d9b"
     },
     "211": {
       "estado": "PAGADO",
@@ -1589,6 +1597,10 @@
     "742": {
       "estado": "PENDIENTE",
       "orden": "4ec8058a-0cc0-473c-b3a1-76a728bae377"
+    },
+    "744": {
+      "estado": "PENDIENTE",
+      "orden": "b02c8ae0-776f-4d1d-9d6a-68471e9a1d9b"
     },
     "745": {
       "estado": "PAGADO",
@@ -4619,6 +4631,23 @@
       "registrado": 1796502574,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796502622,
+      "comprobanteHash": null
+    },
+    "b02c8ae0-776f-4d1d-9d6a-68471e9a1d9b": {
+      "numeros": [
+        95,
+        210,
+        744
+      ],
+      "seudonimo": "Andres D.",
+      "ciudad": "Cabuyaro",
+      "metodo": "Transferencia",
+      "privado": "enc1:BBybcdeSzmgSzYWmDRR9P0tCSCrTMi2aXhMQwc54G3eeCRqALmepo4mFUqdfwucnqaW9tYCo4Eu/1xs3sqSCZi2SPR3gqnCKfuTFTVr9BR4TKIQ9x6s7PDJ7FQTwv7rEzKcNsneY7SUCOi13SU1Udr5Vevkc3Ek/uguCtphG8aMKr83cU7hxRRG+8N00k3v7GtXsIb83ewhik4tvAHZRmv19MS0y+n5ZsnEAUe8=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796503147,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
