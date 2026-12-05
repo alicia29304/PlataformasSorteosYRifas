@@ -1667,7 +1667,7 @@
       "orden": "77e8800d-12d4-4ca1-918e-0a0c9c4594ee"
     },
     "709": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "b612c706-1b37-406a-9f35-a0de188c9a26"
     },
     "710": {
@@ -1935,7 +1935,7 @@
       "orden": "7d1f3974-e098-4eef-930d-0a9e83804435"
     },
     "824": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "b612c706-1b37-406a-9f35-a0de188c9a26"
     },
     "826": {
@@ -2131,7 +2131,7 @@
       "orden": "fc7d80e5-0bc8-428a-80f8-937076d30a7a"
     },
     "911": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "b612c706-1b37-406a-9f35-a0de188c9a26"
     },
     "914": {
@@ -5009,11 +5009,11 @@
       "ciudad": "Cabuyaro",
       "metodo": "Transferencia",
       "privado": "enc1:BPqFfMWEwZFd+FfKiYFTljTbnb+0CmNlmLNcDlbQVi6jfOfIxCms5GVpHN/VNqeXe/DnsB+wxmEQsibLf2gs9jP7LhfvQTq6yjvF17yXZtnJNC3f23BcqLK3JOz2LH2SZNjhgsje9fCI6cjdikKBOhU2cu643mZe6/BZ6T+Wp8KM8eU7kAmWFauditIbKfny9bScvNK51Gn+elIdE4693rEyaApbi4xUNOr/4E9S",
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796508685,
-      "aprobadoPor": null,
-      "aprobado": null,
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "aprobado": 1796508803,
       "comprobanteHash": null
     },
     "170f3ab2-56ac-4d3d-8787-9b5c1bb637ea": {
