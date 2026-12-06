@@ -586,6 +586,10 @@
       "estado": "PENDIENTE",
       "orden": "0fa70c36-0767-4166-9c0a-3e250f2bd6b5"
     },
+    "215": {
+      "estado": "PENDIENTE",
+      "orden": "aaee4932-25d0-47b0-b75f-895494541a20"
+    },
     "217": {
       "estado": "PAGADO",
       "orden": "51a1d090-0997-4b36-886b-84d683a6e321"
@@ -838,6 +842,10 @@
       "estado": "PAGADO",
       "orden": "d2be6552-b439-4986-bbe7-ae309aa80ae7"
     },
+    "309": {
+      "estado": "PENDIENTE",
+      "orden": "aaee4932-25d0-47b0-b75f-895494541a20"
+    },
     "310": {
       "estado": "PENDIENTE",
       "orden": "ed941875-ca14-4ea3-b375-b280b2cc7640"
@@ -949,6 +957,10 @@
     "357": {
       "estado": "PAGADO",
       "orden": "10d3447d-ef3e-4422-a3fd-0f4fa082d16a"
+    },
+    "358": {
+      "estado": "PENDIENTE",
+      "orden": "aaee4932-25d0-47b0-b75f-895494541a20"
     },
     "359": {
       "estado": "PAGADO",
@@ -5560,6 +5572,23 @@
       "registrado": 1796517231,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796517256,
+      "comprobanteHash": null
+    },
+    "aaee4932-25d0-47b0-b75f-895494541a20": {
+      "numeros": [
+        215,
+        309,
+        358
+      ],
+      "seudonimo": "Marcela R.",
+      "ciudad": "Villa",
+      "metodo": "Transferencia",
+      "privado": "enc1:BLhtsjbBITUw97eiPGGTX6UhX9XFb6tH4iU7n4MoPAAbeLvTaZb4cBcWRT7j9SUJnztm06nGXr99G7q/PrVfJa7lwV25IK/Uj+XfvdpCKcM9A8OeBTZc5J9DkAcViyF8er+OkxEjk0pzP4+gblxEMmuSJuydSwoQat+1jc5u2+3dSi0FlzH3MH8HcNjlEAwzYxPk8tDiuW50O7H1PX/G039J3pby7DlYPB4Utu19Fio=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796517362,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
