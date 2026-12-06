@@ -270,6 +270,10 @@
       "estado": "PAGADO",
       "orden": "459cc2e7-696f-4528-8c9a-f574f2a623af"
     },
+    "92": {
+      "estado": "PENDIENTE",
+      "orden": "ff9d675b-bf79-464b-b67d-1691c13bb481"
+    },
     "93": {
       "estado": "PAGADO",
       "orden": "0ffb5269-19fc-4ebd-9c96-8de0cf68bc05"
@@ -2478,6 +2482,10 @@
       "estado": "PAGADO",
       "orden": "3e91498a-29f7-49a1-9335-c85ffe9194bb"
     },
+    "880": {
+      "estado": "PENDIENTE",
+      "orden": "ff9d675b-bf79-464b-b67d-1691c13bb481"
+    },
     "881": {
       "estado": "PAGADO",
       "orden": "781d1111-4fe2-48a0-a126-15f48cecb3a5"
@@ -2585,6 +2593,10 @@
     "930": {
       "estado": "PAGADO",
       "orden": "8cd36ca4-09a5-47d5-a67d-41b924171500"
+    },
+    "931": {
+      "estado": "PENDIENTE",
+      "orden": "ff9d675b-bf79-464b-b67d-1691c13bb481"
     },
     "932": {
       "estado": "PAGADO",
@@ -6035,6 +6047,23 @@
       "registrado": 1796524794,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796524822,
+      "comprobanteHash": null
+    },
+    "ff9d675b-bf79-464b-b67d-1691c13bb481": {
+      "numeros": [
+        92,
+        880,
+        931
+      ],
+      "seudonimo": "Ana G.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BLhLno4Sic3uv9iCouY0xF/Jh24tbdxiNNZJvQxemSUYUpoAzKbPYOQH1Kff18Nbv4MnU24mxfx4fILUdzF7qnnqvZuqQUWSZexDuSCYRkasNtNtaYA4VcySqGpYyjnx45SITFs9zBUHhODdHvx8Bz8s4MsYI2eVlR3pHsbZ5nBwW1deXL6cvZT2MZ9orKGhSI4s9lbLSObAhdL2fl9V40N7xoUK9nRdKOEz",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796525139,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
