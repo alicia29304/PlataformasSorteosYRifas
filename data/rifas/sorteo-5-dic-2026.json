@@ -7,7 +7,7 @@
   "max": 999,
   "finVentas": "2026-12-06T04:10:00.000Z",
   "fechaSorteo": "2026-12-06T04:30:00.000Z",
-  "estado": "ACTIVA",
+  "estado": "CERRADA",
   "creada": 1795927120,
   "numeros": {
     "1": {
