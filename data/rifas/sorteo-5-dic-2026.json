@@ -343,7 +343,7 @@
       "orden": "787b4117-0fae-4cef-a476-6fe7cd16b088"
     },
     "129": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "ffa0185b-dbd5-4bf2-831b-27aa89969601"
     },
     "130": {
@@ -1659,7 +1659,7 @@
       "orden": "05e075c1-fd78-41e3-a1d9-db4763a0b321"
     },
     "644": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "ffa0185b-dbd5-4bf2-831b-27aa89969601"
     },
     "646": {
@@ -2003,7 +2003,7 @@
       "orden": "781d1111-4fe2-48a0-a126-15f48cecb3a5"
     },
     "781": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "ffa0185b-dbd5-4bf2-831b-27aa89969601"
     },
     "783": {
@@ -5468,11 +5468,11 @@
       "ciudad": "Villanueva",
       "metodo": "Transferencia",
       "privado": "enc1:BKjqu5LDe53C2GxZFmEVomZ0KxVI5yRe9I1XN9bd2AySDXEXmoztLwtHtoU1WFM46rlGb3gsQXcGlUp76Ti/b/hmv44voPN6X5QYqzahlzq2Lk/FNV+BRCF5O6Tp8gOEjvyLt0j6elMlJ2aauaAKmGy22rQTmOdqMidFEaKHH1kPxUEptrZsYjRut9aLIUtGKfQ2/BTj4WlB877UIkh1bLvYl5tMaQXuK2vhTg==",
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796516835,
-      "aprobadoPor": null,
-      "aprobado": null,
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "aprobado": 1796516863,
       "comprobanteHash": null
     }
   }
