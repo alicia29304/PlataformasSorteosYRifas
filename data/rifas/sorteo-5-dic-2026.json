@@ -1119,7 +1119,7 @@
       "orden": "17a190ce-6e68-49a9-af12-3777cefa42d5"
     },
     "398": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "6e4df44b-d711-4ceb-8d9e-33962ff05b37"
     },
     "399": {
@@ -1427,7 +1427,7 @@
       "orden": "683d6071-c2cf-4d89-8cb2-f0dda12ee1f1"
     },
     "511": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "6e4df44b-d711-4ceb-8d9e-33962ff05b37"
     },
     "517": {
@@ -2267,7 +2267,7 @@
       "orden": "73f9e6c0-6da5-460a-acbc-9d91effd0adc"
     },
     "828": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "6e4df44b-d711-4ceb-8d9e-33962ff05b37"
     },
     "829": {
@@ -5884,11 +5884,11 @@
       "ciudad": "Villa",
       "metodo": "Transferencia",
       "privado": "enc1:BExNgTfnOHDoW29N6aHfaRPOwBW+m0Ig2GuKWpNm8+XAUXNyvGmo/Wbi/86NLpXbdQByR1viL3qf12KiCeUrjI0yTmPFKUv5EWs/qldTVGvgx2BMDbvVavZwmTbWCvW1KmTQir1iDdtZQ9FVV0ibutqVk/iaxUuH6E4ENH+sl3ztwSzkK9N+BU9aogytE6wKVdQAcIEwzCMu3J9iWZT7RJst1wO5AZIuFLf7t5k=",
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796523254,
-      "aprobadoPor": null,
-      "aprobado": null,
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "aprobado": 1796523363,
       "comprobanteHash": null
     }
   }
