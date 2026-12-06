@@ -246,6 +246,10 @@
       "estado": "PAGADO",
       "orden": "e363cfac-64a1-40ab-9e2f-db9b47cb5ee5"
     },
+    "87": {
+      "estado": "PENDIENTE",
+      "orden": "0f16d41f-df3b-41c2-8cf8-abf7a39399bf"
+    },
     "90": {
       "estado": "PAGADO",
       "orden": "5f7082f0-a4d1-443c-93d3-5f22c54ec5fa"
@@ -917,6 +921,10 @@
     "340": {
       "estado": "PAGADO",
       "orden": "96bbe08b-9259-469b-8001-0311bfe71ca9"
+    },
+    "342": {
+      "estado": "PENDIENTE",
+      "orden": "0f16d41f-df3b-41c2-8cf8-abf7a39399bf"
     },
     "343": {
       "estado": "PAGADO",
@@ -1725,6 +1733,10 @@
     "653": {
       "estado": "PAGADO",
       "orden": "ed341814-71a3-4963-8134-9d94485daefa"
+    },
+    "655": {
+      "estado": "PENDIENTE",
+      "orden": "0f16d41f-df3b-41c2-8cf8-abf7a39399bf"
     },
     "657": {
       "estado": "PAGADO",
@@ -5589,6 +5601,23 @@
       "registrado": 1796517362,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796517384,
+      "comprobanteHash": null
+    },
+    "0f16d41f-df3b-41c2-8cf8-abf7a39399bf": {
+      "numeros": [
+        87,
+        342,
+        655
+      ],
+      "seudonimo": "William R.",
+      "ciudad": "Monterrey",
+      "metodo": "Transferencia",
+      "privado": "enc1:BDT/VVPfKKUuDqQQSGyVqpp5d+RVTSrUQQivdBAxuNn4DxNGHhdNsWCKy6nC9obn3WB0Ri5fzhitnSjG3lcezXzF5dvhj4vj3CYz5yYxab9tyBpgQUUQugoDKG9DX8+LUuM+kcYJ66pc1fUOlNhsI0h330LLrlSqPE20rVy2y56/+XfvUPWFHUMzt3WQVilyCdR26ab6yaQTEAO1oh8pQA3ZjGPFweSyEd5rpw==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796518879,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
