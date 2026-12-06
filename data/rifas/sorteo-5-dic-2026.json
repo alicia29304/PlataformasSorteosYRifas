@@ -210,6 +210,10 @@
       "estado": "PAGADO",
       "orden": "0ecda800-1d1f-4245-863b-d84c2d99b9d0"
     },
+    "77": {
+      "estado": "PENDIENTE",
+      "orden": "05e075c1-fd78-41e3-a1d9-db4763a0b321"
+    },
     "78": {
       "estado": "PAGADO",
       "orden": "0ffb5269-19fc-4ebd-9c96-8de0cf68bc05"
@@ -613,6 +617,10 @@
     "233": {
       "estado": "PAGADO",
       "orden": "414791c6-ce1b-4255-9ac8-ff788670f768"
+    },
+    "237": {
+      "estado": "PENDIENTE",
+      "orden": "05e075c1-fd78-41e3-a1d9-db4763a0b321"
     },
     "238": {
       "estado": "PAGADO",
@@ -1637,6 +1645,10 @@
     "642": {
       "estado": "PAGADO",
       "orden": "02e48d17-dfef-4b77-88e2-68a084d460ea"
+    },
+    "643": {
+      "estado": "PENDIENTE",
+      "orden": "05e075c1-fd78-41e3-a1d9-db4763a0b321"
     },
     "646": {
       "estado": "PAGADO",
@@ -5386,6 +5398,23 @@
       "registrado": 1796515153,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796515176,
+      "comprobanteHash": null
+    },
+    "05e075c1-fd78-41e3-a1d9-db4763a0b321": {
+      "numeros": [
+        77,
+        237,
+        643
+      ],
+      "seudonimo": "Carlos P.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BKZj+yAMmwMcQicZQAKakCetzlnQ9QfYV9SKyc/GFsqyCfjB81g0jF5kLCUatdVjKa2Cya5AJ29K2kxfouTzP3maNvQlIz5D7YWSIWur2ooafjBy9H76gSqoYMQy/TyA0Heo/L3F4fCtRYQEtW4tGlmgofmBwJnhCLpI1XL7Wzemf7np6dBX0aDIe3MhltF/hC8QkBIA6va22b2ZHm61VZThfxPGfPaiVeIw973c",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796516634,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
