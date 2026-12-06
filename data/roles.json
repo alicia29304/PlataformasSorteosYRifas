@@ -55,7 +55,11 @@
         "sorteo-12-dic"
       ],
       "llave": {
-        "publica": "BNFu2kJfpkGOUosXI7+C9IPcvF0hChxhmVDR7kT6AVgHvWRkLlUVolh/FhVoKMJehFIQ8Mvfa99Cb3sbJsL9CFk="
+        "publica": "BNFu2kJfpkGOUosXI7+C9IPcvF0hChxhmVDR7kT6AVgHvWRkLlUVolh/FhVoKMJehFIQ8Mvfa99Cb3sbJsL9CFk=",
+        "entrega": {
+          "para": "BNFu2kJfpkGOUosXI7+C9IPcvF0hChxhmVDR7kT6AVgHvWRkLlUVolh/FhVoKMJehFIQ8Mvfa99Cb3sbJsL9CFk=",
+          "cifrado": "enc1:BHjwYJaMXAJfjNPFWlZP5j4I6hB+QvrOTxa6irkQZV1vh9QwYDm0aWyNIlUeJfx7tUqyhkNxYZ5CjdSMGgcGQGhvmT8OlJDlBk/D9vSCq2mzXnisUJ6/6OJz1710wCvfo/5gq7wthfcAO9+UnH657NEQxxJYtNDEB5wQZx/ipetqBJbO3jf8INJtIzeAkFGE4zDDawV6J4Rn7u+2EROPIb7qiONQZIMn4XFWWi3MyUbTp2QaFE602OicfCxe1yBqaupJzZETwbkqj8hW20YyEpoCBJOPn2Fqk/1YGpuO7Ju8NhcxEGO8OpHg6/lgqNMrnIhf3OnxlxlYUGpbJTR0s3QubYWjOQIMkrWcfmN3X0k+22gGGP4zUpRZsSzbyQYWjNGuSt28lgiEYGWOw5GJ8sRo"
+        }
       }
     },
     "0xc9052dd60ae8b20d3b4a1e40a94926c7abf78503": {
