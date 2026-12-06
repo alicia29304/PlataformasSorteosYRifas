@@ -394,6 +394,10 @@
       "estado": "PAGADO",
       "orden": "02e48d17-dfef-4b77-88e2-68a084d460ea"
     },
+    "147": {
+      "estado": "PENDIENTE",
+      "orden": "4427b61f-7395-41a2-bbc5-27d0df6128fa"
+    },
     "149": {
       "estado": "PAGADO",
       "orden": "30bdc6a1-fe71-4e3b-ac14-b65b98007edf"
@@ -681,6 +685,10 @@
     "246": {
       "estado": "PENDIENTE",
       "orden": "0fa70c36-0767-4166-9c0a-3e250f2bd6b5"
+    },
+    "247": {
+      "estado": "PENDIENTE",
+      "orden": "4427b61f-7395-41a2-bbc5-27d0df6128fa"
     },
     "249": {
       "estado": "PAGADO",
@@ -1389,6 +1397,10 @@
     "508": {
       "estado": "PENDIENTE",
       "orden": "c66b7e69-5653-4b04-841e-7faaa76a2f67"
+    },
+    "509": {
+      "estado": "PENDIENTE",
+      "orden": "4427b61f-7395-41a2-bbc5-27d0df6128fa"
     },
     "510": {
       "estado": "PENDIENTE",
@@ -5715,6 +5727,23 @@
       "registrado": 1796521241,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796521267,
+      "comprobanteHash": null
+    },
+    "4427b61f-7395-41a2-bbc5-27d0df6128fa": {
+      "numeros": [
+        147,
+        247,
+        509
+      ],
+      "seudonimo": "DERWIN R.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BA/dWWEcNpkkjut/jhvO+pvug01XiKcUDcMSpXJ3AzQmccPphmxVX/QxN9fvy+ZoBSxXzK8ORAJtG4ztK2wMBoX9dn/nPIkhNwrJi7MEWrycnXvmC0pFjSBcbEYZc1eaVjRP4Ll6mQtFRLDfWgixQ/rBZLNOOmrTdtc0xD8+YgrzNoZ2Fiw7N4TTdlylgBH46Lug73f3luKtHAyuhTuInrSJluXy5DvRFgKBDw==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796521986,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
