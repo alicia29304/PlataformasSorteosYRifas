@@ -946,6 +946,10 @@
       "estado": "PENDIENTE",
       "orden": "0fa70c36-0767-4166-9c0a-3e250f2bd6b5"
     },
+    "348": {
+      "estado": "PENDIENTE",
+      "orden": "c61b69b2-ca91-45a4-a9bd-5996ed495ed5"
+    },
     "349": {
       "estado": "PAGADO",
       "orden": "e1c89b42-f921-4a1f-a9fe-e76c7360a981"
@@ -1966,6 +1970,10 @@
       "estado": "PAGADO",
       "orden": "36bfa830-ca89-4dde-95c1-09c15d0da04e"
     },
+    "738": {
+      "estado": "PENDIENTE",
+      "orden": "c61b69b2-ca91-45a4-a9bd-5996ed495ed5"
+    },
     "742": {
       "estado": "PAGADO",
       "orden": "4ec8058a-0cc0-473c-b3a1-76a728bae377"
@@ -2393,6 +2401,10 @@
     "906": {
       "estado": "PAGADO",
       "orden": "3b4b76af-10d6-4688-b47e-a9cbc68ffd48"
+    },
+    "908": {
+      "estado": "PENDIENTE",
+      "orden": "c61b69b2-ca91-45a4-a9bd-5996ed495ed5"
     },
     "910": {
       "estado": "PENDIENTE",
@@ -5657,6 +5669,23 @@
       "registrado": 1796520559,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796520696,
+      "comprobanteHash": null
+    },
+    "c61b69b2-ca91-45a4-a9bd-5996ed495ed5": {
+      "numeros": [
+        348,
+        738,
+        908
+      ],
+      "seudonimo": "Maury L.",
+      "ciudad": "Monterrey",
+      "metodo": "Transferencia",
+      "privado": "enc1:BMuVbPa5ut6oYxCOM34tWlHtJgJRmnSfW/qP/xE+CaArUyLpCn68JEOdyjLHhoXnTCde9tjajZKINP5euSURXeFVVEJ2X/CLJkyi118vhLDFbvMVFs9xjeXQjjUMQn7W6Jk+q72XyzBm9heBTntr4o7dmLqxrmlp/gkZI8WCMWy3JI3oqAD81Wgc9xAbVHa6QlFCa95JsblE/c+WaI2I/lQMvsVln17AXrjCAdz5LII=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796520984,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
