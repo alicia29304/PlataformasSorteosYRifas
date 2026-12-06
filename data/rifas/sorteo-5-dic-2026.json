@@ -278,6 +278,10 @@
       "estado": "PENDIENTE",
       "orden": "48df60b5-227b-485f-b5b8-f479e3139820"
     },
+    "104": {
+      "estado": "PENDIENTE",
+      "orden": "5566646d-3b06-4ff6-944c-365bc10facc6"
+    },
     "106": {
       "estado": "PAGADO",
       "orden": "2d14192d-f956-4966-b09c-9bd264073f75"
@@ -1750,6 +1754,10 @@
       "estado": "PAGADO",
       "orden": "77e8800d-12d4-4ca1-918e-0a0c9c4594ee"
     },
+    "682": {
+      "estado": "PENDIENTE",
+      "orden": "5566646d-3b06-4ff6-944c-365bc10facc6"
+    },
     "685": {
       "estado": "PAGADO",
       "orden": "9fb1dab1-42bc-4cf2-b324-0616924c2d40"
@@ -1805,6 +1813,10 @@
     "703": {
       "estado": "PAGADO",
       "orden": "104b7d01-deb4-4072-a271-5cde4bed5306"
+    },
+    "706": {
+      "estado": "PENDIENTE",
+      "orden": "5566646d-3b06-4ff6-944c-365bc10facc6"
     },
     "708": {
       "estado": "PAGADO",
@@ -5415,6 +5427,23 @@
       "registrado": 1796516634,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796516666,
+      "comprobanteHash": null
+    },
+    "5566646d-3b06-4ff6-944c-365bc10facc6": {
+      "numeros": [
+        104,
+        682,
+        706
+      ],
+      "seudonimo": "Sebastián C.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BGMc4TlucGcID7sIhJmXEy0DdXnxoPaRRyjpgpmxFuA9K6T3QqxumPT0zOjawi4vr5XTNNvF1DxA1geg5TkLOYpdijJgkIRAgGM6jDfVynnZrz05GvkLBam1x6AfG/myMSdEOzlg51f8xfOtgqSTjGII2iL3/v3+z4rA9MynQ9+JFiF6N0nKfqOBkBKc/fFaNO8lc007M5a3IYF5SCP3eOnGEAe6HhydXdYgg0kCT3EOKYr5",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796516723,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
