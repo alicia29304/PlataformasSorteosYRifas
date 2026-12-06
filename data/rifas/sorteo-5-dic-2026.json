@@ -10,6 +10,10 @@
   "estado": "ACTIVA",
   "creada": 1795927120,
   "numeros": {
+    "1": {
+      "estado": "PENDIENTE",
+      "orden": "c7f834a1-a7c7-4643-bc4a-d1de0518b577"
+    },
     "2": {
       "estado": "PAGADO",
       "orden": "52a67b0e-cafe-4331-94e8-0b86b0025deb"
@@ -129,6 +133,10 @@
     "41": {
       "estado": "PAGADO",
       "orden": "7252ce36-11ca-4e66-ad8b-6d2eb918caca"
+    },
+    "44": {
+      "estado": "PENDIENTE",
+      "orden": "c7f834a1-a7c7-4643-bc4a-d1de0518b577"
     },
     "46": {
       "estado": "PAGADO",
@@ -849,6 +857,10 @@
     "289": {
       "estado": "PAGADO",
       "orden": "72e01795-76d1-4055-b851-9a013ada951c"
+    },
+    "290": {
+      "estado": "PENDIENTE",
+      "orden": "c7f834a1-a7c7-4643-bc4a-d1de0518b577"
     },
     "291": {
       "estado": "PAGADO",
@@ -2245,6 +2257,10 @@
     "790": {
       "estado": "PAGADO",
       "orden": "96bbe08b-9259-469b-8001-0311bfe71ca9"
+    },
+    "791": {
+      "estado": "PENDIENTE",
+      "orden": "c7f834a1-a7c7-4643-bc4a-d1de0518b577"
     },
     "792": {
       "estado": "PAGADO",
@@ -6064,6 +6080,24 @@
       "registrado": 1796525139,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796525163,
+      "comprobanteHash": null
+    },
+    "c7f834a1-a7c7-4643-bc4a-d1de0518b577": {
+      "numeros": [
+        1,
+        44,
+        290,
+        791
+      ],
+      "seudonimo": "Diana C.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BJ2QeDTss3QRAT88E+UI0MYRG1809hdmubYyEVmNNnwmdsZAAMj7lNQjAtVwnB25VyDl05lC0OD28MZg9RxivjNnGRBFyYwF62g/0e9kI29iGMygPHyZkjn3NOMNXJ6J/aZpdxooms8SAtEtNjNufnffM/0zXexoU22Svs/cEuxTKkRZsEBZnEFiE5mLO6lmFfgGTgo7j3B98Z3nkRNvPUV6mT7rD96LKeobxhg=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796526434,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
