@@ -30,6 +30,10 @@
       "estado": "PAGADO",
       "orden": "d31be573-78ef-4a18-bcf2-1a4f522c279e"
     },
+    "6": {
+      "estado": "PENDIENTE",
+      "orden": "f834d1c7-b62a-4406-8ff4-a7f0ca474f0d"
+    },
     "8": {
       "estado": "PAGADO",
       "orden": "a02408ef-befb-4ca9-b986-83b60e8c9465"
@@ -1630,6 +1634,10 @@
       "estado": "PENDIENTE",
       "orden": "e744492a-4e7f-4c35-9899-29d7feac9d3d"
     },
+    "558": {
+      "estado": "PENDIENTE",
+      "orden": "f834d1c7-b62a-4406-8ff4-a7f0ca474f0d"
+    },
     "559": {
       "estado": "PAGADO",
       "orden": "9c98ad84-d160-45c2-aa00-a23d1b681744"
@@ -2278,6 +2286,10 @@
       "estado": "PENDIENTE",
       "orden": "0fa70c36-0767-4166-9c0a-3e250f2bd6b5"
     },
+    "796": {
+      "estado": "PENDIENTE",
+      "orden": "f834d1c7-b62a-4406-8ff4-a7f0ca474f0d"
+    },
     "797": {
       "estado": "PAGADO",
       "orden": "629ed0ef-e30f-4209-966b-1bbd8a80f82b"
@@ -2734,6 +2746,10 @@
       "estado": "PAGADO",
       "orden": "207901b9-5f05-41d2-a2de-ffea90751615"
     },
+    "972": {
+      "estado": "PENDIENTE",
+      "orden": "f834d1c7-b62a-4406-8ff4-a7f0ca474f0d"
+    },
     "975": {
       "estado": "PAGADO",
       "orden": "ed941875-ca14-4ea3-b375-b280b2cc7640"
@@ -2789,6 +2805,10 @@
     "992": {
       "estado": "PAGADO",
       "orden": "6b72af0d-cd8b-4740-8a9e-2fd3cf579e97"
+    },
+    "993": {
+      "estado": "PENDIENTE",
+      "orden": "f834d1c7-b62a-4406-8ff4-a7f0ca474f0d"
     },
     "994": {
       "estado": "PAGADO",
@@ -6098,6 +6118,25 @@
       "registrado": 1796526434,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796526475,
+      "comprobanteHash": null
+    },
+    "f834d1c7-b62a-4406-8ff4-a7f0ca474f0d": {
+      "numeros": [
+        6,
+        558,
+        796,
+        972,
+        993
+      ],
+      "seudonimo": "Aida V.",
+      "ciudad": "Villau",
+      "metodo": "Transferencia",
+      "privado": "enc1:BL+8g3CoCEjR3ZhKLHNO5XSgKzq2Q52jZBPFHclD1LuGIgQZTESX0T21OJT/U0fw/MansM1KHcF1Mpof/TU0puXCe9cbEYHDIqgJqxaLWuWlALqYRTdK/fjaCYxTSz5itnFNvjNwusQgXYl4eOV/Vr6qc7/YGcf+YYLOhwqSGTaHWlsk4HZOpvI7DKLls3N06aYgPdryB0TgmMdl5/9H6WQzIqTbSmcwOmg=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796528737,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
