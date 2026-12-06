@@ -48,10 +48,11 @@
     "0x3746a5e09ff7314ac71858ba868e1919dfc468b5": {
       "nombre": "Shag",
       "rifas": [
-        "sorteo-5-dic-2026",
         "sorteo-14-nov-2026",
         "sorteo-21-nov-2026",
-        "sorteo-28-nov-2026"
+        "sorteo-28-nov-2026",
+        "sorteo-5-dic-2026",
+        "sorteo-12-dic"
       ],
       "llave": {
         "publica": "BOP7OIg0TLN6swtgR+GJV+4l4y1CgmvfNHTmdb12CKwqV5xdkAK+l3yUZLK+mXGgeHK+xkJH/ZeKClWwqew+6CA=",
