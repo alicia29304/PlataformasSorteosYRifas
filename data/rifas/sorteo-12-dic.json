@@ -26,6 +26,10 @@
       "estado": "PAGADO",
       "orden": "7939fe25-1087-47b2-92fa-6c96d8f8b8f8"
     },
+    "153": {
+      "estado": "PENDIENTE",
+      "orden": "298088b2-a9b1-4f99-94a7-a7d04dc4d561"
+    },
     "157": {
       "estado": "PENDIENTE",
       "orden": "aa983744-11f9-4979-88d3-458fd4bfef40"
@@ -45,6 +49,10 @@
     "207": {
       "estado": "PAGADO",
       "orden": "7939fe25-1087-47b2-92fa-6c96d8f8b8f8"
+    },
+    "229": {
+      "estado": "PENDIENTE",
+      "orden": "298088b2-a9b1-4f99-94a7-a7d04dc4d561"
     },
     "263": {
       "estado": "PAGADO",
@@ -69,6 +77,10 @@
     "338": {
       "estado": "PENDIENTE",
       "orden": "aa983744-11f9-4979-88d3-458fd4bfef40"
+    },
+    "354": {
+      "estado": "PENDIENTE",
+      "orden": "298088b2-a9b1-4f99-94a7-a7d04dc4d561"
     },
     "404": {
       "estado": "PAGADO",
@@ -157,6 +169,10 @@
     "915": {
       "estado": "PAGADO",
       "orden": "4c2c4dcc-af91-444f-84ce-b79548c687a1"
+    },
+    "930": {
+      "estado": "PENDIENTE",
+      "orden": "298088b2-a9b1-4f99-94a7-a7d04dc4d561"
     },
     "944": {
       "estado": "PAGADO",
@@ -405,6 +421,24 @@
       "registrado": 1796683384,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796683435,
+      "comprobanteHash": null
+    },
+    "298088b2-a9b1-4f99-94a7-a7d04dc4d561": {
+      "numeros": [
+        153,
+        229,
+        354,
+        930
+      ],
+      "seudonimo": "Leidy S.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BDqbvbGt9a6sSngz2GpfcEfF91YkpES5Jgezdwzow+BmKuNtRW7ImTyf/enOVUJLI1FqJwKydLG3UCD9LnYW4n8knTa83ZcZbESpqJLLzaSaD/vVsu4pS64B++iCn340b/KLvqIpjxwlpAhANs90m6jUn1egHGd4X+EBc7PPTuziK5HUJB8XtrUmJd2MBy3S9Hzm1Hfy/SD2RI4s9MnwzTkFTXugCppgfEc=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796684177,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
