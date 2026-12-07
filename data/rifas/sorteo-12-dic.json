@@ -10,9 +10,21 @@
   "estado": "ACTIVA",
   "creada": 1796566184,
   "numeros": {
+    "255": {
+      "estado": "PENDIENTE",
+      "orden": "a833032a-dd18-4202-a72c-f3972fb1feda"
+    },
     "263": {
       "estado": "PAGADO",
       "orden": "67a2716d-2fd1-4d8e-82ef-b669038e8b51"
+    },
+    "545": {
+      "estado": "PENDIENTE",
+      "orden": "a833032a-dd18-4202-a72c-f3972fb1feda"
+    },
+    "612": {
+      "estado": "PENDIENTE",
+      "orden": "a833032a-dd18-4202-a72c-f3972fb1feda"
     },
     "648": {
       "estado": "PAGADO",
@@ -44,6 +56,23 @@
       "registrado": 1796664129,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796664161,
+      "comprobanteHash": null
+    },
+    "a833032a-dd18-4202-a72c-f3972fb1feda": {
+      "numeros": [
+        255,
+        545,
+        612
+      ],
+      "seudonimo": "David R.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BEGnfF1MxFojPkkn1Lc/2zQ3iOPfZMTIH4ada6VTDBdmNS9QnvO5UdZJBnnENWa1x6XdZunHUdbz5I8Rm6JMCyY0KvdeOdaz55/dfJBl6tBE3Zw+2tnl8bxYdi5VFGgSUuw80xm3sZ1M0dvX1D4Z8V04ALzZjQ6dEBiW3qogp9LEZDxfgplPXAVQceg/Vot8UVz293mm3WIcIkKVNsVvUdAakoILqg==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796672845,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
