@@ -18,6 +18,10 @@
       "estado": "PAGADO",
       "orden": "4c2c4dcc-af91-444f-84ce-b79548c687a1"
     },
+    "128": {
+      "estado": "PENDIENTE",
+      "orden": "694821c3-ecf9-45d4-b053-0df31eb2f6d3"
+    },
     "132": {
       "estado": "PAGADO",
       "orden": "7939fe25-1087-47b2-92fa-6c96d8f8b8f8"
@@ -25,6 +29,10 @@
     "157": {
       "estado": "PENDIENTE",
       "orden": "aa983744-11f9-4979-88d3-458fd4bfef40"
+    },
+    "176": {
+      "estado": "PENDIENTE",
+      "orden": "694821c3-ecf9-45d4-b053-0df31eb2f6d3"
     },
     "197": {
       "estado": "PAGADO",
@@ -41,6 +49,10 @@
     "263": {
       "estado": "PAGADO",
       "orden": "67a2716d-2fd1-4d8e-82ef-b669038e8b51"
+    },
+    "269": {
+      "estado": "PENDIENTE",
+      "orden": "694821c3-ecf9-45d4-b053-0df31eb2f6d3"
     },
     "270": {
       "estado": "PAGADO",
@@ -81,6 +93,10 @@
     "504": {
       "estado": "PENDIENTE",
       "orden": "aa983744-11f9-4979-88d3-458fd4bfef40"
+    },
+    "528": {
+      "estado": "PENDIENTE",
+      "orden": "694821c3-ecf9-45d4-b053-0df31eb2f6d3"
     },
     "542": {
       "estado": "PENDIENTE",
@@ -322,6 +338,24 @@
       "registrado": 1796682006,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796682030,
+      "comprobanteHash": null
+    },
+    "694821c3-ecf9-45d4-b053-0df31eb2f6d3": {
+      "numeros": [
+        128,
+        176,
+        269,
+        528
+      ],
+      "seudonimo": "Eliberto F.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BFsR6EJh6L1GrHfSKAiu/6YdnY3qQ8psqMjtGt7zvvEdSAR715YLVMEYJ/Iik16gLJxYIccVMFkhcpWQZQVGv3m16iDrhNXZ10oysfApA212Nns69OSzG1DGelDKF8Ha4PagfjFC+qGoR3g2/2drrakGJkWkOk0jcUt3dmRYX2MRt1G1isss7c5voPkutJRFknxDz/UUJ9GR28A3SPvBSvEsLy+hiJ7e6vM9DacU",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796682313,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
