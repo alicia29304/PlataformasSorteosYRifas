@@ -9,6 +9,42 @@
   "fechaSorteo": "2026-12-13T04:30:00.000Z",
   "estado": "ACTIVA",
   "creada": 1796566184,
-  "numeros": {},
-  "ordenes": {}
+  "numeros": {
+    "263": {
+      "estado": "PENDIENTE",
+      "orden": "67a2716d-2fd1-4d8e-82ef-b669038e8b51"
+    },
+    "648": {
+      "estado": "PENDIENTE",
+      "orden": "67a2716d-2fd1-4d8e-82ef-b669038e8b51"
+    },
+    "805": {
+      "estado": "PENDIENTE",
+      "orden": "67a2716d-2fd1-4d8e-82ef-b669038e8b51"
+    },
+    "963": {
+      "estado": "PENDIENTE",
+      "orden": "67a2716d-2fd1-4d8e-82ef-b669038e8b51"
+    }
+  },
+  "ordenes": {
+    "67a2716d-2fd1-4d8e-82ef-b669038e8b51": {
+      "numeros": [
+        263,
+        648,
+        805,
+        963
+      ],
+      "seudonimo": "Camilo P.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BMdV8naL8R4lmK5o+xM5b6volEf9SKAc5+HNVC/ZozKXE4XVWACpXD0TCvtxFWkaCJvtD94wEEPBA4B/v/6msP2o1iUoKY4nEqOCt6qJkuw4wnNsNEITGSFAD38hXWDXGOq+JwqUvuCuCvTOtkLYr9tQDG93cq6Qiq4lJ8ryc4e/i9S5/gBPOM5gx2XBgOyVBYDwlQAxSRzT6XpuJ24W9EGLfZH9BQZ6SiwHLWk=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796664129,
+      "aprobadoPor": null,
+      "aprobado": null,
+      "comprobanteHash": null
+    }
+  }
 }
