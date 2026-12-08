@@ -118,6 +118,10 @@
       "estado": "PENDIENTE",
       "orden": "aa983744-11f9-4979-88d3-458fd4bfef40"
     },
+    "341": {
+      "estado": "PENDIENTE",
+      "orden": "82546c39-1776-4bbe-afc2-005455549588"
+    },
     "353": {
       "estado": "PAGADO",
       "orden": "bae85ac9-6f19-4e93-b876-254bb76f48e5"
@@ -181,6 +185,10 @@
     "513": {
       "estado": "PAGADO",
       "orden": "51a2241c-1a52-4fe1-be53-1928614109de"
+    },
+    "518": {
+      "estado": "PENDIENTE",
+      "orden": "82546c39-1776-4bbe-afc2-005455549588"
     },
     "524": {
       "estado": "PENDIENTE",
@@ -253,6 +261,10 @@
     "699": {
       "estado": "PAGADO",
       "orden": "29deb02c-434f-41ba-b040-6b2b8ede4aaf"
+    },
+    "717": {
+      "estado": "PENDIENTE",
+      "orden": "82546c39-1776-4bbe-afc2-005455549588"
     },
     "780": {
       "estado": "PAGADO",
@@ -726,6 +738,23 @@
       "registrado": 1796747883,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796747904,
+      "comprobanteHash": null
+    },
+    "82546c39-1776-4bbe-afc2-005455549588": {
+      "numeros": [
+        341,
+        518,
+        717
+      ],
+      "seudonimo": "Mayerly P.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BAWIUQrL23KaehNimwg5MgUvN7MGtdSSltPIAqYD2bZXey4uZ1EuXb3qeSJaDQvIDlS4HnI5MwP9Ja9IpzBSWHYaB3UppxlI7+/s4J8BA/tXgUQfcBYtevmK41U3pE3mhyW1CL3Iwnj69kPvCKTAiIzhdn1hSfAESFMQmAha6rrOOmAwg8xnAtG1iUZP69n9UF4brQiul0E0mWrAMRsZTCHRe2lpLqGOzAgLN/0XNTJKikM=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796767818,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
