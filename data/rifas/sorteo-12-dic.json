@@ -18,6 +18,10 @@
       "estado": "PAGADO",
       "orden": "006ec372-92db-41e1-aa44-10b6c1630c2f"
     },
+    "93": {
+      "estado": "PENDIENTE",
+      "orden": "de75e54b-e067-4e24-8d0e-94f29c6e76ca"
+    },
     "115": {
       "estado": "PAGADO",
       "orden": "4c2c4dcc-af91-444f-84ce-b79548c687a1"
@@ -158,6 +162,10 @@
       "estado": "PAGADO",
       "orden": "64eca240-4096-42f8-842f-ea9e3a672de4"
     },
+    "493": {
+      "estado": "PENDIENTE",
+      "orden": "de75e54b-e067-4e24-8d0e-94f29c6e76ca"
+    },
     "504": {
       "estado": "PENDIENTE",
       "orden": "aa983744-11f9-4979-88d3-458fd4bfef40"
@@ -265,6 +273,10 @@
     "838": {
       "estado": "PENDIENTE",
       "orden": "aa983744-11f9-4979-88d3-458fd4bfef40"
+    },
+    "889": {
+      "estado": "PENDIENTE",
+      "orden": "de75e54b-e067-4e24-8d0e-94f29c6e76ca"
     },
     "890": {
       "estado": "PAGADO",
@@ -668,6 +680,23 @@
       "registrado": 1796747478,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796747513,
+      "comprobanteHash": null
+    },
+    "de75e54b-e067-4e24-8d0e-94f29c6e76ca": {
+      "numeros": [
+        93,
+        493,
+        889
+      ],
+      "seudonimo": "Betty M.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BBX1jZxz5FU2ZUu64QI4TXKki33Nhysv6LmiiTYMt1otU0w8CoQMdW2TkurrfPmaczULCtBqEavv/k5v7Mb+h/3aHjEfvqftkf/LA016JUqfYnbui94qSkxZXcNe4m+OiIilYC0aqeG7TVko5nF8ZpXK8+t0yi2siKVpJ45HNqwXMlIxLA/xbhHF8raO1xXOOtWYJj9Nz17V+kwhhMN+LxzvSxniQ+QoHDe41w0=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796747644,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
