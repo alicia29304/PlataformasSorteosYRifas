@@ -82,6 +82,10 @@
       "estado": "PAGADO",
       "orden": "4c2c4dcc-af91-444f-84ce-b79548c687a1"
     },
+    "324": {
+      "estado": "PENDIENTE",
+      "orden": "ff564abe-3203-42e9-bc06-d6af418a80a4"
+    },
     "335": {
       "estado": "PAGADO",
       "orden": "270a555f-c93f-478e-bdf2-6eb612370e7c"
@@ -105,6 +109,10 @@
     "415": {
       "estado": "PAGADO",
       "orden": "4c2c4dcc-af91-444f-84ce-b79548c687a1"
+    },
+    "424": {
+      "estado": "PENDIENTE",
+      "orden": "ff564abe-3203-42e9-bc06-d6af418a80a4"
     },
     "427": {
       "estado": "PAGADO",
@@ -137,6 +145,10 @@
     "505": {
       "estado": "PAGADO",
       "orden": "006ec372-92db-41e1-aa44-10b6c1630c2f"
+    },
+    "524": {
+      "estado": "PENDIENTE",
+      "orden": "ff564abe-3203-42e9-bc06-d6af418a80a4"
     },
     "528": {
       "estado": "PENDIENTE",
@@ -552,6 +564,23 @@
       "registrado": 1796699236,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796699266,
+      "comprobanteHash": null
+    },
+    "ff564abe-3203-42e9-bc06-d6af418a80a4": {
+      "numeros": [
+        324,
+        424,
+        524
+      ],
+      "seudonimo": "Ismael B.",
+      "ciudad": "Villa",
+      "metodo": "Transferencia",
+      "privado": "enc1:BAJ+fIzcXn8lx1wbp2fy0wwK2E8h+y3jkK0qR/0qZOgYDPPSLemJ2d220nHEnR8qBt1uHaEPuoi1icXM579N53Gdqkl54XWSJqKan0ZY09e3iJYknVSdDkUQuytEqJiFRnaWAOV/YBBFKTJLCEaF5td+6dvxLdnHuJzT1aStsTXycoTCr8CDJf1kqhdm6/LUkapYnWayl/rEfczwaTpxAONoSOyLkzTMoxRMam9r",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796742953,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
