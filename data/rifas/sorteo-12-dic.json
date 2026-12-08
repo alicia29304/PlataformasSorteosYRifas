@@ -30,6 +30,10 @@
       "estado": "PAGADO",
       "orden": "7939fe25-1087-47b2-92fa-6c96d8f8b8f8"
     },
+    "142": {
+      "estado": "PENDIENTE",
+      "orden": "51a2241c-1a52-4fe1-be53-1928614109de"
+    },
     "153": {
       "estado": "PENDIENTE",
       "orden": "298088b2-a9b1-4f99-94a7-a7d04dc4d561"
@@ -61,6 +65,10 @@
     "216": {
       "estado": "PAGADO",
       "orden": "e1b59baa-6638-4b13-ad3b-486c0db676fb"
+    },
+    "223": {
+      "estado": "PENDIENTE",
+      "orden": "51a2241c-1a52-4fe1-be53-1928614109de"
     },
     "225": {
       "estado": "PAGADO",
@@ -153,6 +161,10 @@
     "505": {
       "estado": "PAGADO",
       "orden": "006ec372-92db-41e1-aa44-10b6c1630c2f"
+    },
+    "513": {
+      "estado": "PENDIENTE",
+      "orden": "51a2241c-1a52-4fe1-be53-1928614109de"
     },
     "524": {
       "estado": "PENDIENTE",
@@ -610,6 +622,23 @@
       "registrado": 1796746713,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796746738,
+      "comprobanteHash": null
+    },
+    "51a2241c-1a52-4fe1-be53-1928614109de": {
+      "numeros": [
+        142,
+        223,
+        513
+      ],
+      "seudonimo": "Agustín Á.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BBG7JYi7TrRiRAQhGONF/AFlAtOhK3ITvNR2dDhK0ubqD9wx+fi1oPHCx/6ZAFA48lQGsVHUjFsGm9bqIKaEeOjhArYNMfLhwTVMSGcVQUV7QMQJJcWharoez9s5PgiWu2ajPKcjIyQCZn2/KunUYJwIieHBFfFJHOJ4qOdMKQGyXNMS40qUdT/Z56W2CS3qibTRH0dISL+XvyIBLg/Ur8ti0xzKpEp0qvOLvtQZH6E=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796747204,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
