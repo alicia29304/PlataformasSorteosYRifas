@@ -50,6 +50,10 @@
       "estado": "PAGADO",
       "orden": "4c2c4dcc-af91-444f-84ce-b79548c687a1"
     },
+    "123": {
+      "estado": "PENDIENTE",
+      "orden": "e6dbdd99-7a94-484e-b71f-909a5d224248"
+    },
     "128": {
       "estado": "PENDIENTE",
       "orden": "694821c3-ecf9-45d4-b053-0df31eb2f6d3"
@@ -141,6 +145,10 @@
     "275": {
       "estado": "PAGADO",
       "orden": "fc27c6f2-1588-4a49-82e2-4ad5890969bf"
+    },
+    "277": {
+      "estado": "PENDIENTE",
+      "orden": "e6dbdd99-7a94-484e-b71f-909a5d224248"
     },
     "279": {
       "estado": "PAGADO",
@@ -449,6 +457,10 @@
     "898": {
       "estado": "PAGADO",
       "orden": "270a555f-c93f-478e-bdf2-6eb612370e7c"
+    },
+    "901": {
+      "estado": "PENDIENTE",
+      "orden": "e6dbdd99-7a94-484e-b71f-909a5d224248"
     },
     "904": {
       "estado": "PAGADO",
@@ -1090,6 +1102,23 @@
       "registrado": 1796858455,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796858488,
+      "comprobanteHash": null
+    },
+    "e6dbdd99-7a94-484e-b71f-909a5d224248": {
+      "numeros": [
+        123,
+        277,
+        901
+      ],
+      "seudonimo": "Pilar L.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BCYwAnPxBcAI1c/h6rgcOVVmg2lbFyowIwhwCGUHNDmjC/llzEHS2BrIlI7VcZ+KBWDFkLRhuYWJ32QDH4SUM5cY1z0arz6FnkjQHhy+6WQDyHgs0F+v2RoCVkhte60RFxUn5JBeBEZbRn5HEYYoKzL2K1wSzKIPYT/YU53CYIijHLeizBpXkpt2RKSYqSwZ6A1N3gND9Q1XcYQIwk19Uie/ywtWvgfqKuIoSQ==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796858627,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
