@@ -282,6 +282,14 @@
       "estado": "PENDIENTE",
       "orden": "82546c39-1776-4bbe-afc2-005455549588"
     },
+    "724": {
+      "estado": "PENDIENTE",
+      "orden": "10fd8069-cf13-4e24-93ae-eee04092e8fb"
+    },
+    "756": {
+      "estado": "PENDIENTE",
+      "orden": "10fd8069-cf13-4e24-93ae-eee04092e8fb"
+    },
     "780": {
       "estado": "PAGADO",
       "orden": "270a555f-c93f-478e-bdf2-6eb612370e7c"
@@ -301,6 +309,10 @@
     "817": {
       "estado": "PAGADO",
       "orden": "270a555f-c93f-478e-bdf2-6eb612370e7c"
+    },
+    "826": {
+      "estado": "PENDIENTE",
+      "orden": "10fd8069-cf13-4e24-93ae-eee04092e8fb"
     },
     "838": {
       "estado": "PENDIENTE",
@@ -789,6 +801,23 @@
       "registrado": 1796838206,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796838240,
+      "comprobanteHash": null
+    },
+    "10fd8069-cf13-4e24-93ae-eee04092e8fb": {
+      "numeros": [
+        724,
+        756,
+        826
+      ],
+      "seudonimo": "Humberto P.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BHrf5Tzr+tcE8Skhdut+TgGFVkVnJfZgMIRzkC1X56LocGlyffIRDol8+lkJnA6ELQJs7QeQ/Fq26uWxG2SbjhkT6ncAIRcZnt0NjF+6SuCFTrRo7ZH9ySUFIYUB5lq1TCW9cQxO4jxw9xC5Y+ZFUukOawcj2W9tLd4JSEhjvJIsRCELoeERujFp81+0s2FB5JkjTcF62q+jSdrZIpCCEuold4yi6RtANptQolB3OdCsIXx3Aw==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796842546,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
