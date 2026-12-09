@@ -146,6 +146,10 @@
       "estado": "PENDIENTE",
       "orden": "298088b2-a9b1-4f99-94a7-a7d04dc4d561"
     },
+    "357": {
+      "estado": "PENDIENTE",
+      "orden": "c2e393b5-483d-4840-8105-18d3cdfffea1"
+    },
     "387": {
       "estado": "PAGADO",
       "orden": "60b739c0-b6ee-4c68-b5ad-fb9826ffe890"
@@ -241,6 +245,10 @@
     "551": {
       "estado": "PAGADO",
       "orden": "006ec372-92db-41e1-aa44-10b6c1630c2f"
+    },
+    "558": {
+      "estado": "PENDIENTE",
+      "orden": "c2e393b5-483d-4840-8105-18d3cdfffea1"
     },
     "569": {
       "estado": "PAGADO",
@@ -405,6 +413,10 @@
     "988": {
       "estado": "PAGADO",
       "orden": "4c2c4dcc-af91-444f-84ce-b79548c687a1"
+    },
+    "989": {
+      "estado": "PENDIENTE",
+      "orden": "c2e393b5-483d-4840-8105-18d3cdfffea1"
     },
     "992": {
       "estado": "PENDIENTE",
@@ -905,6 +917,23 @@
       "registrado": 1796846599,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796846663,
+      "comprobanteHash": null
+    },
+    "c2e393b5-483d-4840-8105-18d3cdfffea1": {
+      "numeros": [
+        357,
+        558,
+        989
+      ],
+      "seudonimo": "Brayan L.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BKLooHz5JuOwswriU4XADDtZPC2ix9hjPNKERi0UXLvjFlE6II84lsa85hLBnO3uvi+ZF/5XkCBuaC7d+sCLGcfUQNcBaFcwzapJ16ht9MXlPGmg9Q0XGeYA1HGVrizzMhuCRFlaEVu8GVGybcWbOdKe8TMMdPFydiarn4Qgb/Nl1XsDeCEjQ5PlAYHj37gZwxWeSmkbpvzCJw1syvD9VPgovsUzepA/WmaSuA==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796848531,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
