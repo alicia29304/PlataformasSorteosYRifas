@@ -163,7 +163,7 @@
       "orden": "aa983744-11f9-4979-88d3-458fd4bfef40"
     },
     "414": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "bc5d820b-25e4-4aa4-aef5-8e682eb65577"
     },
     "415": {
@@ -279,7 +279,7 @@
       "orden": "67a2716d-2fd1-4d8e-82ef-b669038e8b51"
     },
     "656": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "bc5d820b-25e4-4aa4-aef5-8e682eb65577"
     },
     "662": {
@@ -319,7 +319,7 @@
       "orden": "e21e588d-6293-440c-aeb4-e01f3acf0888"
     },
     "743": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "bc5d820b-25e4-4aa4-aef5-8e682eb65577"
     },
     "756": {
@@ -900,11 +900,11 @@
       "ciudad": "Tauramena",
       "metodo": "Transferencia",
       "privado": "enc1:BLbuHoS3FE8DL+Ti9CTh1DR3jcx3YFe23V+54xIqyDTEDpYdZPlGawWx5oYoqgOUshDGV93abZodj1XXBrgTjpTvvAS5R1mhzX5UMsBNj7BgnpQjD1b1QCe2T3sb4MPlwj4OS9Ly10Z1mbqvRjaKG6YIXvtFEqQ0PrKHjphYb+oU/zgE3jOp5hNxrW3x6oxmIPCM6YIRc8GqRKoUcCOxYOu1Y6Jw88TBYQI=",
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1796846599,
-      "aprobadoPor": null,
-      "aprobado": null,
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "aprobado": 1796846663,
       "comprobanteHash": null
     }
   }
