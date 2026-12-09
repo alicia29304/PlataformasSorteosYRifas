@@ -30,6 +30,14 @@
       "estado": "PAGADO",
       "orden": "60b739c0-b6ee-4c68-b5ad-fb9826ffe890"
     },
+    "76": {
+      "estado": "PENDIENTE",
+      "orden": "e98e440e-4530-4be8-949d-9d308bb89be2"
+    },
+    "82": {
+      "estado": "PENDIENTE",
+      "orden": "e98e440e-4530-4be8-949d-9d308bb89be2"
+    },
     "85": {
       "estado": "PAGADO",
       "orden": "006ec372-92db-41e1-aa44-10b6c1630c2f"
@@ -49,6 +57,10 @@
     "132": {
       "estado": "PAGADO",
       "orden": "7939fe25-1087-47b2-92fa-6c96d8f8b8f8"
+    },
+    "136": {
+      "estado": "PENDIENTE",
+      "orden": "e98e440e-4530-4be8-949d-9d308bb89be2"
     },
     "142": {
       "estado": "PAGADO",
@@ -130,9 +142,17 @@
       "estado": "PAGADO",
       "orden": "fc27c6f2-1588-4a49-82e2-4ad5890969bf"
     },
+    "279": {
+      "estado": "PENDIENTE",
+      "orden": "e98e440e-4530-4be8-949d-9d308bb89be2"
+    },
     "294": {
       "estado": "PAGADO",
       "orden": "29deb02c-434f-41ba-b040-6b2b8ede4aaf"
+    },
+    "313": {
+      "estado": "PENDIENTE",
+      "orden": "e98e440e-4530-4be8-949d-9d308bb89be2"
     },
     "315": {
       "estado": "PAGADO",
@@ -157,6 +177,10 @@
     "341": {
       "estado": "PENDIENTE",
       "orden": "82546c39-1776-4bbe-afc2-005455549588"
+    },
+    "347": {
+      "estado": "PENDIENTE",
+      "orden": "e98e440e-4530-4be8-949d-9d308bb89be2"
     },
     "353": {
       "estado": "PAGADO",
@@ -325,6 +349,10 @@
     "648": {
       "estado": "PAGADO",
       "orden": "67a2716d-2fd1-4d8e-82ef-b669038e8b51"
+    },
+    "652": {
+      "estado": "PENDIENTE",
+      "orden": "e98e440e-4530-4be8-949d-9d308bb89be2"
     },
     "656": {
       "estado": "PAGADO",
@@ -1041,6 +1069,27 @@
       "registrado": 1796856882,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796856939,
+      "comprobanteHash": null
+    },
+    "e98e440e-4530-4be8-949d-9d308bb89be2": {
+      "numeros": [
+        76,
+        82,
+        136,
+        279,
+        313,
+        347,
+        652
+      ],
+      "seudonimo": "Guanaro D.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BCL1LCikUT586ztmXJ4RcpweMHQCobsoIUR5A0St2zBvMuk4XHDP0tWexL1Wd9B5ZndmKm38htw9bY35THy2GPfOU8mMBtoiweT2Jwej6xBdbtg3Vs7l3gtN6uI7Z8c5H+9TVSnFcxa9mKSFHBHdTr93rCwCtSXhjmuA5Ag+tlGDYCOU5NDifeGsTCaWY0xDn/e3IXkaymqjXfU7zc5zbIBCK9Nm2qyBAukOkpE3+A==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796858455,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
