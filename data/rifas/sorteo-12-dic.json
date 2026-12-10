@@ -86,6 +86,10 @@
       "estado": "PAGADO",
       "orden": "270a555f-c93f-478e-bdf2-6eb612370e7c"
     },
+    "167": {
+      "estado": "PENDIENTE",
+      "orden": "42259e59-3e9b-4b6c-8e1b-df31368c5b85"
+    },
     "176": {
       "estado": "PENDIENTE",
       "orden": "694821c3-ecf9-45d4-b053-0df31eb2f6d3"
@@ -222,6 +226,10 @@
       "estado": "PAGADO",
       "orden": "2b4ebf44-d8e4-4f52-beda-f2ffc50d1012"
     },
+    "372": {
+      "estado": "PENDIENTE",
+      "orden": "42259e59-3e9b-4b6c-8e1b-df31368c5b85"
+    },
     "379": {
       "estado": "PAGADO",
       "orden": "54954cbf-97b4-462c-9613-9b0a57e48f55"
@@ -314,9 +322,17 @@
       "estado": "PAGADO",
       "orden": "006ec372-92db-41e1-aa44-10b6c1630c2f"
     },
+    "510": {
+      "estado": "PENDIENTE",
+      "orden": "42259e59-3e9b-4b6c-8e1b-df31368c5b85"
+    },
     "513": {
       "estado": "PAGADO",
       "orden": "51a2241c-1a52-4fe1-be53-1928614109de"
+    },
+    "514": {
+      "estado": "PENDIENTE",
+      "orden": "42259e59-3e9b-4b6c-8e1b-df31368c5b85"
     },
     "518": {
       "estado": "PENDIENTE",
@@ -394,6 +410,14 @@
       "estado": "PAGADO",
       "orden": "e1b59baa-6638-4b13-ad3b-486c0db676fb"
     },
+    "635": {
+      "estado": "PENDIENTE",
+      "orden": "42259e59-3e9b-4b6c-8e1b-df31368c5b85"
+    },
+    "640": {
+      "estado": "PENDIENTE",
+      "orden": "42259e59-3e9b-4b6c-8e1b-df31368c5b85"
+    },
     "648": {
       "estado": "PAGADO",
       "orden": "67a2716d-2fd1-4d8e-82ef-b669038e8b51"
@@ -421,6 +445,10 @@
     "681": {
       "estado": "PAGADO",
       "orden": "a22a7840-ba9a-44d8-931c-96edc68b7af5"
+    },
+    "689": {
+      "estado": "PENDIENTE",
+      "orden": "42259e59-3e9b-4b6c-8e1b-df31368c5b85"
     },
     "694": {
       "estado": "PAGADO",
@@ -1245,6 +1273,27 @@
       "registrado": 1796919754,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796919795,
+      "comprobanteHash": null
+    },
+    "42259e59-3e9b-4b6c-8e1b-df31368c5b85": {
+      "numeros": [
+        167,
+        372,
+        510,
+        514,
+        635,
+        640,
+        689
+      ],
+      "seudonimo": "Daniel H.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BKRMB+5S0yqoUr9HeV7+WfZa4UHTWFDlfDyxOtgjsBV1OUyk79FzgNKpym2YyWxSdfhP5EfJTEZA04+0beBcNEIkPobo6/NpPAtpPBvKwWbCKDGo20QiunStD0YtMLGPxuF1Ca5tOhtUAcuyWtVb2Q/sj2Ex4zmBBXVFIVN4ei6u5zmdTrmEAOXqOIQLcPMNx2OM+JXIxxsYrsaxynlq8NSabiTjW/Ynjm+FjpWrB3kZhQ==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796920014,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
