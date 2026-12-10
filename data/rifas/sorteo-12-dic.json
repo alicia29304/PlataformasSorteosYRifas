@@ -90,6 +90,10 @@
       "estado": "PENDIENTE",
       "orden": "694821c3-ecf9-45d4-b053-0df31eb2f6d3"
     },
+    "195": {
+      "estado": "PENDIENTE",
+      "orden": "7c72669b-cb0d-4dc6-a7a6-ccb54b6c4cc4"
+    },
     "197": {
       "estado": "PAGADO",
       "orden": "aac0f6b4-1e50-462a-b7f9-6d263c2f1406"
@@ -213,6 +217,10 @@
     "404": {
       "estado": "PAGADO",
       "orden": "2cacdfc3-f3f7-46ce-8deb-be827548127a"
+    },
+    "405": {
+      "estado": "PENDIENTE",
+      "orden": "7c72669b-cb0d-4dc6-a7a6-ccb54b6c4cc4"
     },
     "407": {
       "estado": "PAGADO",
@@ -453,6 +461,10 @@
     "838": {
       "estado": "PENDIENTE",
       "orden": "aa983744-11f9-4979-88d3-458fd4bfef40"
+    },
+    "850": {
+      "estado": "PENDIENTE",
+      "orden": "7c72669b-cb0d-4dc6-a7a6-ccb54b6c4cc4"
     },
     "858": {
       "estado": "PAGADO",
@@ -1148,6 +1160,23 @@
       "registrado": 1796865633,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796865657,
+      "comprobanteHash": null
+    },
+    "7c72669b-cb0d-4dc6-a7a6-ccb54b6c4cc4": {
+      "numeros": [
+        195,
+        405,
+        850
+      ],
+      "seudonimo": "Wendi C.",
+      "ciudad": "Vilo",
+      "metodo": "Transferencia",
+      "privado": "enc1:BBSovZWnlp1rG4LUnEICZZLDc6aLbIXgeZL8MWuTpha2KZLzqh2/rY56/5lmhl4agP2jiift7DBiFzJwag/h/4sjJqfJEs4gQchMzyLWT9br9veLl8+uDVjnvR9wK58i1g6qWN73U458kwz3t8shgDpZ0hGZK8KM0R5epQ/9hOeJIGyoOW/Ev86c0lINKjNaH7BMEq7pKJMN2wbIf2xEZ11SWGJYGb+z5bZKqw==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796913022,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
