@@ -394,6 +394,10 @@
       "estado": "PAGADO",
       "orden": "006ec372-92db-41e1-aa44-10b6c1630c2f"
     },
+    "556": {
+      "estado": "PENDIENTE",
+      "orden": "787e8c43-9250-4980-ae52-0b855bdd5129"
+    },
     "558": {
       "estado": "PAGADO",
       "orden": "c2e393b5-483d-4840-8105-18d3cdfffea1"
@@ -485,6 +489,10 @@
     "681": {
       "estado": "PAGADO",
       "orden": "a22a7840-ba9a-44d8-931c-96edc68b7af5"
+    },
+    "684": {
+      "estado": "PENDIENTE",
+      "orden": "787e8c43-9250-4980-ae52-0b855bdd5129"
     },
     "689": {
       "estado": "PENDIENTE",
@@ -609,6 +617,10 @@
     "933": {
       "estado": "PAGADO",
       "orden": "270a555f-c93f-478e-bdf2-6eb612370e7c"
+    },
+    "942": {
+      "estado": "PENDIENTE",
+      "orden": "787e8c43-9250-4980-ae52-0b855bdd5129"
     },
     "944": {
       "estado": "PAGADO",
@@ -1401,6 +1413,23 @@
       "registrado": 1796943449,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796943484,
+      "comprobanteHash": null
+    },
+    "787e8c43-9250-4980-ae52-0b855bdd5129": {
+      "numeros": [
+        556,
+        684,
+        942
+      ],
+      "seudonimo": "Maria D.",
+      "ciudad": "Cabuyaro",
+      "metodo": "Transferencia",
+      "privado": "enc1:BA1CZFm8LpgWmlXTRqY+T3Bgoo2tWrmb2xbD9SfJ4lg/RVdq3vOil+hbPABCiiB5m1pLP6Fd8Dibt7TYfX6W9MO9KWGn0+Rjd8c+F8e4HJdTVYX1cTj2PgyVjNO3txoPk80SFv5lO+UFToYhIU7cyjcXQ6nvUNqnAIyQmu4F63jXX/IqvCXFq6U6BQ712k6SOtjLC7eTkYQcaktDIHlwR3T7lJ/Mzv96gFR9rLc/",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796943543,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
