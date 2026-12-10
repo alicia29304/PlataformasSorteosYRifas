@@ -98,6 +98,10 @@
       "estado": "PAGADO",
       "orden": "270a555f-c93f-478e-bdf2-6eb612370e7c"
     },
+    "161": {
+      "estado": "PENDIENTE",
+      "orden": "7e679a24-1e51-4b4b-bd10-8dd6c7aa2086"
+    },
     "167": {
       "estado": "PENDIENTE",
       "orden": "42259e59-3e9b-4b6c-8e1b-df31368c5b85"
@@ -194,6 +198,10 @@
       "estado": "PAGADO",
       "orden": "e98e440e-4530-4be8-949d-9d308bb89be2"
     },
+    "286": {
+      "estado": "PENDIENTE",
+      "orden": "7e679a24-1e51-4b4b-bd10-8dd6c7aa2086"
+    },
     "294": {
       "estado": "PAGADO",
       "orden": "29deb02c-434f-41ba-b040-6b2b8ede4aaf"
@@ -201,6 +209,10 @@
     "302": {
       "estado": "PAGADO",
       "orden": "2cf45870-a51f-434e-8031-fbc66802e480"
+    },
+    "306": {
+      "estado": "PENDIENTE",
+      "orden": "7e679a24-1e51-4b4b-bd10-8dd6c7aa2086"
     },
     "310": {
       "estado": "PAGADO",
@@ -1459,6 +1471,23 @@
       "registrado": 1796943628,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796943652,
+      "comprobanteHash": null
+    },
+    "7e679a24-1e51-4b4b-bd10-8dd6c7aa2086": {
+      "numeros": [
+        161,
+        286,
+        306
+      ],
+      "seudonimo": "Duvan C.",
+      "ciudad": "Cabuyaro",
+      "metodo": "Transferencia",
+      "privado": "enc1:BPf6YuvKeMF1d7VW0pSm1VM/3v/HmXCGKKt3wn+NmKS+b/OyaKTOE7Ne3ErYyP/KxrH/hMQ66zXECc+giyBt516wxxrQIZqQ1/rAIhXtX/mk7n5c4UOGHMo0k5XFpNDG81jsBkX8Vhg+g5UiZ/wpqbvYs2uynBcLpr3HXygTbTyNJmojPiEWYAIpGj5nn8s2Ei6kKhyuuBcQcAJa1oiddJ2mKIA9Fqs0D5GAqIqo",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796943726,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
