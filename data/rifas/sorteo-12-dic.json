@@ -498,6 +498,10 @@
       "estado": "PAGADO",
       "orden": "67a2716d-2fd1-4d8e-82ef-b669038e8b51"
     },
+    "651": {
+      "estado": "PENDIENTE",
+      "orden": "e6969c72-80c3-4b82-b285-92d9b80cd912"
+    },
     "652": {
       "estado": "PAGADO",
       "orden": "e98e440e-4530-4be8-949d-9d308bb89be2"
@@ -517,6 +521,10 @@
     "664": {
       "estado": "PAGADO",
       "orden": "bae85ac9-6f19-4e93-b876-254bb76f48e5"
+    },
+    "671": {
+      "estado": "PENDIENTE",
+      "orden": "e6969c72-80c3-4b82-b285-92d9b80cd912"
     },
     "681": {
       "estado": "PAGADO",
@@ -617,6 +625,10 @@
     "858": {
       "estado": "PAGADO",
       "orden": "3a85470e-1ea4-4aa2-89b0-e1383ed357c8"
+    },
+    "859": {
+      "estado": "PENDIENTE",
+      "orden": "e6969c72-80c3-4b82-b285-92d9b80cd912"
     },
     "889": {
       "estado": "PAGADO",
@@ -1517,6 +1529,23 @@
       "registrado": 1796943816,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796943843,
+      "comprobanteHash": null
+    },
+    "e6969c72-80c3-4b82-b285-92d9b80cd912": {
+      "numeros": [
+        651,
+        671,
+        859
+      ],
+      "seudonimo": "Miguel J.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BPp1DaAUKd9C+Clcu4zYSlEp3tRRi6o6U53CbnnVekjUJegJepoX7zeGAB0X83qrnZiNZgwVxopfN82il+lqxLHSfaGti1izV6uOlANeUH5WbSl8wBdy9z/mWOunEtouaSWooGDyRadPP4O3JZ57B2PakgUqhbSWN7Q8C+oYqvAVnpcmqomJ0DNmBXk+/dbSp3VXy+pMyLEUMYYoDwIZZulRDIN/Wv55O01gZFbb",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796943922,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
