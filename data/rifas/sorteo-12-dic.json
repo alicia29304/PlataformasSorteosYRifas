@@ -330,6 +330,10 @@
       "estado": "PAGADO",
       "orden": "7e679a24-1e51-4b4b-bd10-8dd6c7aa2086"
     },
+    "307": {
+      "estado": "PENDIENTE",
+      "orden": "2f875ee2-24a8-4e6e-9382-eb181c9ce473"
+    },
     "310": {
       "estado": "PAGADO",
       "orden": "2b4ebf44-d8e4-4f52-beda-f2ffc50d1012"
@@ -670,6 +674,10 @@
       "estado": "PAGADO",
       "orden": "8c8168a0-ecc1-4028-9f37-39e80db91c69"
     },
+    "588": {
+      "estado": "PENDIENTE",
+      "orden": "2f875ee2-24a8-4e6e-9382-eb181c9ce473"
+    },
     "589": {
       "estado": "PENDIENTE",
       "orden": "aa983744-11f9-4979-88d3-458fd4bfef40"
@@ -761,6 +769,10 @@
     "659": {
       "estado": "PAGADO",
       "orden": "6b1ea0e4-b3aa-4f2a-8a16-11462434812c"
+    },
+    "661": {
+      "estado": "PENDIENTE",
+      "orden": "2f875ee2-24a8-4e6e-9382-eb181c9ce473"
     },
     "662": {
       "estado": "PAGADO",
@@ -2369,6 +2381,23 @@
       "registrado": 1797012039,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797012068,
+      "comprobanteHash": null
+    },
+    "2f875ee2-24a8-4e6e-9382-eb181c9ce473": {
+      "numeros": [
+        307,
+        588,
+        661
+      ],
+      "seudonimo": "Sara S.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BCf3qPeqZla21Zkt6evcrK+eBU0Od0vlzr4pbsXm1gvDCBQdC4nQbEX0SxGvvoqxnDjE+eyhMrT2cod8vfMja4OQ5zC3qctk6AwElIf1CXDETRn0POIqKxqNe8oOBmNdOjpwGVZ8NH7Y7ObZIdoK8Z8DGYpVE1Eh2dFieNFt/XFQx7OhoxYtYOF+JuU1no0vfeQnyAcez6tQmP8EzdT7phN+DulYODu6",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797012871,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
