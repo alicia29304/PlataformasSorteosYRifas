@@ -358,6 +358,14 @@
       "estado": "PAGADO",
       "orden": "01c6e286-433b-431d-96bd-3a847ddb6e37"
     },
+    "419": {
+      "estado": "PENDIENTE",
+      "orden": "3d37867c-ccf2-46e9-a025-0e9809f18b86"
+    },
+    "420": {
+      "estado": "PENDIENTE",
+      "orden": "3d37867c-ccf2-46e9-a025-0e9809f18b86"
+    },
     "424": {
       "estado": "PAGADO",
       "orden": "ff564abe-3203-42e9-bc06-d6af418a80a4"
@@ -725,6 +733,10 @@
     "944": {
       "estado": "PAGADO",
       "orden": "8c8168a0-ecc1-4028-9f37-39e80db91c69"
+    },
+    "946": {
+      "estado": "PENDIENTE",
+      "orden": "3d37867c-ccf2-46e9-a025-0e9809f18b86"
     },
     "958": {
       "estado": "PAGADO",
@@ -1667,6 +1679,23 @@
       "registrado": 1796949267,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796949294,
+      "comprobanteHash": null
+    },
+    "3d37867c-ccf2-46e9-a025-0e9809f18b86": {
+      "numeros": [
+        419,
+        420,
+        946
+      ],
+      "seudonimo": "Heidy T.",
+      "ciudad": "Monterrey",
+      "metodo": "Transferencia",
+      "privado": "enc1:BLf1vXw6lKJ6ZxiBZ2jD4dJBArX8zB7M490RkZiTZvmoXKULMKfoB2RMZe/SZ3quw9cGYWyDWB2V2jAT2Do7PZ/uFlC4vVYyW44cfCmn2l+x+4E0hbaQpWVKEMpZocmQPlvxfG6pUS5liwV0C/+R0zHOfPc1kd2dBPKmIGCfTpW5B4CuU5vsLBZUkhn6R9b1nDWMSkwDivQqAQQYN4rJ8C4aSowqRfE69BbSdQ==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796949382,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
