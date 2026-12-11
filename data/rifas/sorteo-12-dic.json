@@ -254,6 +254,10 @@
       "estado": "PAGADO",
       "orden": "6b1ea0e4-b3aa-4f2a-8a16-11462434812c"
     },
+    "239": {
+      "estado": "PENDIENTE",
+      "orden": "ef350b01-280d-48d8-8c26-2e07fbd10733"
+    },
     "243": {
       "estado": "PAGADO",
       "orden": "ed7533c7-4743-4330-9974-bd0554fd978c"
@@ -898,6 +902,10 @@
       "estado": "PAGADO",
       "orden": "ad1d0922-15b0-42c4-b0f3-cc5334db9476"
     },
+    "739": {
+      "estado": "PENDIENTE",
+      "orden": "ef350b01-280d-48d8-8c26-2e07fbd10733"
+    },
     "743": {
       "estado": "PAGADO",
       "orden": "bc5d820b-25e4-4aa4-aef5-8e682eb65577"
@@ -997,6 +1005,10 @@
     "869": {
       "estado": "PAGADO",
       "orden": "31fd450d-2330-492b-b410-a4b3df4583ac"
+    },
+    "870": {
+      "estado": "PENDIENTE",
+      "orden": "ef350b01-280d-48d8-8c26-2e07fbd10733"
     },
     "872": {
       "estado": "PAGADO",
@@ -2480,6 +2492,23 @@
       "registrado": 1797015334,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797015360,
+      "comprobanteHash": null
+    },
+    "ef350b01-280d-48d8-8c26-2e07fbd10733": {
+      "numeros": [
+        239,
+        739,
+        870
+      ],
+      "seudonimo": "Johnny L.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BBY4oT2gB7fDpO9WZqaOPhlnKn0DKSl+viN0eVeRh6PXXu80W6NSTk9sCnnL57mWBELPcg8h6a3P9IlU2Wx+EeZOCYRRYqMGzCvOM0dVdzMhnCC3TorAAYzbVWybi2OWnhhju3Jvfytco3CGF/W6WdXiKX6RvC79br5e5U19C7AfKJqjivEkKapVNVk+3pUANqjLg1W3lgKK6mxCY83e4D7FlgNj+tI8V3Afvw==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797015426,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
