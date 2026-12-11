@@ -114,6 +114,10 @@
       "estado": "PAGADO",
       "orden": "298088b2-a9b1-4f99-94a7-a7d04dc4d561"
     },
+    "154": {
+      "estado": "PENDIENTE",
+      "orden": "3e508074-210f-4482-b23b-ad2f160105f0"
+    },
     "156": {
       "estado": "PAGADO",
       "orden": "3a85470e-1ea4-4aa2-89b0-e1383ed357c8"
@@ -409,6 +413,10 @@
     "408": {
       "estado": "PENDIENTE",
       "orden": "aa983744-11f9-4979-88d3-458fd4bfef40"
+    },
+    "409": {
+      "estado": "PENDIENTE",
+      "orden": "3e508074-210f-4482-b23b-ad2f160105f0"
     },
     "414": {
       "estado": "PAGADO",
@@ -714,6 +722,10 @@
       "estado": "PAGADO",
       "orden": "8d928e01-2026-4958-8149-160ff540793b"
     },
+    "715": {
+      "estado": "PENDIENTE",
+      "orden": "3e508074-210f-4482-b23b-ad2f160105f0"
+    },
     "717": {
       "estado": "PAGADO",
       "orden": "82546c39-1776-4bbe-afc2-005455549588"
@@ -725,6 +737,10 @@
     "724": {
       "estado": "PAGADO",
       "orden": "10fd8069-cf13-4e24-93ae-eee04092e8fb"
+    },
+    "732": {
+      "estado": "PENDIENTE",
+      "orden": "3e508074-210f-4482-b23b-ad2f160105f0"
     },
     "736": {
       "estado": "PAGADO",
@@ -778,6 +794,10 @@
       "estado": "PAGADO",
       "orden": "270a555f-c93f-478e-bdf2-6eb612370e7c"
     },
+    "820": {
+      "estado": "PENDIENTE",
+      "orden": "3e508074-210f-4482-b23b-ad2f160105f0"
+    },
     "826": {
       "estado": "PAGADO",
       "orden": "10fd8069-cf13-4e24-93ae-eee04092e8fb"
@@ -829,6 +849,10 @@
     "915": {
       "estado": "PAGADO",
       "orden": "4c2c4dcc-af91-444f-84ce-b79548c687a1"
+    },
+    "916": {
+      "estado": "PENDIENTE",
+      "orden": "3e508074-210f-4482-b23b-ad2f160105f0"
     },
     "930": {
       "estado": "PAGADO",
@@ -1958,6 +1982,26 @@
       "registrado": 1797001198,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797001230,
+      "comprobanteHash": null
+    },
+    "3e508074-210f-4482-b23b-ad2f160105f0": {
+      "numeros": [
+        154,
+        409,
+        715,
+        732,
+        820,
+        916
+      ],
+      "seudonimo": "Daniel R.",
+      "ciudad": "Cabuyaro",
+      "metodo": "Transferencia",
+      "privado": "enc1:BHl0xjgWv57VLLirTu8q8mn24EdoVF/tlY6WFyyqPbZ0ZdJVXijqWTYZqF9s5oWAiRm3aaU3GvyHfqRPLQkHpARN6FpyyK0SvcQagbWsFjd40XdNT2J+MV4yhDtKbJlIKS1/o3SaPLqf/h3boo9zv0OE++Lzo5lkVavY7AfuPAddNP5r2Dacex5UNJiWk0w3VvUUrvSIpelil/d/Ue+XDtECBV1bUrIJazs=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797001342,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
