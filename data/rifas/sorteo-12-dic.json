@@ -266,6 +266,10 @@
       "estado": "PAGADO",
       "orden": "2b4ebf44-d8e4-4f52-beda-f2ffc50d1012"
     },
+    "312": {
+      "estado": "PENDIENTE",
+      "orden": "3157d71f-03a6-4207-abc1-aa7517f47c2e"
+    },
     "313": {
       "estado": "PAGADO",
       "orden": "e98e440e-4530-4be8-949d-9d308bb89be2"
@@ -501,6 +505,10 @@
     "551": {
       "estado": "PAGADO",
       "orden": "006ec372-92db-41e1-aa44-10b6c1630c2f"
+    },
+    "552": {
+      "estado": "PENDIENTE",
+      "orden": "3157d71f-03a6-4207-abc1-aa7517f47c2e"
     },
     "556": {
       "estado": "PAGADO",
@@ -1793,6 +1801,22 @@
       "registrado": 1796950088,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796950136,
+      "comprobanteHash": null
+    },
+    "3157d71f-03a6-4207-abc1-aa7517f47c2e": {
+      "numeros": [
+        312,
+        552
+      ],
+      "seudonimo": "Elismary S.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BAdq8O+06KvzAN28ym+gYyMKmlSA7PSiWVzmX1Y3E7PEbklnn95Ft5BiFTS0W2XXgykks6Ifw+f5wYsm1k0F9egQ8pQ93yskvoUeaw9mlBPB19fFg3HEaBKksYv4sR/ZZcqfFpEeHPr3mD1N50fZj1S502vMPlw69mwdIT29+ZqK84z3QgLPG+Q/ZPMbtT/ibBxzqmbfCqmHwAalWiYFn14/VdH8TqZ11Rxr/SE=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796950196,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
