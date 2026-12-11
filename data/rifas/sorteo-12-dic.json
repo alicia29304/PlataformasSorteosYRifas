@@ -450,6 +450,10 @@
       "estado": "PAGADO",
       "orden": "006ec372-92db-41e1-aa44-10b6c1630c2f"
     },
+    "432": {
+      "estado": "PENDIENTE",
+      "orden": "132385e2-fa50-4152-8a35-2325f88e1a15"
+    },
     "448": {
       "estado": "PAGADO",
       "orden": "01c6e286-433b-431d-96bd-3a847ddb6e37"
@@ -549,6 +553,10 @@
     "533": {
       "estado": "PAGADO",
       "orden": "ed7533c7-4743-4330-9974-bd0554fd978c"
+    },
+    "534": {
+      "estado": "PENDIENTE",
+      "orden": "132385e2-fa50-4152-8a35-2325f88e1a15"
     },
     "542": {
       "estado": "PENDIENTE",
@@ -769,6 +777,10 @@
     "765": {
       "estado": "PAGADO",
       "orden": "8d928e01-2026-4958-8149-160ff540793b"
+    },
+    "766": {
+      "estado": "PENDIENTE",
+      "orden": "132385e2-fa50-4152-8a35-2325f88e1a15"
     },
     "769": {
       "estado": "PAGADO",
@@ -2031,6 +2043,23 @@
       "registrado": 1797005936,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797005962,
+      "comprobanteHash": null
+    },
+    "132385e2-fa50-4152-8a35-2325f88e1a15": {
+      "numeros": [
+        432,
+        534,
+        766
+      ],
+      "seudonimo": "Martha P.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BBkC2Ul4Ak+3EziHPOiEpavsD4HLhsOrtYR9YV6QVDGYQ9adkRL+Rcmy+Sdl3MmEB5QchSU6ewPE5DMA+0oRKRnCsJMQsm992eAuAXDTYwVEjX+zo/USZj39D78oTWIAvQpBmrbkPBrNMj/OSW5UK0i8/gmClKXR1tFlJs+SXdB9g0wzNyurWWqrCt4fPK40A/MysvOb16T5MeItnU1EXcVJfdlkmjzqv3fI+Q==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797006105,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
