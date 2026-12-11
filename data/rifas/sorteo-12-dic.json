@@ -506,6 +506,10 @@
       "estado": "PAGADO",
       "orden": "ff564abe-3203-42e9-bc06-d6af418a80a4"
     },
+    "426": {
+      "estado": "PENDIENTE",
+      "orden": "31fd450d-2330-492b-b410-a4b3df4583ac"
+    },
     "427": {
       "estado": "PAGADO",
       "orden": "006ec372-92db-41e1-aa44-10b6c1630c2f"
@@ -934,6 +938,10 @@
       "estado": "PAGADO",
       "orden": "67a2716d-2fd1-4d8e-82ef-b669038e8b51"
     },
+    "810": {
+      "estado": "PENDIENTE",
+      "orden": "31fd450d-2330-492b-b410-a4b3df4583ac"
+    },
     "811": {
       "estado": "PAGADO",
       "orden": "1f1ef3db-6920-4e03-ba0f-6f38ab734d66"
@@ -977,6 +985,10 @@
     "859": {
       "estado": "PAGADO",
       "orden": "e6969c72-80c3-4b82-b285-92d9b80cd912"
+    },
+    "869": {
+      "estado": "PENDIENTE",
+      "orden": "31fd450d-2330-492b-b410-a4b3df4583ac"
     },
     "872": {
       "estado": "PAGADO",
@@ -2422,6 +2434,23 @@
       "registrado": 1797012951,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797012984,
+      "comprobanteHash": null
+    },
+    "31fd450d-2330-492b-b410-a4b3df4583ac": {
+      "numeros": [
+        426,
+        810,
+        869
+      ],
+      "seudonimo": "Katerine D.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BEfs2/Iz0iUi6NGyVN1uSGZ5g7zMPcN7EBYbH8E1qVWTEyugj1Ph/qUdebjgR7iRtXMSMd9cJntVsbml7gTNjHesgw4dxnvKMO1gTl5s5VjTJTYbKj9K0/lZx643SPNwctdrfWUU02LNSY4MomcLnl2kCUxdlMrhRKPSwitJBO933EisNAWsTQ2I3xj31WCRMHVpuxneeHICj5dQ5pJ84w3f4piUVct8S7+sJ0U=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797013784,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
