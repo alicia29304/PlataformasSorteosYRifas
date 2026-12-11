@@ -115,7 +115,7 @@
       "orden": "298088b2-a9b1-4f99-94a7-a7d04dc4d561"
     },
     "154": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "3e508074-210f-4482-b23b-ad2f160105f0"
     },
     "156": {
@@ -415,7 +415,7 @@
       "orden": "aa983744-11f9-4979-88d3-458fd4bfef40"
     },
     "409": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "3e508074-210f-4482-b23b-ad2f160105f0"
     },
     "414": {
@@ -723,7 +723,7 @@
       "orden": "8d928e01-2026-4958-8149-160ff540793b"
     },
     "715": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "3e508074-210f-4482-b23b-ad2f160105f0"
     },
     "717": {
@@ -739,7 +739,7 @@
       "orden": "10fd8069-cf13-4e24-93ae-eee04092e8fb"
     },
     "732": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "3e508074-210f-4482-b23b-ad2f160105f0"
     },
     "736": {
@@ -795,7 +795,7 @@
       "orden": "270a555f-c93f-478e-bdf2-6eb612370e7c"
     },
     "820": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "3e508074-210f-4482-b23b-ad2f160105f0"
     },
     "826": {
@@ -851,7 +851,7 @@
       "orden": "4c2c4dcc-af91-444f-84ce-b79548c687a1"
     },
     "916": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "3e508074-210f-4482-b23b-ad2f160105f0"
     },
     "930": {
@@ -1997,11 +1997,11 @@
       "ciudad": "Cabuyaro",
       "metodo": "Transferencia",
       "privado": "enc1:BHl0xjgWv57VLLirTu8q8mn24EdoVF/tlY6WFyyqPbZ0ZdJVXijqWTYZqF9s5oWAiRm3aaU3GvyHfqRPLQkHpARN6FpyyK0SvcQagbWsFjd40XdNT2J+MV4yhDtKbJlIKS1/o3SaPLqf/h3boo9zv0OE++Lzo5lkVavY7AfuPAddNP5r2Dacex5UNJiWk0w3VvUUrvSIpelil/d/Ue+XDtECBV1bUrIJazs=",
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1797001342,
-      "aprobadoPor": null,
-      "aprobado": null,
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "aprobado": 1797001377,
       "comprobanteHash": null
     }
   }
