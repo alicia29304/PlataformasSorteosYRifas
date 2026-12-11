@@ -386,6 +386,10 @@
       "estado": "PAGADO",
       "orden": "8369a7b1-f1ae-408b-bfe2-0c47fc014b20"
     },
+    "334": {
+      "estado": "PENDIENTE",
+      "orden": "2b7c4f9b-9588-4f0f-9662-9ef924c66d9f"
+    },
     "335": {
       "estado": "PAGADO",
       "orden": "270a555f-c93f-478e-bdf2-6eb612370e7c"
@@ -982,6 +986,10 @@
       "estado": "PAGADO",
       "orden": "67e4e5c4-99b1-49ac-8e1d-599c6d71659e"
     },
+    "831": {
+      "estado": "PENDIENTE",
+      "orden": "2b7c4f9b-9588-4f0f-9662-9ef924c66d9f"
+    },
     "838": {
       "estado": "PENDIENTE",
       "orden": "aa983744-11f9-4979-88d3-458fd4bfef40"
@@ -1057,6 +1065,10 @@
     "916": {
       "estado": "PAGADO",
       "orden": "3e508074-210f-4482-b23b-ad2f160105f0"
+    },
+    "919": {
+      "estado": "PENDIENTE",
+      "orden": "2b7c4f9b-9588-4f0f-9662-9ef924c66d9f"
     },
     "923": {
       "estado": "PAGADO",
@@ -2509,6 +2521,23 @@
       "registrado": 1797015426,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797015452,
+      "comprobanteHash": null
+    },
+    "2b7c4f9b-9588-4f0f-9662-9ef924c66d9f": {
+      "numeros": [
+        334,
+        831,
+        919
+      ],
+      "seudonimo": "Gineth M.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BLsZ5CIo7JZWujGhkXmcGmx694cNF1Qn2W34scII0BGfPp1VShfy2BpQsr5llHKmiVIS9WpNAOUlb5cjZtYyNY+/eliLGkPa3RTZbJsi6UJZG5XZtMP8mxGXMCkmojSw1GUjefjIsFkbKVYw/mlKp02sIp1zZ+V+QwqI6ops81AkrXbHKeZWZt3k7f3gzCSmqFloETFt7wMCNye2FcNsmbOXrIdtc8sMoX2Q3EQ=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797015549,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
