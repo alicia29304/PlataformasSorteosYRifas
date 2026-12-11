@@ -50,6 +50,10 @@
       "estado": "PAGADO",
       "orden": "60b739c0-b6ee-4c68-b5ad-fb9826ffe890"
     },
+    "47": {
+      "estado": "PENDIENTE",
+      "orden": "e7b2951f-a6e2-4af9-a067-1e17a66d288c"
+    },
     "74": {
       "estado": "PAGADO",
       "orden": "ed94aad8-5fad-4f14-9d8e-339270fd74b5"
@@ -181,6 +185,10 @@
     "178": {
       "estado": "PAGADO",
       "orden": "17e0cc3f-936e-4200-873b-3943f416cf7f"
+    },
+    "180": {
+      "estado": "PENDIENTE",
+      "orden": "e7b2951f-a6e2-4af9-a067-1e17a66d288c"
     },
     "194": {
       "estado": "PAGADO",
@@ -1089,6 +1097,10 @@
     "983": {
       "estado": "PAGADO",
       "orden": "fc27c6f2-1588-4a49-82e2-4ad5890969bf"
+    },
+    "986": {
+      "estado": "PENDIENTE",
+      "orden": "e7b2951f-a6e2-4af9-a067-1e17a66d288c"
     },
     "988": {
       "estado": "PAGADO",
@@ -2451,6 +2463,23 @@
       "registrado": 1797013784,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797013823,
+      "comprobanteHash": null
+    },
+    "e7b2951f-a6e2-4af9-a067-1e17a66d288c": {
+      "numeros": [
+        47,
+        180,
+        986
+      ],
+      "seudonimo": "Sylavana L.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BDYp+9QzRm6r79veRDhJdxeA56eL2hc9Vl8z8jgfI+OZVRzzSlCACPKFhdRPSUaUkAcNOnKIv9GC4+8LUzUj9ag/vziTSKlzBP3U4mPk8c/MX+5Qj6Sqfdxq2KsCM+ig7Sf65a1Jczyfj2N00TfTcsxI/uXMFRoP1ts1g8ifDmr/rUzasavJetRqMu/wWy3HdXPhQc4NodXX0IBLfKazN3JVyJj6ZzN6A5dY2L3w",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797015334,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
