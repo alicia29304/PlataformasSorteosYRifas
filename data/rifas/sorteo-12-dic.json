@@ -58,6 +58,10 @@
       "estado": "PAGADO",
       "orden": "b8935d3a-7a6e-4190-a8a0-4cdb419b2122"
     },
+    "67": {
+      "estado": "PENDIENTE",
+      "orden": "20a69a19-f8af-43ac-8cae-8c1eb40561f5"
+    },
     "74": {
       "estado": "PAGADO",
       "orden": "ed94aad8-5fad-4f14-9d8e-339270fd74b5"
@@ -469,6 +473,10 @@
     "379": {
       "estado": "PAGADO",
       "orden": "54954cbf-97b4-462c-9613-9b0a57e48f55"
+    },
+    "380": {
+      "estado": "PENDIENTE",
+      "orden": "20a69a19-f8af-43ac-8cae-8c1eb40561f5"
     },
     "381": {
       "estado": "PAGADO",
@@ -1061,6 +1069,10 @@
     "882": {
       "estado": "PAGADO",
       "orden": "c0f7deb4-b424-4322-88cb-2ae68c31f301"
+    },
+    "885": {
+      "estado": "PENDIENTE",
+      "orden": "20a69a19-f8af-43ac-8cae-8c1eb40561f5"
     },
     "889": {
       "estado": "PAGADO",
@@ -2625,6 +2637,23 @@
       "registrado": 1797018496,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797018533,
+      "comprobanteHash": null
+    },
+    "20a69a19-f8af-43ac-8cae-8c1eb40561f5": {
+      "numeros": [
+        67,
+        380,
+        885
+      ],
+      "seudonimo": "Damaris O.",
+      "ciudad": "Monterrey",
+      "metodo": "Transferencia",
+      "privado": "enc1:BM9kq1ksLYH8YdElb2Cf6kz9kyC57ui5kAwVMwmcdz7gDNP3QWTqdi77dUsrFYFtckXLjAMagzbfMt7C+xm7pN4XpXP2oKttjq8S2XCHGTPTvnI3GpSXjTbYA9ZOEKjvjgyRwCBkvjb1uEW51vkSepSBjXXI6uFZi0T2QqnypcJdT2z80N6wFlmzt8M7O/GV9sQXUQNIMV1BuGEP6TTXrxZve9lsG8J9bwN4ckk=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797018694,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
