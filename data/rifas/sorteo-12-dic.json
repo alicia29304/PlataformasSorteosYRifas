@@ -290,6 +290,10 @@
       "estado": "PAGADO",
       "orden": "ff564abe-3203-42e9-bc06-d6af418a80a4"
     },
+    "331": {
+      "estado": "PENDIENTE",
+      "orden": "8369a7b1-f1ae-408b-bfe2-0c47fc014b20"
+    },
     "335": {
       "estado": "PAGADO",
       "orden": "270a555f-c93f-478e-bdf2-6eb612370e7c"
@@ -325,6 +329,10 @@
     "359": {
       "estado": "PAGADO",
       "orden": "c7a101df-8717-4836-8a1f-3d89a9aac9a8"
+    },
+    "363": {
+      "estado": "PENDIENTE",
+      "orden": "8369a7b1-f1ae-408b-bfe2-0c47fc014b20"
     },
     "369": {
       "estado": "PAGADO",
@@ -817,6 +825,10 @@
     "989": {
       "estado": "PAGADO",
       "orden": "c2e393b5-483d-4840-8105-18d3cdfffea1"
+    },
+    "991": {
+      "estado": "PENDIENTE",
+      "orden": "8369a7b1-f1ae-408b-bfe2-0c47fc014b20"
     },
     "992": {
       "estado": "PENDIENTE",
@@ -1817,6 +1829,23 @@
       "registrado": 1796950196,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1796950222,
+      "comprobanteHash": null
+    },
+    "8369a7b1-f1ae-408b-bfe2-0c47fc014b20": {
+      "numeros": [
+        331,
+        363,
+        991
+      ],
+      "seudonimo": "Alexis M.",
+      "ciudad": "Tauramena",
+      "metodo": "Transferencia",
+      "privado": "enc1:BDU4UavgAbaXpzD2/xBzumJWhvwsJ4C4u+JwF3e3f5eaGUieHzKIenkE53TC5l1oCydMrg+szDC2S7JDMs7IOyqT6KSt7/ECOx5ya29VLHSOnEqKf4f68R9ttX2/0PxyYEZOaWiwSL0tPnWIV6iGrAkwk9fl+MVpvAs36BtJ8AYmsD2kUAGjh8OcR/9TTACP4NSg+fXPgRNGd0P6XlK0heNbHdzQrhP2tvwk+RM=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1796953648,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
