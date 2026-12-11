@@ -410,6 +410,10 @@
       "estado": "PAGADO",
       "orden": "270a555f-c93f-478e-bdf2-6eb612370e7c"
     },
+    "337": {
+      "estado": "PENDIENTE",
+      "orden": "948bbe60-286e-41a3-9610-c7bf45718dd1"
+    },
     "338": {
       "estado": "PENDIENTE",
       "orden": "aa983744-11f9-4979-88d3-458fd4bfef40"
@@ -477,6 +481,10 @@
     "383": {
       "estado": "PAGADO",
       "orden": "1475813e-30f0-42ea-bf37-bedfaf393381"
+    },
+    "384": {
+      "estado": "PENDIENTE",
+      "orden": "948bbe60-286e-41a3-9610-c7bf45718dd1"
     },
     "386": {
       "estado": "PAGADO",
@@ -577,6 +585,10 @@
     "468": {
       "estado": "PAGADO",
       "orden": "948eb7ae-7aee-4110-a905-62c8d46d5548"
+    },
+    "469": {
+      "estado": "PENDIENTE",
+      "orden": "948bbe60-286e-41a3-9610-c7bf45718dd1"
     },
     "473": {
       "estado": "PAGADO",
@@ -2596,6 +2608,23 @@
       "registrado": 1797016637,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797016663,
+      "comprobanteHash": null
+    },
+    "948bbe60-286e-41a3-9610-c7bf45718dd1": {
+      "numeros": [
+        337,
+        384,
+        469
+      ],
+      "seudonimo": "Sharon Á.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BE7dJqU/SrxtoXO2kgDtpIDivfVEH5Wi8xF8KAErYz3GPB+6BeuhLZxWObW/ESsnAo40MwFh7ZM9FypZ4F3pdwGhrwxytgKTSMs8agpqTFONYVO52ohK7pYApoErLIy8d2eQf45egDuuBUevYU7JQKMJqAhL3qk5N1Fo5hYNo+pHVk4nPxxPgnP/CELQ21nuOmQ7se+Paw3ls0IiuJf9rimu/77q+Zu0RxTBfg==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797018496,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
