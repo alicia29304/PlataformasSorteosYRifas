@@ -226,6 +226,10 @@
       "estado": "PAGADO",
       "orden": "c7a101df-8717-4836-8a1f-3d89a9aac9a8"
     },
+    "212": {
+      "estado": "PENDIENTE",
+      "orden": "cbf6e503-1e7a-4171-aa29-519db49eaba2"
+    },
     "214": {
       "estado": "PAGADO",
       "orden": "ef5d6dd3-a096-46f9-9998-1412b229916a"
@@ -734,6 +738,10 @@
       "estado": "PAGADO",
       "orden": "60b739c0-b6ee-4c68-b5ad-fb9826ffe890"
     },
+    "620": {
+      "estado": "PENDIENTE",
+      "orden": "cbf6e503-1e7a-4171-aa29-519db49eaba2"
+    },
     "621": {
       "estado": "PAGADO",
       "orden": "54954cbf-97b4-462c-9613-9b0a57e48f55"
@@ -953,6 +961,10 @@
     "795": {
       "estado": "PAGADO",
       "orden": "2cf45870-a51f-434e-8031-fbc66802e480"
+    },
+    "797": {
+      "estado": "PENDIENTE",
+      "orden": "cbf6e503-1e7a-4171-aa29-519db49eaba2"
     },
     "805": {
       "estado": "PAGADO",
@@ -2538,6 +2550,23 @@
       "registrado": 1797015549,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797015579,
+      "comprobanteHash": null
+    },
+    "cbf6e503-1e7a-4171-aa29-519db49eaba2": {
+      "numeros": [
+        212,
+        620,
+        797
+      ],
+      "seudonimo": "Blanca G.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BBgvF9ItNm5qSwCTGXGRHuli9OswIp35WeGE8L7akZmyd/52BQeJGjW+LryUtUUl0X1P3hN/+32s3NLKV00rtEApmIzN0HjdVJx1mO1AvTCo+xcvq/kCbaYV3TAHlgHwc6LPpEpaE5UyDhIUgibcj6q2E2HvnIfr+bkM+B35UAv0IfQZIL7ZlaqM/yOPqSx6vypRHCgnxu6NPejz5NVjU2UBtnVk/mAs4H2DK+I=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797016021,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
