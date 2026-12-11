@@ -50,6 +50,10 @@
       "estado": "PAGADO",
       "orden": "60b739c0-b6ee-4c68-b5ad-fb9826ffe890"
     },
+    "46": {
+      "estado": "PENDIENTE",
+      "orden": "38c85933-6cf0-4948-8a6a-74149c3eda7b"
+    },
     "47": {
       "estado": "PAGADO",
       "orden": "e7b2951f-a6e2-4af9-a067-1e17a66d288c"
@@ -150,6 +154,10 @@
       "estado": "PAGADO",
       "orden": "2621061f-e38a-4c76-b994-6c24213ecb77"
     },
+    "150": {
+      "estado": "PENDIENTE",
+      "orden": "38c85933-6cf0-4948-8a6a-74149c3eda7b"
+    },
     "153": {
       "estado": "PAGADO",
       "orden": "298088b2-a9b1-4f99-94a7-a7d04dc4d561"
@@ -201,6 +209,10 @@
     "183": {
       "estado": "PAGADO",
       "orden": "b8935d3a-7a6e-4190-a8a0-4cdb419b2122"
+    },
+    "191": {
+      "estado": "PENDIENTE",
+      "orden": "38c85933-6cf0-4948-8a6a-74149c3eda7b"
     },
     "194": {
       "estado": "PAGADO",
@@ -2654,6 +2666,23 @@
       "registrado": 1797018694,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797018718,
+      "comprobanteHash": null
+    },
+    "38c85933-6cf0-4948-8a6a-74149c3eda7b": {
+      "numeros": [
+        46,
+        150,
+        191
+      ],
+      "seudonimo": "Narly R.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BNJbySgSzHbQkg7py+JEadwNO/Ps/rz+1H8L6nQkGsbtMO1hlJXkTPGHNkFxynS7lFSxsF7tUkhy+ZIKZHA4pgd4Jm6vBXsll+TOwNfcVdDjZMBtZ7yYGEs0m/awmuSrFXJEZxmEQB2GzGTUncS3RskhCfh8ita9n27+1R0Fmv4tCLBsAlzDHPjjmVuCkvzlx/PkWF8Mrry7TQFjK2Z/2LNcFx7bYdKT",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797019764,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
