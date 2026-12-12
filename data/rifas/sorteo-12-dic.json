@@ -262,6 +262,10 @@
       "estado": "PAGADO",
       "orden": "38c85933-6cf0-4948-8a6a-74149c3eda7b"
     },
+    "193": {
+      "estado": "PENDIENTE",
+      "orden": "95d41191-02de-42c0-8d08-60bb4951d66c"
+    },
     "194": {
       "estado": "PAGADO",
       "orden": "1475813e-30f0-42ea-bf37-bedfaf393381"
@@ -517,6 +521,14 @@
     "341": {
       "estado": "PAGADO",
       "orden": "82546c39-1776-4bbe-afc2-005455549588"
+    },
+    "343": {
+      "estado": "PENDIENTE",
+      "orden": "95d41191-02de-42c0-8d08-60bb4951d66c"
+    },
+    "344": {
+      "estado": "PENDIENTE",
+      "orden": "95d41191-02de-42c0-8d08-60bb4951d66c"
     },
     "345": {
       "estado": "PAGADO",
@@ -857,6 +869,10 @@
     "534": {
       "estado": "PAGADO",
       "orden": "132385e2-fa50-4152-8a35-2325f88e1a15"
+    },
+    "537": {
+      "estado": "PENDIENTE",
+      "orden": "95d41191-02de-42c0-8d08-60bb4951d66c"
     },
     "538": {
       "estado": "PAGADO",
@@ -3341,6 +3357,24 @@
       "registrado": 1797042435,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797042462,
+      "comprobanteHash": null
+    },
+    "95d41191-02de-42c0-8d08-60bb4951d66c": {
+      "numeros": [
+        193,
+        343,
+        344,
+        537
+      ],
+      "seudonimo": "Yiseth U.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BKgH2gGXM/I8D6lRj+W4erNDqgDZqyjEku0KtvacgDtcSZVVvkudXvgOWJWXlyH858typ5sSGFqPk0mlEo0GzbCV+0VYlPtE9ZYNADfNY2JtTSONohXDLIIEG9qTqJ1oZLSmX8I7nUStWE1EAzuktMh6ZybWjTjBQINL7ZL2uc2xmYle+ktRGJ3NVgmRZKJ4hdsFnBlKVz5NnLzyOT4Mn7ZFdA+NxAQpUkau",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797044970,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
