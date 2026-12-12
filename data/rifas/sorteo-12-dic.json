@@ -250,6 +250,10 @@
       "estado": "PAGADO",
       "orden": "38c85933-6cf0-4948-8a6a-74149c3eda7b"
     },
+    "152": {
+      "estado": "PENDIENTE",
+      "orden": "fee9ec31-475d-4444-aa5b-a1ed6c2a415e"
+    },
     "153": {
       "estado": "PAGADO",
       "orden": "298088b2-a9b1-4f99-94a7-a7d04dc4d561"
@@ -977,6 +981,10 @@
     "516": {
       "estado": "PAGADO",
       "orden": "1475813e-30f0-42ea-bf37-bedfaf393381"
+    },
+    "517": {
+      "estado": "PENDIENTE",
+      "orden": "fee9ec31-475d-4444-aa5b-a1ed6c2a415e"
     },
     "518": {
       "estado": "PAGADO",
@@ -1813,6 +1821,10 @@
     "955": {
       "estado": "PAGADO",
       "orden": "92b81afe-9c11-4322-9af1-e0353868782f"
+    },
+    "956": {
+      "estado": "PENDIENTE",
+      "orden": "fee9ec31-475d-4444-aa5b-a1ed6c2a415e"
     },
     "958": {
       "estado": "PAGADO",
@@ -4114,6 +4126,23 @@
       "registrado": 1797100850,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797100878,
+      "comprobanteHash": null
+    },
+    "fee9ec31-475d-4444-aa5b-a1ed6c2a415e": {
+      "numeros": [
+        152,
+        517,
+        956
+      ],
+      "seudonimo": "Llanero L.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BC9kqlsrJWx7HgmsX78ccsp02GO+W0ffUg5tL871fziqBRZrhFqroqRBuH3GAJYYxUjVniI21vJXAxCa/opoje2qzFGdnWdhWn94KyOdMJk8pgFKfXgzMZ+4PstXBox0mEAM+VPGKjdnbXPcSs26LIMSxaBhWvr41qOiS/FHPLi+CFOvocSsSd0DbJPrljCyOSIlhitVywLkPa1YyUlh38f4BDDP++EKtWDNIUXlNHY=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797101960,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
