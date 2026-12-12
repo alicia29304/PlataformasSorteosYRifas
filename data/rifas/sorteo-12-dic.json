@@ -183,7 +183,7 @@
       "orden": "694821c3-ecf9-45d4-b053-0df31eb2f6d3"
     },
     "129": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "1dc44d22-38ed-4dcd-aaff-5bd713ad35d5"
     },
     "131": {
@@ -643,7 +643,7 @@
       "orden": "42259e59-3e9b-4b6c-8e1b-df31368c5b85"
     },
     "376": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "1dc44d22-38ed-4dcd-aaff-5bd713ad35d5"
     },
     "377": {
@@ -947,7 +947,7 @@
       "orden": "694821c3-ecf9-45d4-b053-0df31eb2f6d3"
     },
     "529": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "1dc44d22-38ed-4dcd-aaff-5bd713ad35d5"
     },
     "533": {
@@ -1043,7 +1043,7 @@
       "orden": "17e0cc3f-936e-4200-873b-3943f416cf7f"
     },
     "577": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "1dc44d22-38ed-4dcd-aaff-5bd713ad35d5"
     },
     "579": {
@@ -1051,7 +1051,7 @@
       "orden": "17a570b7-477d-4af2-b96d-a1b04b538ccf"
     },
     "584": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "1dc44d22-38ed-4dcd-aaff-5bd713ad35d5"
     },
     "586": {
@@ -1487,7 +1487,7 @@
       "orden": "67a2716d-2fd1-4d8e-82ef-b669038e8b51"
     },
     "807": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "1dc44d22-38ed-4dcd-aaff-5bd713ad35d5"
     },
     "808": {
@@ -1503,7 +1503,7 @@
       "orden": "1f1ef3db-6920-4e03-ba0f-6f38ab734d66"
     },
     "814": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "1dc44d22-38ed-4dcd-aaff-5bd713ad35d5"
     },
     "815": {
@@ -3851,11 +3851,11 @@
       "ciudad": "Villanueva",
       "metodo": "Transferencia",
       "privado": "enc1:BHkNl1rm/dThZo9kmAZj1bRTW/Sr8IE8CRQV6BmTEQNXUZq/U+1NTQ7Qn7k5BpJ14Hk5JB2p+g31qk+L5OxX/u6+e4DXVQncCpSAkBJEsxmKoTBCvFZGNpJfnG7UlkPlVbmweW3k+FXUXWBOuSw1seGzW7smy70US7Sk/tA3ObHpah5693BPRIz4hB/0WGaTYysVDRPHYRpNSsLmGrIrNzxLujReBtDoL2EPLfaTIeHEBw==",
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1797094576,
-      "aprobadoPor": null,
-      "aprobado": null,
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "aprobado": 1797094629,
       "comprobanteHash": null
     }
   }
