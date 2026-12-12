@@ -206,6 +206,10 @@
       "estado": "PAGADO",
       "orden": "e6dbdd99-7a94-484e-b71f-909a5d224248"
     },
+    "125": {
+      "estado": "PENDIENTE",
+      "orden": "b5bd3c40-6c73-440c-89b2-97ccf431744f"
+    },
     "128": {
       "estado": "PAGADO",
       "orden": "694821c3-ecf9-45d4-b053-0df31eb2f6d3"
@@ -637,6 +641,10 @@
     "338": {
       "estado": "PENDIENTE",
       "orden": "aa983744-11f9-4979-88d3-458fd4bfef40"
+    },
+    "340": {
+      "estado": "PENDIENTE",
+      "orden": "b5bd3c40-6c73-440c-89b2-97ccf431744f"
     },
     "341": {
       "estado": "PAGADO",
@@ -1249,6 +1257,10 @@
     "626": {
       "estado": "PAGADO",
       "orden": "54954cbf-97b4-462c-9613-9b0a57e48f55"
+    },
+    "627": {
+      "estado": "PENDIENTE",
+      "orden": "b5bd3c40-6c73-440c-89b2-97ccf431744f"
     },
     "629": {
       "estado": "PAGADO",
@@ -4259,6 +4271,23 @@
       "registrado": 1797104627,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797104647,
+      "comprobanteHash": null
+    },
+    "b5bd3c40-6c73-440c-89b2-97ccf431744f": {
+      "numeros": [
+        125,
+        340,
+        627
+      ],
+      "seudonimo": "Ingrid O.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BDNU24FNgV3HXcfoWbUJ05E00AZCeBHwO8mk/FCqirK+JOADqZeIPpAZuwbtku2/GRCChcf7kYwB4TsInfnDMzjdrO7lBHID6wn6xYVMLkQKA5SnndwHBp+l6Ws/y4HSvli+4Lp0/9O48wp9vmJ4BjVSVK3YUxK1BbQFv+Bw++rEgoGDnV1I14YclLVzNXXk/DJ3CanIvTm/xjFOnE7v5V4DviHUm2q3X/O0ZOFv",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797106732,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
