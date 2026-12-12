@@ -110,6 +110,10 @@
       "estado": "PAGADO",
       "orden": "e98e440e-4530-4be8-949d-9d308bb89be2"
     },
+    "80": {
+      "estado": "PENDIENTE",
+      "orden": "d0ad7b6c-dd51-4e2f-a6a8-1c6fc65b2aa3"
+    },
     "82": {
       "estado": "PAGADO",
       "orden": "e98e440e-4530-4be8-949d-9d308bb89be2"
@@ -758,6 +762,10 @@
       "estado": "PAGADO",
       "orden": "3e508074-210f-4482-b23b-ad2f160105f0"
     },
+    "410": {
+      "estado": "PENDIENTE",
+      "orden": "d0ad7b6c-dd51-4e2f-a6a8-1c6fc65b2aa3"
+    },
     "414": {
       "estado": "PAGADO",
       "orden": "bc5d820b-25e4-4aa4-aef5-8e682eb65577"
@@ -1129,6 +1137,10 @@
     "594": {
       "estado": "PAGADO",
       "orden": "270a555f-c93f-478e-bdf2-6eb612370e7c"
+    },
+    "595": {
+      "estado": "PENDIENTE",
+      "orden": "d0ad7b6c-dd51-4e2f-a6a8-1c6fc65b2aa3"
     },
     "597": {
       "estado": "PAGADO",
@@ -4027,6 +4039,23 @@
       "registrado": 1797097867,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797097889,
+      "comprobanteHash": null
+    },
+    "d0ad7b6c-dd51-4e2f-a6a8-1c6fc65b2aa3": {
+      "numeros": [
+        80,
+        410,
+        595
+      ],
+      "seudonimo": "Yeisy P.",
+      "ciudad": "Cabuyaro",
+      "metodo": "Transferencia",
+      "privado": "enc1:BAKFeSO7huxDGIX5mBTL77JHbkr0iAT7YLVYsEQE83G5W7zlugIFb/Ls/aNSW4OudIF8rF2oszpaUybxCd9K+pWgcN6SprXFzIW3AWOtYEZvBVbDM/WzuJexgS3bqFazF6wzb8qjwcpqgdsD/vynPDfo9W0CA6bkbwPo6sOPuOeQdEasz/gm/ZDyx64HZmrN7+oO4xdWzvXy5G37iZKTVqmY07+g5CKoZSE=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797099393,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
