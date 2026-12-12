@@ -126,6 +126,10 @@
       "estado": "PAGADO",
       "orden": "838076e3-cb58-4623-b3cd-a79b1e17d1ad"
     },
+    "114": {
+      "estado": "PENDIENTE",
+      "orden": "596559d9-c62f-4480-bf0c-f3ba00dedc2c"
+    },
     "115": {
       "estado": "PAGADO",
       "orden": "4c2c4dcc-af91-444f-84ce-b79548c687a1"
@@ -237,6 +241,10 @@
     "183": {
       "estado": "PAGADO",
       "orden": "b8935d3a-7a6e-4190-a8a0-4cdb419b2122"
+    },
+    "187": {
+      "estado": "PENDIENTE",
+      "orden": "596559d9-c62f-4480-bf0c-f3ba00dedc2c"
     },
     "191": {
       "estado": "PAGADO",
@@ -458,6 +466,10 @@
       "estado": "PAGADO",
       "orden": "ff564abe-3203-42e9-bc06-d6af418a80a4"
     },
+    "327": {
+      "estado": "PENDIENTE",
+      "orden": "596559d9-c62f-4480-bf0c-f3ba00dedc2c"
+    },
     "331": {
       "estado": "PAGADO",
       "orden": "8369a7b1-f1ae-408b-bfe2-0c47fc014b20"
@@ -501,6 +513,10 @@
     "354": {
       "estado": "PAGADO",
       "orden": "298088b2-a9b1-4f99-94a7-a7d04dc4d561"
+    },
+    "355": {
+      "estado": "PENDIENTE",
+      "orden": "596559d9-c62f-4480-bf0c-f3ba00dedc2c"
     },
     "357": {
       "estado": "PAGADO",
@@ -633,6 +649,10 @@
     "432": {
       "estado": "PAGADO",
       "orden": "132385e2-fa50-4152-8a35-2325f88e1a15"
+    },
+    "435": {
+      "estado": "PENDIENTE",
+      "orden": "596559d9-c62f-4480-bf0c-f3ba00dedc2c"
     },
     "448": {
       "estado": "PAGADO",
@@ -1241,6 +1261,10 @@
     "890": {
       "estado": "PAGADO",
       "orden": "270a555f-c93f-478e-bdf2-6eb612370e7c"
+    },
+    "891": {
+      "estado": "PENDIENTE",
+      "orden": "596559d9-c62f-4480-bf0c-f3ba00dedc2c"
     },
     "898": {
       "estado": "PAGADO",
@@ -3014,6 +3038,26 @@
       "registrado": 1797037371,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797037415,
+      "comprobanteHash": null
+    },
+    "596559d9-c62f-4480-bf0c-f3ba00dedc2c": {
+      "numeros": [
+        114,
+        187,
+        327,
+        355,
+        435,
+        891
+      ],
+      "seudonimo": "Derly V.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BMnjSx37BPHiUL/8RCucruZ0eW4gCQALY1zxuhdfXQY4c9lWsy+kgR73aaW4sf5V6VEjckqd7NYZ1efosbnDTOIrJBmd9kLnBIDsOc94tDbhtxMwBebARk7iwImkoK2jVWAFWWkG/x1YJYBYw7B3WO2y9aWMqDUKbKQIsYPzJXYOY8DqDhv6bCM8PntlyRowsxHKVprxdev1amBziDiV/UoaTPTI4FqXpP+M",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797038063,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
