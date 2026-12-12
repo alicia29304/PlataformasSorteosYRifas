@@ -891,7 +891,7 @@
       "orden": "aa983744-11f9-4979-88d3-458fd4bfef40"
     },
     "544": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "d9a74901-e753-49de-8db5-7d0d06a54915"
     },
     "545": {
@@ -1587,7 +1587,7 @@
       "orden": "e7b2951f-a6e2-4af9-a067-1e17a66d288c"
     },
     "987": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "d9a74901-e753-49de-8db5-7d0d06a54915"
     },
     "988": {
@@ -1599,7 +1599,7 @@
       "orden": "c2e393b5-483d-4840-8105-18d3cdfffea1"
     },
     "990": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "d9a74901-e753-49de-8db5-7d0d06a54915"
     },
     "991": {
@@ -3520,11 +3520,11 @@
       "ciudad": "Bolívar",
       "metodo": "Transferencia",
       "privado": "enc1:BAS7uETWYoUYl362aVXRELafFgupu4AVz+UWzpC5rEIeK5ZjcfMiSH1GwTePGyVqFxto5ihxW/ZfmJ5lNHaRH7urPLKJ2bXCIUKxbeU6iRppjmheh3u8mgMoLlYNo+Yza85N7ygE5IwGIfPpB4IgU737YpIoWDMi5gdUJgzhD4Auzyzn8TGXUPBVhVTFsARE2/KfwJCzXValxDflC9be/zhSc6i9adbOJxCj6A==",
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1797086179,
-      "aprobadoPor": null,
-      "aprobado": null,
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "aprobado": 1797086201,
       "comprobanteHash": null
     }
   }
