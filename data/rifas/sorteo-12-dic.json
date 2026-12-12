@@ -522,6 +522,10 @@
       "estado": "PAGADO",
       "orden": "e98e440e-4530-4be8-949d-9d308bb89be2"
     },
+    "350": {
+      "estado": "PENDIENTE",
+      "orden": "c3e01ca9-16f3-442a-a711-78aceae233ce"
+    },
     "353": {
       "estado": "PAGADO",
       "orden": "bae85ac9-6f19-4e93-b876-254bb76f48e5"
@@ -673,6 +677,10 @@
     "442": {
       "estado": "PAGADO",
       "orden": "ba38ae1b-0b5d-43ef-9346-2978eb98b7e7"
+    },
+    "446": {
+      "estado": "PENDIENTE",
+      "orden": "c3e01ca9-16f3-442a-a711-78aceae233ce"
     },
     "448": {
       "estado": "PAGADO",
@@ -1093,6 +1101,10 @@
     "703": {
       "estado": "PAGADO",
       "orden": "2621061f-e38a-4c76-b994-6c24213ecb77"
+    },
+    "705": {
+      "estado": "PENDIENTE",
+      "orden": "c3e01ca9-16f3-442a-a711-78aceae233ce"
     },
     "706": {
       "estado": "PAGADO",
@@ -3214,6 +3226,23 @@
       "registrado": 1797038628,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797038655,
+      "comprobanteHash": null
+    },
+    "c3e01ca9-16f3-442a-a711-78aceae233ce": {
+      "numeros": [
+        350,
+        446,
+        705
+      ],
+      "seudonimo": "Yeli T.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BMgunuKs4l393NpB04jv+ds+jf1T9UnHLlFNx1L0t0zWb/GqbJvntoCvu+KY3ugo/frPJLCB6j2yKJATl8wkCTG9Gvn31pUQZLIh/B0t3xDJVF63V+rgJNuOJN0FqmYxwrEzHcbQqAo4WkzZL6svpZjy9qJLvfLbcUwk5+lQlphkp11BtQtcnO9URQ/yjeGBcvUkfh3iQrDTH43eD6cjD5t1MR8DscALd5Q3",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797038927,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
