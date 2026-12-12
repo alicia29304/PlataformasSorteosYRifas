@@ -846,6 +846,10 @@
       "estado": "PAGADO",
       "orden": "7939fe25-1087-47b2-92fa-6c96d8f8b8f8"
     },
+    "450": {
+      "estado": "PENDIENTE",
+      "orden": "305db740-8a0e-4fa1-8529-bc8d1a1ee30b"
+    },
     "451": {
       "estado": "PAGADO",
       "orden": "a00960f7-2bcb-4dc6-bee7-19ca7c83817e"
@@ -938,6 +942,10 @@
       "estado": "PAGADO",
       "orden": "5d09e211-0585-48b3-b8b8-00af6dd81c5c"
     },
+    "500": {
+      "estado": "PENDIENTE",
+      "orden": "305db740-8a0e-4fa1-8529-bc8d1a1ee30b"
+    },
     "504": {
       "estado": "PENDIENTE",
       "orden": "aa983744-11f9-4979-88d3-458fd4bfef40"
@@ -981,6 +989,10 @@
     "520": {
       "estado": "PAGADO",
       "orden": "b326a9c6-2e27-4bd7-8ee2-8d92608224af"
+    },
+    "521": {
+      "estado": "PENDIENTE",
+      "orden": "305db740-8a0e-4fa1-8529-bc8d1a1ee30b"
     },
     "522": {
       "estado": "PAGADO",
@@ -4056,6 +4068,23 @@
       "registrado": 1797099393,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797099422,
+      "comprobanteHash": null
+    },
+    "305db740-8a0e-4fa1-8529-bc8d1a1ee30b": {
+      "numeros": [
+        450,
+        500,
+        521
+      ],
+      "seudonimo": "Danna R.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BIJ7EYpjBnAHNlK3yKwdkeEjGaZaWD0atJfwMqZJj6HPY63pYOLHf1nJY82Q2q8iH6U3BqVgX/GHlyvDPYG/WG9g/sNn0ged77uUFJofwzkQwgUUZ+tc6dbZMWgwqomQ1tzd2j4QDM8uE8kz7IHasia5nDlts4WXUZSwK/eQs06KUtKBZAGmj73mx3QsJ3Y8ygVD1ZeKtIHdERnhAnu7YE0/CQPcWrsrvhsMt1QtbA==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797099978,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
