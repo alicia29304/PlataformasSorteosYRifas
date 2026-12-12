@@ -34,6 +34,10 @@
       "estado": "PAGADO",
       "orden": "e21e588d-6293-440c-aeb4-e01f3acf0888"
     },
+    "14": {
+      "estado": "PENDIENTE",
+      "orden": "7ebd3f7e-e6e8-44b1-965a-ca179128e376"
+    },
     "15": {
       "estado": "PAGADO",
       "orden": "4c2c4dcc-af91-444f-84ce-b79548c687a1"
@@ -701,6 +705,10 @@
     "402": {
       "estado": "PAGADO",
       "orden": "7938ca88-dcc1-45e6-9ed8-5334aa85d846"
+    },
+    "403": {
+      "estado": "PENDIENTE",
+      "orden": "7ebd3f7e-e6e8-44b1-965a-ca179128e376"
     },
     "404": {
       "estado": "PAGADO",
@@ -1465,6 +1473,10 @@
     "791": {
       "estado": "PENDIENTE",
       "orden": "aa983744-11f9-4979-88d3-458fd4bfef40"
+    },
+    "792": {
+      "estado": "PENDIENTE",
+      "orden": "7ebd3f7e-e6e8-44b1-965a-ca179128e376"
     },
     "795": {
       "estado": "PAGADO",
@@ -3856,6 +3868,23 @@
       "registrado": 1797094576,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797094629,
+      "comprobanteHash": null
+    },
+    "7ebd3f7e-e6e8-44b1-965a-ca179128e376": {
+      "numeros": [
+        14,
+        403,
+        792
+      ],
+      "seudonimo": "Karen R.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BFCd67LVhQmVLT8hDWZoKNnZo4+bayVCvAtPWogbUuTEMVvoIuVbInWsF6TUZdSwxB3JOfQyyGK1vTm4qMdWwFDd0LHMt7UHANt+C+euUsPcnBqneSpcijLnNwmmmD8UPf1PTLazgOQu2UOoURVGkVHZwAhrysWXLB/hBjIlm7d1GWKsnMx4Dfk8Mb77b5Y2mfe/DdaIBcDJ4urElFYFGBmkLk81r3F2",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797094745,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
