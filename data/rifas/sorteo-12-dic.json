@@ -106,6 +106,10 @@
       "estado": "PAGADO",
       "orden": "b8935d3a-7a6e-4190-a8a0-4cdb419b2122"
     },
+    "63": {
+      "estado": "PENDIENTE",
+      "orden": "5d6e70be-708d-4f2a-8888-bbca7030799f"
+    },
     "67": {
       "estado": "PAGADO",
       "orden": "20a69a19-f8af-43ac-8cae-8c1eb40561f5"
@@ -1450,6 +1454,10 @@
       "estado": "PAGADO",
       "orden": "dcaf8212-152f-43b4-81bb-3b5b809f6d6f"
     },
+    "702": {
+      "estado": "PENDIENTE",
+      "orden": "5d6e70be-708d-4f2a-8888-bbca7030799f"
+    },
     "703": {
       "estado": "PAGADO",
       "orden": "2621061f-e38a-4c76-b994-6c24213ecb77"
@@ -1961,6 +1969,10 @@
     "978": {
       "estado": "PAGADO",
       "orden": "51079ae3-18d1-456c-94cf-07ea84c2af99"
+    },
+    "979": {
+      "estado": "PENDIENTE",
+      "orden": "5d6e70be-708d-4f2a-8888-bbca7030799f"
     },
     "982": {
       "estado": "PAGADO",
@@ -4346,6 +4358,23 @@
       "registrado": 1797107038,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797107073,
+      "comprobanteHash": null
+    },
+    "5d6e70be-708d-4f2a-8888-bbca7030799f": {
+      "numeros": [
+        63,
+        702,
+        979
+      ],
+      "seudonimo": "Yorbelis A.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BC5gxoEdIFvb5Q2UQWY+8rO08oZ99kvfhhHK72yOft12Rrb4MnZHP/lbw4Ogp3EIafm950seuaCgaCePBORLh7NA139f4Wxx5D4ErCWkyhnV+3gOy3j19oXGmaTqurco8Z9C2+TlzzhNPPpoSoTMl3sBu+ehAFlFwgpkGn9YO9IRT5n81VhG+30iLmBCNxSq+lVPA8CAliM4g9iLqiXhcvwO+hOZg615yoVpSpQSek0=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797107172,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
