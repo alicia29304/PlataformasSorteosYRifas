@@ -179,7 +179,7 @@
       "orden": "e98e440e-4530-4be8-949d-9d308bb89be2"
     },
     "138": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "1118e6b2-f351-4d9d-bcc4-ef1083ab931c"
     },
     "141": {
@@ -267,7 +267,7 @@
       "orden": "e7b2951f-a6e2-4af9-a067-1e17a66d288c"
     },
     "182": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "1118e6b2-f351-4d9d-bcc4-ef1083ab931c"
     },
     "183": {
@@ -1551,7 +1551,7 @@
       "orden": "2b7c4f9b-9588-4f0f-9662-9ef924c66d9f"
     },
     "921": {
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "orden": "1118e6b2-f351-4d9d-bcc4-ef1083ab931c"
     },
     "923": {
@@ -3642,11 +3642,11 @@
       "ciudad": "Monterrey",
       "metodo": "Transferencia",
       "privado": "enc1:BKeNDJ6ITIJYib58CvRCCC0GVMIVdcc1EnB5CnIih9x+JSlhQqju/RGxLc5ONXF4RDzw90xtdfSMmQ/1nDheWPfv4+raDhllo0k6tXVx1ZAlrlxA5M4WUoxh10OwTMOu5Mcix7qbeeCjBfpFXM/JdldqPxVstk67ln4Ve5mKlFhaUOnNCi29W8ri9Tk54mdDTu/k3M8tuc4T3bp+WZVTDP8S1YWxoT4EqARect3h",
-      "estado": "PENDIENTE",
+      "estado": "PAGADO",
       "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "registrado": 1797088565,
-      "aprobadoPor": null,
-      "aprobado": null,
+      "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "aprobado": 1797088624,
       "comprobanteHash": null
     }
   }
