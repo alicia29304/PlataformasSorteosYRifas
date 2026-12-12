@@ -1174,6 +1174,10 @@
       "estado": "PAGADO",
       "orden": "2621061f-e38a-4c76-b994-6c24213ecb77"
     },
+    "704": {
+      "estado": "PENDIENTE",
+      "orden": "1677da2b-f988-4f80-9c2f-4b340a1bc973"
+    },
     "705": {
       "estado": "PAGADO",
       "orden": "c3e01ca9-16f3-442a-a711-78aceae233ce"
@@ -1494,6 +1498,10 @@
       "estado": "PAGADO",
       "orden": "787e8c43-9250-4980-ae52-0b855bdd5129"
     },
+    "943": {
+      "estado": "PENDIENTE",
+      "orden": "1677da2b-f988-4f80-9c2f-4b340a1bc973"
+    },
     "944": {
       "estado": "PAGADO",
       "orden": "8c8168a0-ecc1-4028-9f37-39e80db91c69"
@@ -1525,6 +1533,10 @@
     "963": {
       "estado": "PAGADO",
       "orden": "67a2716d-2fd1-4d8e-82ef-b669038e8b51"
+    },
+    "965": {
+      "estado": "PENDIENTE",
+      "orden": "1677da2b-f988-4f80-9c2f-4b340a1bc973"
     },
     "970": {
       "estado": "PAGADO",
@@ -3433,6 +3445,23 @@
       "registrado": 1797047936,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797047961,
+      "comprobanteHash": null
+    },
+    "1677da2b-f988-4f80-9c2f-4b340a1bc973": {
+      "numeros": [
+        704,
+        943,
+        965
+      ],
+      "seudonimo": "Mary V.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BIHqQz2GwmE3cr8rU3hRT2Pdicu+2XQgOO+TfRJdqxaqZfg7CT4FDi6TcFIIw1EQws9ypoqo1f0U6aeHWjI7RCMHHhHNE0hrymD0yjbcJN1xvfaMdbFnOtTJS90sPLnX5bZ0gH+dfUQUsrqC357m5zBbVWVifNEliI9ttz5t0oqd133A536R9iPOgJmeyU2xx3fmPKP3hA3fYlGZB17NkIgIjBi44le4MqA=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797083987,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
