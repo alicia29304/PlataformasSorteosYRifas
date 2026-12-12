@@ -26,6 +26,10 @@
       "estado": "PAGADO",
       "orden": "17a570b7-477d-4af2-b96d-a1b04b538ccf"
     },
+    "9": {
+      "estado": "PENDIENTE",
+      "orden": "f59ebaf3-9956-4228-becc-f1c3d928c167"
+    },
     "12": {
       "estado": "PAGADO",
       "orden": "e21e588d-6293-440c-aeb4-e01f3acf0888"
@@ -78,6 +82,10 @@
       "estado": "PAGADO",
       "orden": "20a69a19-f8af-43ac-8cae-8c1eb40561f5"
     },
+    "68": {
+      "estado": "PENDIENTE",
+      "orden": "f59ebaf3-9956-4228-becc-f1c3d928c167"
+    },
     "74": {
       "estado": "PAGADO",
       "orden": "ed94aad8-5fad-4f14-9d8e-339270fd74b5"
@@ -109,6 +117,10 @@
     "93": {
       "estado": "PAGADO",
       "orden": "de75e54b-e067-4e24-8d0e-94f29c6e76ca"
+    },
+    "94": {
+      "estado": "PENDIENTE",
+      "orden": "f59ebaf3-9956-4228-becc-f1c3d928c167"
     },
     "95": {
       "estado": "PAGADO",
@@ -722,6 +734,10 @@
       "estado": "PAGADO",
       "orden": "ba38ae1b-0b5d-43ef-9346-2978eb98b7e7"
     },
+    "443": {
+      "estado": "PENDIENTE",
+      "orden": "f59ebaf3-9956-4228-becc-f1c3d928c167"
+    },
     "446": {
       "estado": "PAGADO",
       "orden": "c3e01ca9-16f3-442a-a711-78aceae233ce"
@@ -861,6 +877,10 @@
     "522": {
       "estado": "PAGADO",
       "orden": "e21e588d-6293-440c-aeb4-e01f3acf0888"
+    },
+    "523": {
+      "estado": "PENDIENTE",
+      "orden": "f59ebaf3-9956-4228-becc-f1c3d928c167"
     },
     "524": {
       "estado": "PAGADO",
@@ -1425,6 +1445,10 @@
     "845": {
       "estado": "PAGADO",
       "orden": "a015d17a-dde8-4d2a-babb-6dba1b454bdd"
+    },
+    "847": {
+      "estado": "PENDIENTE",
+      "orden": "f59ebaf3-9956-4228-becc-f1c3d928c167"
     },
     "848": {
       "estado": "PAGADO",
@@ -3574,6 +3598,26 @@
       "registrado": 1797087006,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797087037,
+      "comprobanteHash": null
+    },
+    "f59ebaf3-9956-4228-becc-f1c3d928c167": {
+      "numeros": [
+        9,
+        68,
+        94,
+        443,
+        523,
+        847
+      ],
+      "seudonimo": "Angélica M.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BMRU/YyIj2qDy2UrrSViiAsJEq+Yaja912X6NO1rnYwLIunUODckMps1TMOwn4VYuA5C8s1raeb5ru4I/5iDe6uFXctUNo462T1TVqrhGvfBf1WLllagpDQdPndwXz/Rjb2DbRsOsOApP9s1HFTail/x2/8+U/18NMhRqsuHijg89Ra+8zL5/RifT1NA9p/Ca72o+CYM3DQBDLW0UexNJbCjv3iDIIOhOom/QiOuXQ==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797088044,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
