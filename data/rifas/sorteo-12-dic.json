@@ -422,6 +422,10 @@
       "estado": "PAGADO",
       "orden": "7e679a24-1e51-4b4b-bd10-8dd6c7aa2086"
     },
+    "292": {
+      "estado": "PENDIENTE",
+      "orden": "a015d17a-dde8-4d2a-babb-6dba1b454bdd"
+    },
     "293": {
       "estado": "PAGADO",
       "orden": "4e45b499-d970-4d8e-aa74-1714a672352d"
@@ -710,6 +714,10 @@
       "estado": "PAGADO",
       "orden": "948bbe60-286e-41a3-9610-c7bf45718dd1"
     },
+    "471": {
+      "estado": "PENDIENTE",
+      "orden": "a015d17a-dde8-4d2a-babb-6dba1b454bdd"
+    },
     "473": {
       "estado": "PAGADO",
       "orden": "dcaf8212-152f-43b4-81bb-3b5b809f6d6f"
@@ -729,6 +737,10 @@
     "483": {
       "estado": "PAGADO",
       "orden": "64eca240-4096-42f8-842f-ea9e3a672de4"
+    },
+    "484": {
+      "estado": "PENDIENTE",
+      "orden": "a015d17a-dde8-4d2a-babb-6dba1b454bdd"
     },
     "485": {
       "estado": "PAGADO",
@@ -998,6 +1010,10 @@
       "estado": "PAGADO",
       "orden": "6b1ea0e4-b3aa-4f2a-8a16-11462434812c"
     },
+    "660": {
+      "estado": "PENDIENTE",
+      "orden": "a015d17a-dde8-4d2a-babb-6dba1b454bdd"
+    },
     "661": {
       "estado": "PAGADO",
       "orden": "2f875ee2-24a8-4e6e-9382-eb181c9ce473"
@@ -1206,6 +1222,10 @@
       "estado": "PAGADO",
       "orden": "cbf6e503-1e7a-4171-aa29-519db49eaba2"
     },
+    "801": {
+      "estado": "PENDIENTE",
+      "orden": "a015d17a-dde8-4d2a-babb-6dba1b454bdd"
+    },
     "805": {
       "estado": "PAGADO",
       "orden": "67a2716d-2fd1-4d8e-82ef-b669038e8b51"
@@ -1253,6 +1273,10 @@
     "844": {
       "estado": "PAGADO",
       "orden": "dcaf8212-152f-43b4-81bb-3b5b809f6d6f"
+    },
+    "845": {
+      "estado": "PENDIENTE",
+      "orden": "a015d17a-dde8-4d2a-babb-6dba1b454bdd"
     },
     "850": {
       "estado": "PAGADO",
@@ -1393,6 +1417,10 @@
     "973": {
       "estado": "PAGADO",
       "orden": "e2ffb54c-8f9a-407d-94f8-7d4c10d32e2c"
+    },
+    "977": {
+      "estado": "PENDIENTE",
+      "orden": "a015d17a-dde8-4d2a-babb-6dba1b454bdd"
     },
     "982": {
       "estado": "PAGADO",
@@ -3136,6 +3164,27 @@
       "registrado": 1797038350,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797038378,
+      "comprobanteHash": null
+    },
+    "a015d17a-dde8-4d2a-babb-6dba1b454bdd": {
+      "numeros": [
+        292,
+        471,
+        484,
+        660,
+        801,
+        845,
+        977
+      ],
+      "seudonimo": "Efrén P.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BB1vSGom4IwK9gUQ2klGuJ7IuZEKYLY+vF7RyWLIggLPO3sPNEVvxCYZ2d+VMew2+BQGJNO7W3gqMxVrD0EZXuow79bNxJqYVFZhsm4LqxxtfXXuihnp7NOlrHfgeM3WLUWhf7FPlSjsUqqlLYMhjh0IL1WkPCw7UgU8ovxefvQXbHU9IZ5kSyBlUSaRD3gBt86o91xsButfqVYfOCnT1BLtRXsNFekMlsdm",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797038490,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
