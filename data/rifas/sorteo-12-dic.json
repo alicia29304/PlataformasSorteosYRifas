@@ -126,6 +126,10 @@
       "estado": "PAGADO",
       "orden": "006ec372-92db-41e1-aa44-10b6c1630c2f"
     },
+    "86": {
+      "estado": "PENDIENTE",
+      "orden": "be86a339-eacf-43df-ad3f-493343e7e730"
+    },
     "87": {
       "estado": "PAGADO",
       "orden": "bbb0b70c-c066-4819-8eaf-1d3b8b184e4d"
@@ -541,6 +545,10 @@
     "302": {
       "estado": "PAGADO",
       "orden": "2cf45870-a51f-434e-8031-fbc66802e480"
+    },
+    "304": {
+      "estado": "PENDIENTE",
+      "orden": "be86a339-eacf-43df-ad3f-493343e7e730"
     },
     "306": {
       "estado": "PAGADO",
@@ -1485,6 +1493,10 @@
     "739": {
       "estado": "PAGADO",
       "orden": "ef350b01-280d-48d8-8c26-2e07fbd10733"
+    },
+    "742": {
+      "estado": "PENDIENTE",
+      "orden": "be86a339-eacf-43df-ad3f-493343e7e730"
     },
     "743": {
       "estado": "PAGADO",
@@ -4143,6 +4155,23 @@
       "registrado": 1797101960,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797101986,
+      "comprobanteHash": null
+    },
+    "be86a339-eacf-43df-ad3f-493343e7e730": {
+      "numeros": [
+        86,
+        304,
+        742
+      ],
+      "seudonimo": "Britny T.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BC71GX6BpHYEIfyhyg9Df0pMBr5H6bhgIqrfK5/mDcunVwz7SmArKCFXH18mDnxR+vADEoFNqQTRNvdWEePbjmo1ddWx3hxRiDgCkt8cUbl16PeGotQr18ThX7SmlASrCEE3vEnsuVMhPMofvfrNQkdXMoOGSqPIv32I+6LJyNaBwzyxbwpCYUGo6GlOaiQKUIK69IHch0u9o1aUna7iksgkTQBdAKGhdZn5BY8=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797102236,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
