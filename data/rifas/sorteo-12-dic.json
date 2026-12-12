@@ -74,6 +74,10 @@
       "estado": "PAGADO",
       "orden": "942fa482-0faf-4ecf-bd21-3dca5faaac07"
     },
+    "31": {
+      "estado": "PENDIENTE",
+      "orden": "1c7e96db-2a39-4f73-bf70-e70de6da0901"
+    },
     "33": {
       "estado": "PAGADO",
       "orden": "5d09e211-0585-48b3-b8b8-00af6dd81c5c"
@@ -1846,6 +1850,10 @@
       "estado": "PAGADO",
       "orden": "eadb7519-ad6f-48ba-8cab-3b205f924dda"
     },
+    "928": {
+      "estado": "PENDIENTE",
+      "orden": "1c7e96db-2a39-4f73-bf70-e70de6da0901"
+    },
     "930": {
       "estado": "PAGADO",
       "orden": "298088b2-a9b1-4f99-94a7-a7d04dc4d561"
@@ -1889,6 +1897,10 @@
     "951": {
       "estado": "PAGADO",
       "orden": "0e061531-d484-42e5-af09-162921f99cd0"
+    },
+    "952": {
+      "estado": "PENDIENTE",
+      "orden": "1c7e96db-2a39-4f73-bf70-e70de6da0901"
     },
     "955": {
       "estado": "PAGADO",
@@ -4317,6 +4329,23 @@
       "registrado": 1797106826,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797106848,
+      "comprobanteHash": null
+    },
+    "1c7e96db-2a39-4f73-bf70-e70de6da0901": {
+      "numeros": [
+        31,
+        928,
+        952
+      ],
+      "seudonimo": "Sonnel M.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BGPXy9rm8Kko6wZ8zZqhv9yDSr+COHdTcUJb1gsDM4OTbZ4DilUv/J644757mGvFn/PirTN9UYr33Dwh56LRfVKfsgHQp/qrGLHeaM7NmHrrl9guWy+X6EjP5eBl+NhKK9ac/uU73nIRBCpfzsV53rxT4nhfLM6coxmtwgzGKcD3MS7wlkUF07aYDhrxEo2LQd06cMtxsS+FewbMlt5qTsMgim8h/eVXusMbACY=",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797107038,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
