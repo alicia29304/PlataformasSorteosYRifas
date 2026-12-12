@@ -1042,6 +1042,10 @@
       "estado": "PAGADO",
       "orden": "10fd8069-cf13-4e24-93ae-eee04092e8fb"
     },
+    "727": {
+      "estado": "PENDIENTE",
+      "orden": "0e061531-d484-42e5-af09-162921f99cd0"
+    },
     "732": {
       "estado": "PAGADO",
       "orden": "3e508074-210f-4482-b23b-ad2f160105f0"
@@ -1081,6 +1085,10 @@
     "756": {
       "estado": "PAGADO",
       "orden": "10fd8069-cf13-4e24-93ae-eee04092e8fb"
+    },
+    "759": {
+      "estado": "PENDIENTE",
+      "orden": "0e061531-d484-42e5-af09-162921f99cd0"
     },
     "764": {
       "estado": "PAGADO",
@@ -1269,6 +1277,10 @@
     "946": {
       "estado": "PAGADO",
       "orden": "3d37867c-ccf2-46e9-a025-0e9809f18b86"
+    },
+    "951": {
+      "estado": "PENDIENTE",
+      "orden": "0e061531-d484-42e5-af09-162921f99cd0"
     },
     "958": {
       "estado": "PAGADO",
@@ -2936,6 +2948,23 @@
       "registrado": 1797037070,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797037092,
+      "comprobanteHash": null
+    },
+    "0e061531-d484-42e5-af09-162921f99cd0": {
+      "numeros": [
+        727,
+        759,
+        951
+      ],
+      "seudonimo": "Gilma O.",
+      "ciudad": "Monterrey",
+      "metodo": "Transferencia",
+      "privado": "enc1:BKWlIogrSVphpSIQ50SP28GOKpEoy23ZZV7PDAq+tALtFMwrl4jQSBLARlxTSSA9y3MLQ1WMNBUAY7BaVwSD9Llca4EDh4jh7YPfCDXiAPtp7gyhYP5Sj2lwiDkBU3pRdBBhcDPSOoU9Q6/tNx+VZjtFpcn64AaJzyhu/GCagYL3th4JDl9ylLLP2VHeNFJFNmGyigtrVhEynRCEd9LhGz+iiBR5umds94aP",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797037249,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
