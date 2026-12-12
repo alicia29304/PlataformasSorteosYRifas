@@ -162,6 +162,10 @@
       "estado": "PAGADO",
       "orden": "4d1532e7-7770-400a-a5f0-efa642858e5f"
     },
+    "122": {
+      "estado": "PENDIENTE",
+      "orden": "f6d5eb4f-b596-4e28-95c4-54506f073e80"
+    },
     "123": {
       "estado": "PAGADO",
       "orden": "e6dbdd99-7a94-484e-b71f-909a5d224248"
@@ -1390,6 +1394,10 @@
       "estado": "PAGADO",
       "orden": "130e48f8-e5f8-4eb3-930c-3e08eb78aa0d"
     },
+    "790": {
+      "estado": "PENDIENTE",
+      "orden": "f6d5eb4f-b596-4e28-95c4-54506f073e80"
+    },
     "791": {
       "estado": "PENDIENTE",
       "orden": "aa983744-11f9-4979-88d3-458fd4bfef40"
@@ -1629,6 +1637,10 @@
     "963": {
       "estado": "PAGADO",
       "orden": "67a2716d-2fd1-4d8e-82ef-b669038e8b51"
+    },
+    "964": {
+      "estado": "PENDIENTE",
+      "orden": "f6d5eb4f-b596-4e28-95c4-54506f073e80"
     },
     "965": {
       "estado": "PAGADO",
@@ -3676,6 +3688,23 @@
       "registrado": 1797088751,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797088781,
+      "comprobanteHash": null
+    },
+    "f6d5eb4f-b596-4e28-95c4-54506f073e80": {
+      "numeros": [
+        122,
+        790,
+        964
+      ],
+      "seudonimo": "Ricardo P.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BLG7dltkJH1jC1yVbiw7MuMdrjs3XDykU0kZR3J3wWjCXU4+Wm2dTS8JBFa2cFFtLFTjVDyAbArJ8ekfnQA2Ixq+pU5tCu1m823DAn29E5VG04JC6++gNZCOijQjYkCHjX693PtTISiCnIW5O2uqbh7DXAt0JigljcYythJw454bpI8HVDxjByOM+ihvWk/50BveEL7Fr2CuVdJzSeifc7gX2Rc4miZfh45wwhUKkYv6iA==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797088914,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
