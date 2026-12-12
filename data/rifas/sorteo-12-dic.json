@@ -42,6 +42,10 @@
       "estado": "PAGADO",
       "orden": "dcaf8212-152f-43b4-81bb-3b5b809f6d6f"
     },
+    "20": {
+      "estado": "PENDIENTE",
+      "orden": "f3c72f69-a480-40e7-839b-67c43dae86b5"
+    },
     "21": {
       "estado": "PAGADO",
       "orden": "fae6140f-cbbf-4de1-b654-971c697ea17e"
@@ -786,6 +790,10 @@
       "estado": "PAGADO",
       "orden": "64eca240-4096-42f8-842f-ea9e3a672de4"
     },
+    "464": {
+      "estado": "PENDIENTE",
+      "orden": "f3c72f69-a480-40e7-839b-67c43dae86b5"
+    },
     "468": {
       "estado": "PAGADO",
       "orden": "948eb7ae-7aee-4110-a905-62c8d46d5548"
@@ -1201,6 +1209,10 @@
     "690": {
       "estado": "PAGADO",
       "orden": "5aa85094-6976-4206-9e2b-3d63de3ddf7b"
+    },
+    "692": {
+      "estado": "PENDIENTE",
+      "orden": "f3c72f69-a480-40e7-839b-67c43dae86b5"
     },
     "694": {
       "estado": "PAGADO",
@@ -3647,6 +3659,23 @@
       "registrado": 1797088565,
       "aprobadoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
       "aprobado": 1797088624,
+      "comprobanteHash": null
+    },
+    "f3c72f69-a480-40e7-839b-67c43dae86b5": {
+      "numeros": [
+        20,
+        464,
+        692
+      ],
+      "seudonimo": "Yendy F.",
+      "ciudad": "Villanueva",
+      "metodo": "Transferencia",
+      "privado": "enc1:BMN+3QppZKN05S/1owYp70ZpCS9FX1nWE+ec/pKYPF4papMTqddFEZdPgY7kmFik4hHQFubn8nWmkEPNELLzzxx2N5ae7t3mEiHr8RmvatcQl3XM9k/CL3Qoo/0eMAE4sUiNhyCPv4QmvJwd8zQkJFHWyTTBIp7yABbiMK5EWOexV3EONAW9ZM315GApEavGtzvRaU4gprq8IMDe/AFQbOBK1MzP8fbEwu/tOQ==",
+      "estado": "PENDIENTE",
+      "registradoPor": "0x3746a5e09ff7314ac71858ba868e1919dfc468b5",
+      "registrado": 1797088751,
+      "aprobadoPor": null,
+      "aprobado": null,
       "comprobanteHash": null
     }
   }
